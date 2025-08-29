@@ -19,9 +19,8 @@ export default function Home() {
               </Badge>
 
               <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
-                Protect Your
-                <span className="text-primary"> Nigerian Home</span><br />
-                with Toprank
+                Protect your home with
+                <span className="text-primary"> Toprank Insecticide!</span>
               </h1>
 
               <p className="text-lg text-muted-foreground mb-8 max-w-lg">
