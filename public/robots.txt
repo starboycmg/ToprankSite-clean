@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://csuccess-multiservice.com/sitemap.xml
+
+# Crawl-delay for better server performance
+Crawl-delay: 1
+
+# Allow search engines to index all product pages
+Allow: /products/
+Allow: /about
+Allow: /contact
+Allow: /distributor
+
+# Block unnecessary pages
+Disallow: /api/

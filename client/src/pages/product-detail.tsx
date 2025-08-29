@@ -1,0 +1,299 @@
+import { useRoute } from "wouter";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Check, Shield, AlertTriangle, Phone, Mail } from "lucide-react";
+import { Link } from "wouter";
+
+export default function ProductDetail() {
+  const [match, params] = useRoute("/products/:productId");
+  const productId = params?.productId;
+
+  if (!match || !productId) {
+    return <div>Product not found</div>;
+  }
+
+  const isToprank = productId === "toprank";
+  const product = isToprank ? {
+    name: "Toprank",
+    tagline: "Professional Insect Control",
+    price: "From ₦2,500",
+    badge: "Primary Product",
+    badgeClass: "bg-primary/10 text-primary",
+    image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    description: "Toprank is our flagship professional-grade insecticide designed for comprehensive pest control in agricultural and domestic settings. With proven effectiveness and regulatory compliance, it's trusted by Nigerian farmers and households.",
+    features: [
+      "Professional-grade formulation",
+      "Wide spectrum pest control",
+      "NAFDAC & SON approved",
+      "Multiple application methods",
+      "Long-lasting protection",
+      "Cost-effective solution"
+    ],
+    certificate: "WP20150026",
+    standard: "Q/FJBM 009-2013",
+    itemNumber: "TR001"
+  } : {
+    name: "Vanish",
+    tagline: "Advanced Targeted Protection",
+    price: "From ₦3,200",
+    badge: "New Product",
+    badgeClass: "bg-accent/20 text-accent-foreground",
+    image: "https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    description: "Vanish represents the latest innovation in targeted pest control technology. Featuring an enhanced formula designed for modern pest control challenges while maintaining environmental responsibility.",
+    features: [
+      "Enhanced targeting formula",
+      "Reduced environmental impact", 
+      "Quick-action formulation",
+      "Easy application system",
+      "Improved residual effect",
+      "Modern active ingredients"
+    ],
+    certificate: "Pending Registration",
+    standard: "Enhanced Formula",
+    itemNumber: "VN001"
+  };
+
+  return (
+    <div className="py-12">
+      <div className="container mx-auto px-4 lg:px-6">
+        {/* Product Hero */}
+        <div className="grid lg:grid-cols-2 gap-12 mb-16">
+          <div>
+            <img 
+              src={product.image}
+              alt={`${product.name} insecticide product`}
+              className="w-full h-96 object-cover rounded-2xl shadow-lg"
+            />
+          </div>
+          
+          <div className="space-y-6">
+            <div>
+              <Badge className={product.badgeClass}>
+                <Shield className="mr-1 h-3 w-3" />
+                {product.badge}
+              </Badge>
+            </div>
+            
+            <div>
+              <h1 className="text-4xl font-bold mb-2">{product.name}</h1>
+              <p className="text-xl text-muted-foreground">{product.tagline}</p>
+            </div>
+            
+            <p className="text-lg text-muted-foreground">
+              {product.description}
+            </p>
+            
+            <div className="text-3xl font-bold text-primary">
+              {product.price}
+            </div>
+            
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button size="lg" className="hover-scale" data-testid="find-retailer-product">
+                Find a Retailer
+              </Button>
+              <Link href="/contact">
+                <Button variant="outline" size="lg" data-testid="contact-support">
+                  Contact Support
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Product Details Tabs */}
+        <Tabs defaultValue="features" className="w-full">
+          <TabsList className="grid w-full grid-cols-4">
+            <TabsTrigger value="features">Features</TabsTrigger>
+            <TabsTrigger value="usage">Usage</TabsTrigger>
+            <TabsTrigger value="safety">Safety</TabsTrigger>
+            <TabsTrigger value="regulatory">Regulatory</TabsTrigger>
+          </TabsList>
+          
+          <TabsContent value="features" className="mt-8">
+            <Card>
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold mb-6">Product Features</h3>
+                <div className="grid md:grid-cols-2 gap-4">
+                  {product.features.map((feature, index) => (
+                    <div key={index} className="flex items-center space-x-3">
+                      <Check className="h-5 w-5 text-primary" />
+                      <span>{feature}</span>
+                    </div>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+          
+          <TabsContent value="usage" className="mt-8">
+            <Card>
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold mb-6">Usage Instructions</h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="font-semibold mb-2">Application Rate</h4>
+                    <p className="text-muted-foreground">
+                      {isToprank ? 
+                        "Mix 10-15ml per liter of water for general pest control. For heavy infestations, increase to 20ml per liter." :
+                        "Use 5-10ml per liter of water for targeted application. Spray directly on affected areas."
+                      }
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="font-semibold mb-2">Application Method</h4>
+                    <p className="text-muted-foreground">
+                      Apply using spray equipment during early morning or late evening hours. 
+                      Ensure uniform coverage of target areas. Avoid application during windy conditions.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="font-semibold mb-2">Best Practices</h4>
+                    <ul className="text-muted-foreground space-y-1">
+                      <li>• Read all instructions before use</li>
+                      <li>• Test on small area first</li>
+                      <li>• Store in cool, dry place</li>
+                      <li>• Keep away from children and pets</li>
+                    </ul>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+          
+          <TabsContent value="safety" className="mt-8">
+            <Card>
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold mb-6 flex items-center">
+                  <AlertTriangle className="mr-2 h-6 w-6 text-yellow-500" />
+                  Safety Information
+                </h3>
+                <div className="space-y-6">
+                  <div className="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-4">
+                    <h4 className="font-semibold mb-2 text-yellow-800 dark:text-yellow-200">Important Safety Notice</h4>
+                    <p className="text-yellow-700 dark:text-yellow-300 text-sm">
+                      Always wear protective equipment when handling this product. Follow all safety guidelines and local regulations.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h4 className="font-semibold mb-2">Personal Protective Equipment</h4>
+                    <ul className="text-muted-foreground space-y-1">
+                      <li>• Wear protective gloves</li>
+                      <li>• Use eye protection</li>
+                      <li>• Wear long-sleeved clothing</li>
+                      <li>• Use respiratory protection if needed</li>
+                    </ul>
+                  </div>
+                  
+                  <div>
+                    <h4 className="font-semibold mb-2">Storage & Handling</h4>
+                    <ul className="text-muted-foreground space-y-1">
+                      <li>• Store in original container</li>
+                      <li>• Keep away from food and feed</li>
+                      <li>• Avoid skin and eye contact</li>
+                      <li>• Wash hands after handling</li>
+                    </ul>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+          
+          <TabsContent value="regulatory" className="mt-8">
+            <Card>
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold mb-6">Regulatory Information</h3>
+                <div className="grid md:grid-cols-2 gap-8">
+                  <div>
+                    <h4 className="font-semibold mb-4">Product Registration</h4>
+                    <div className="space-y-3 text-sm">
+                      <div className="flex justify-between">
+                        <span>Certificate Number:</span>
+                        <span className="font-medium">{product.certificate}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Quality Standard:</span>
+                        <span className="font-medium">{product.standard}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Item Number:</span>
+                        <span className="font-medium">{product.itemNumber}</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <h4 className="font-semibold mb-4">Manufacturer Details</h4>
+                    <div className="space-y-2 text-sm text-muted-foreground">
+                      <div><strong>Manufacturer:</strong> FUJIAN BENMA DAILYCHEMICALS LTD</div>
+                      <div><strong>Address:</strong> 38-40 Xukeng Industrial Zone, Luoshan Town, Jinjiang City, Fujian Province, China</div>
+                      <div><strong>Marketed by:</strong> C‑Success Multi Services LTD.</div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="mt-8 bg-primary/5 rounded-lg p-6 border border-primary/20">
+                  <h4 className="font-semibold mb-2 text-primary">Approval Status</h4>
+                  <div className="flex items-center space-x-4">
+                    <Badge variant="secondary" className="bg-green-100 text-green-800">
+                      NAFDAC Approved
+                    </Badge>
+                    <Badge variant="secondary" className="bg-blue-100 text-blue-800">
+                      SON Certified
+                    </Badge>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+        </Tabs>
+
+        {/* Contact Section */}
+        <div className="mt-16 bg-secondary/30 rounded-2xl p-8">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-bold mb-4">Need More Information?</h3>
+            <p className="text-muted-foreground">
+              Our customer care team is ready to help with product questions and support.
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-3 gap-6">
+            <Card className="text-center p-6">
+              <Phone className="h-8 w-8 text-primary mx-auto mb-4" />
+              <h4 className="font-semibold mb-2">Call Us</h4>
+              <div className="text-sm text-muted-foreground">
+                +234 08131112348<br />
+                +234 09096022577
+              </div>
+            </Card>
+            
+            <Card className="text-center p-6">
+              <Mail className="h-8 w-8 text-primary mx-auto mb-4" />
+              <h4 className="font-semibold mb-2">Email Support</h4>
+              <div className="text-sm text-muted-foreground">
+                toprankproducts@gmail.com
+              </div>
+            </Card>
+            
+            <Card className="text-center p-6">
+              <div className="h-8 w-8 text-primary mx-auto mb-4 flex items-center justify-center">
+                <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <h4 className="font-semibold mb-2">Visit Us</h4>
+              <div className="text-sm text-muted-foreground">
+                4 Georges Street<br />
+                Aba, Abia, Nigeria
+              </div>
+            </Card>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

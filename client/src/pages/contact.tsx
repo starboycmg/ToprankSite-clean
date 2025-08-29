@@ -1,0 +1,265 @@
+import { useState } from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { useToast } from "@/hooks/use-toast";
+import { Phone, Mail, MapPin, Clock } from "lucide-react";
+
+export default function Contact() {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const { toast } = useToast();
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+
+    // Simulate form submission
+    await new Promise(resolve => setTimeout(resolve, 1000));
+
+    toast({
+      title: "Message Sent!",
+      description: "Thank you for contacting us. We'll get back to you within 24 hours.",
+    });
+
+    setIsSubmitting(false);
+    (e.target as HTMLFormElement).reset();
+  };
+
+  return (
+    <div className="py-24">
+      <div className="container mx-auto px-4 lg:px-6">
+        <div className="text-center mb-16">
+          <h1 className="text-4xl font-bold mb-4">Get in Touch</h1>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            Have questions about our products? Need expert advice? Our customer care team is here to help.
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+          {/* Contact Information */}
+          <div className="space-y-8">
+            <Card className="shadow-lg border border-border">
+              <CardContent className="p-8">
+                <h3 className="text-xl font-semibold mb-6">Customer Care</h3>
+                
+                <div className="space-y-6">
+                  <div className="flex items-center space-x-4">
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                      <Phone className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <div className="font-medium">Call Us</div>
+                      <div className="text-muted-foreground">
+                        +234 08131112348<br />
+                        +234 09096022577
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-center space-x-4">
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                      <Mail className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <div className="font-medium">Email Support</div>
+                      <div className="text-muted-foreground">toprankproducts@gmail.com</div>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start space-x-4">
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                      <MapPin className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <div className="font-medium">Visit Us</div>
+                      <div className="text-muted-foreground">
+                        4 Georges Street By Port Harcourt Road<br />
+                        Aba, Aba South, Abia, Nigeria
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+            
+            {/* Business Hours */}
+            <Card className="shadow-lg border border-border">
+              <CardContent className="p-8">
+                <h3 className="text-xl font-semibold mb-6 flex items-center">
+                  <Clock className="mr-2 h-5 w-5" />
+                  Business Hours
+                </h3>
+                <div className="space-y-3 text-sm">
+                  <div className="flex justify-between">
+                    <span>Monday - Friday</span>
+                    <span className="text-muted-foreground">8:00 AM - 6:00 PM</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>Saturday</span>
+                    <span className="text-muted-foreground">9:00 AM - 4:00 PM</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>Sunday</span>
+                    <span className="text-muted-foreground">Closed</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Emergency Contact */}
+            <Card className="border-destructive/20 bg-destructive/5">
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-2 text-destructive">Emergency Contact</h4>
+                <p className="text-sm text-muted-foreground mb-3">
+                  For product safety emergencies or urgent technical support:
+                </p>
+                <div className="font-medium">+234 08131112348</div>
+              </CardContent>
+            </Card>
+          </div>
+          
+          {/* Contact Form */}
+          <Card className="shadow-lg border border-border">
+            <CardContent className="p-8">
+              <h3 className="text-xl font-semibold mb-6">Send us a Message</h3>
+              
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="space-y-2">
+                    <Label htmlFor="firstName">First Name</Label>
+                    <Input 
+                      id="firstName" 
+                      name="firstName"
+                      placeholder="Enter first name" 
+                      required 
+                      data-testid="input-first-name"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <Label htmlFor="lastName">Last Name</Label>
+                    <Input 
+                      id="lastName" 
+                      name="lastName"
+                      placeholder="Enter last name" 
+                      required 
+                      data-testid="input-last-name"
+                    />
+                  </div>
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="email">Email</Label>
+                  <Input 
+                    id="email" 
+                    name="email"
+                    type="email" 
+                    placeholder="your.email@example.com" 
+                    required 
+                    data-testid="input-email"
+                  />
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="phone">Phone</Label>
+                  <Input 
+                    id="phone" 
+                    name="phone"
+                    type="tel" 
+                    placeholder="+234 xxx xxx xxxx" 
+                    data-testid="input-phone"
+                  />
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="subject">Subject</Label>
+                  <Select name="subject" required>
+                    <SelectTrigger data-testid="select-subject">
+                      <SelectValue placeholder="Select a subject" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="product-inquiry">Product Inquiry</SelectItem>
+                      <SelectItem value="technical-support">Technical Support</SelectItem>
+                      <SelectItem value="distributor-info">Distributor Information</SelectItem>
+                      <SelectItem value="safety-question">Safety Question</SelectItem>
+                      <SelectItem value="other">Other</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="message">Message</Label>
+                  <Textarea 
+                    id="message" 
+                    name="message"
+                    rows={4} 
+                    placeholder="Tell us how we can help you..." 
+                    required 
+                    data-testid="textarea-message"
+                  />
+                </div>
+                
+                <Button 
+                  type="submit" 
+                  className="w-full" 
+                  disabled={isSubmitting}
+                  data-testid="button-submit-contact"
+                >
+                  {isSubmitting ? "Sending..." : "Send Message"}
+                </Button>
+              </form>
+            </CardContent>
+          </Card>
+        </div>
+
+        {/* FAQ Section */}
+        <div className="mt-24">
+          <h2 className="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-2">How do I know which product is right for me?</h4>
+                <p className="text-muted-foreground text-sm">
+                  Our customer care team can help you choose the right product based on your specific pest control needs. 
+                  Contact us for personalized recommendations.
+                </p>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-2">Where can I buy your products?</h4>
+                <p className="text-muted-foreground text-sm">
+                  Our products are available through authorized retailers across Nigeria. 
+                  Contact us to find the nearest distributor in your area.
+                </p>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-2">Are your products safe for use around children?</h4>
+                <p className="text-muted-foreground text-sm">
+                  Always follow safety instructions and keep products away from children. 
+                  For specific safety questions, please contact our technical support team.
+                </p>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-2">Do you provide bulk discounts?</h4>
+                <p className="text-muted-foreground text-sm">
+                  Yes, we offer competitive pricing for bulk orders. 
+                  Please contact us or apply to become a distributor for wholesale pricing.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
