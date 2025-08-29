@@ -19,14 +19,14 @@ export default function Home() {
               </Badge>
 
               <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
-                Toprank
-                <span className="text-primary"> Trusted</span><br />
-                Insect Control
+                Protect Your
+                <span className="text-primary"> Nigerian Home</span><br />
+                with Toprank
               </h1>
 
               <p className="text-lg text-muted-foreground mb-8 max-w-lg">
-                Professional-grade pest control for Nigerian homes, offices, and shops. 
-                Proven effectiveness with regulatory compliance you can trust.
+                Keep your family safe from dangerous insects. Toprank delivers powerful, 
+                reliable protection that Nigerian families trust every day.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -104,9 +104,9 @@ export default function Home() {
       <section className="py-24 bg-secondary/30">
         <div className="container mx-auto px-4 lg:px-6">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold mb-4">Our Product Range</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold mb-4">Defend Your Home & Family</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Professional insecticide solutions designed for Nigerian residential and commercial spaces
+              Powerful insecticides that Nigerian families rely on to keep their homes safe, clean, and comfortable
             </p>
           </div>
 
@@ -127,8 +127,8 @@ export default function Home() {
                 </div>
 
                 <p className="text-muted-foreground mb-4">
-                  Trusted insect control for homes and commercial spaces. Professional-grade formulation 
-                  with proven effectiveness against a wide range of household and indoor pests.
+                  Nigeria's most trusted home protection. Toprank eliminates mosquitoes, roaches, ants, 
+                  and other dangerous pests that threaten your family's health and peace of mind.
                 </p>
 
                 <div className="bg-secondary/50 rounded-lg p-4 mb-4">
@@ -169,22 +169,22 @@ export default function Home() {
                 </div>
 
                 <p className="text-muted-foreground mb-4">
-                  The new choice in targeted insect protection. Advanced formulation 
-                  designed for modern pest control challenges in homes, offices, and shops.
+                  The next generation of home protection. Vanish delivers faster action against stubborn pests, 
+                  giving your family the superior protection every Nigerian home deserves.
                 </p>
 
                 <div className="space-y-2 mb-4">
                   <div className="flex items-center text-sm">
                     <Check className="h-4 w-4 text-primary mr-2" />
-                    Enhanced targeting formula
+                    Kills pests faster than ever
                   </div>
                   <div className="flex items-center text-sm">
                     <Check className="h-4 w-4 text-primary mr-2" />
-                    Reduced environmental impact
+                    Safe for family homes
                   </div>
                   <div className="flex items-center text-sm">
                     <Check className="h-4 w-4 text-primary mr-2" />
-                    Quick-action formulation
+                    Long-lasting protection
                   </div>
                 </div>
 
@@ -205,12 +205,12 @@ export default function Home() {
 
           {/* Where to Buy Section */}
           <div className="mt-16 text-center">
-            <h3 className="text-2xl font-bold mb-8">Where to Buy</h3>
+            <h3 className="text-2xl font-bold mb-8">Get Toprank for Your Home Today</h3>
             <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
               <Card className="p-6 border border-border">
                 <Store className="h-12 w-12 text-primary mb-4 mx-auto" />
-                <h4 className="font-semibold mb-2">Authorized Retailers</h4>
-                <p className="text-muted-foreground text-sm">Find verified sellers near you</p>
+                <h4 className="font-semibold mb-2">Local Retailers</h4>
+                <p className="text-muted-foreground text-sm">Available at stores near your home</p>
               </Card>
               <Card className="p-6 border border-border">
                 <div className="h-12 w-12 text-primary mb-4 mx-auto flex items-center justify-center">
@@ -218,13 +218,13 @@ export default function Home() {
                     <path d="M19 7h-3V6a4 4 0 0 0-8 0v1H5a1 1 0 0 0-1 1v11a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V8a1 1 0 0 0-1-1zM10 6a2 2 0 0 1 4 0v1h-4V6zm8 15a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V9h2v1a1 1 0 0 0 2 0V9h4v1a1 1 0 0 0 2 0V9h2v12z"/>
                   </svg>
                 </div>
-                <h4 className="font-semibold mb-2">Distributor Network</h4>
-                <p className="text-muted-foreground text-sm">Bulk orders and wholesale</p>
+                <h4 className="font-semibold mb-2">Bulk Family Packs</h4>
+                <p className="text-muted-foreground text-sm">Save more with larger quantities</p>
               </Card>
               <Card className="p-6 border border-border">
                 <Phone className="h-12 w-12 text-primary mb-4 mx-auto" />
-                <h4 className="font-semibold mb-2">Direct Contact</h4>
-                <p className="text-muted-foreground text-sm">Expert guidance and support</p>
+                <h4 className="font-semibold mb-2">Expert Help</h4>
+                <p className="text-muted-foreground text-sm">Get advice for your home's needs</p>
               </Card>
             </div>
           </div>

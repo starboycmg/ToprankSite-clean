@@ -17,38 +17,38 @@ export default function ProductDetail() {
   const isToprank = productId === "toprank";
   const product = isToprank ? {
     name: "Toprank",
-    tagline: "Professional Insect Control",
+    tagline: "Nigeria's Most Trusted Home Protector",
     price: "From ₦2,500",
-    badge: "Primary Product",
+    badge: "Family Favorite",
     badgeClass: "bg-primary/10 text-primary",
     image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-    description: "Toprank is our flagship professional-grade insecticide designed for comprehensive pest control in residential and commercial settings. With proven effectiveness and regulatory compliance, it's trusted by Nigerian homes, offices, and shops.",
+    description: "Millions of Nigerian families trust Toprank to keep their homes safe from dangerous insects. Whether it's malaria-carrying mosquitoes or disease-spreading roaches, Toprank eliminates them fast so your family can sleep peacefully.",
     features: [
-      "Professional-grade formulation",
-      "Wide spectrum household pest control",
-      "NAFDAC & SON approved",
-      "Multiple application methods",
-      "Long-lasting protection",
-      "Cost-effective solution"
+      "Kills mosquitoes that spread malaria",
+      "Eliminates roaches, ants, and other pests",
+      "Safe for Nigerian families",
+      "Works in every room of your home",
+      "Protection lasts for weeks",
+      "Affordable for every family"
     ],
     certificate: "WP20150026",
     standard: "Q/FJBM 009-2013",
     itemNumber: "TR001"
   } : {
     name: "Vanish",
-    tagline: "Advanced Targeted Protection",
+    tagline: "The Future of Home Protection",
     price: "From ₦3,200",
-    badge: "New Product",
+    badge: "New & Improved",
     badgeClass: "bg-accent/20 text-accent-foreground",
     image: "https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-    description: "Vanish represents the latest innovation in targeted pest control technology. Featuring an enhanced formula designed for modern pest control challenges while maintaining environmental responsibility.",
+    description: "When stubborn pests won't leave your home, Vanish delivers the extra power Nigerian families need. This advanced formula works faster and stronger, giving your family the ultimate protection against the toughest insects.",
     features: [
-      "Enhanced targeting formula",
-      "Reduced environmental impact", 
-      "Quick-action formulation",
-      "Easy application system",
-      "Improved residual effect",
-      "Modern active ingredients"
+      "Kills pests faster than regular insecticides",
+      "Extra strong against stubborn insects", 
+      "Starts working in minutes",
+      "Simple spray application",
+      "Keeps working for weeks",
+      "Advanced protection technology"
     ],
     certificate: "Pending Registration",
     standard: "Enhanced Formula",

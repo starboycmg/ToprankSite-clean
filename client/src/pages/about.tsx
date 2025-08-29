@@ -8,25 +8,25 @@ export default function About() {
       <div className="container mx-auto px-4 lg:px-6">
         {/* Hero Section */}
         <div className="text-center mb-16">
-          <h1 className="text-4xl font-bold mb-4">About C‑SUCCESS MULTISERVICE LTD</h1>
+          <h1 className="text-4xl font-bold mb-4">Protecting Nigerian Families Since Day One</h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Your trusted partner in professional pest control solutions for Nigerian homes and commercial spaces
+            We understand the daily battle Nigerian families face against dangerous insects. That's why we bring you the most effective home protection available.
           </p>
         </div>
 
         {/* Company Overview */}
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
           <div>
-            <h2 className="text-3xl font-bold mb-6">Our Story</h2>
+            <h2 className="text-3xl font-bold mb-6">Fighting for Nigerian Families</h2>
             <p className="text-lg text-muted-foreground mb-6">
-              Based in Aba, Abia State, Nigeria, C‑SUCCESS MULTISERVICE LIMITED is committed to 
-              providing effective pest control solutions that meet the highest standards of quality and safety.
+              Every Nigerian family deserves to feel safe in their own home. From our base in Aba, Abia State, 
+              we've made it our mission to eliminate the insects that disrupt your family's peace and health.
             </p>
             
             <p className="text-muted-foreground mb-8">
-              We partner with international manufacturers to bring world-class insecticide products 
-              to the Nigerian market, ensuring homes, offices, and shops have access to reliable, 
-              safe, and effective pest control solutions.
+              We work with the world's best manufacturers to bring you insecticides that actually work. 
+              No more sleepless nights from mosquitoes. No more embarrassment from roaches. 
+              Just effective protection that keeps your family safe.
             </p>
 
             <div className="space-y-4">
@@ -69,9 +69,9 @@ export default function About() {
             <CardContent className="p-8">
               <h3 className="text-xl font-bold mb-4 text-primary">Our Mission</h3>
               <p className="text-muted-foreground">
-                To provide Nigerian homes and commercial spaces with reliable, safe, and effective 
-                pest control solutions that protect indoor environments and improve quality of life while 
-                maintaining environmental responsibility.
+                To give every Nigerian family the power to protect their home from dangerous insects. 
+                We believe your family deserves to sleep peacefully, eat safely, and live comfortably 
+                without fear of disease-carrying pests.
               </p>
             </CardContent>
           </Card>
@@ -80,9 +80,9 @@ export default function About() {
             <CardContent className="p-8">
               <h3 className="text-xl font-bold mb-4">Our Vision</h3>
               <p className="text-muted-foreground">
-                To be Nigeria's leading distributor of premium pest control products, 
-                recognized for quality, reliability, and exceptional customer service 
-                across residential and commercial markets.
+                To be the name every Nigerian family trusts when they need real protection. 
+                When insects threaten your home, you should think of us first—because we deliver 
+                results that keep your family safe and your home comfortable.
               </p>
             </CardContent>
           </Card>

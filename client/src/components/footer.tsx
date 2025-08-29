@@ -14,13 +14,13 @@ export function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="font-semibold">C‑SUCCESS MULTISERVICE LTD</span>
-                <span className="text-sm text-muted-foreground">Quality Pest Control Solutions</span>
+                <span className="text-sm text-muted-foreground">Protecting Nigerian Homes</span>
               </div>
             </div>
 
             <p className="text-muted-foreground mb-6 max-w-md">
-              Professional insecticide solutions for Nigerian homes and commercial spaces. 
-              NAFDAC and SON approved products you can trust.
+              Keeping Nigerian families safe from dangerous insects. 
+              NAFDAC and SON approved protection your home deserves.
             </p>
 
             {/* Regulatory Information */}

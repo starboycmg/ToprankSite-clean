@@ -32,9 +32,10 @@ export default function Contact() {
     <div className="py-24">
       <div className="container mx-auto px-4 lg:px-6">
         <div className="text-center mb-16">
-          <h1 className="text-4xl font-bold mb-4">Get in Touch</h1>
+          <h1 className="text-4xl font-bold mb-4">We're Here to Help Your Family</h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Have questions about our products? Need expert advice? Our customer care team is here to help.
+            Worried about insects in your home? Need advice on protecting your family? 
+            Our experts understand Nigerian homes and will help you choose the right protection.
           </p>
         </div>
 
@@ -220,10 +221,10 @@ export default function Contact() {
           <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             <Card>
               <CardContent className="p-6">
-                <h4 className="font-semibold mb-2">How do I know which product is right for me?</h4>
+                <h4 className="font-semibold mb-2">Which product is best for my home?</h4>
                 <p className="text-muted-foreground text-sm">
-                  Our customer care team can help you choose the right product based on your specific pest control needs. 
-                  Contact us for personalized recommendations.
+                  Every home is different. Tell us about your pest problems and we'll recommend the perfect solution 
+                  to keep your family safe and comfortable.
                 </p>
               </CardContent>
             </Card>
@@ -240,10 +241,10 @@ export default function Contact() {
             
             <Card>
               <CardContent className="p-6">
-                <h4 className="font-semibold mb-2">Are your products safe for home use?</h4>
+                <h4 className="font-semibold mb-2">Are these products safe around my children?</h4>
                 <p className="text-muted-foreground text-sm">
-                  Our products are designed for residential and indoor use. Always follow safety instructions and keep products away from children. 
-                  For specific safety questions, please contact our technical support team.
+                  We understand your concern for your family's safety. When used properly, our products protect your children 
+                  from dangerous disease-carrying insects while keeping them safe. Always follow our instructions.
                 </p>
               </CardContent>
             </Card>

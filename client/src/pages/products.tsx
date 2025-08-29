@@ -9,9 +9,9 @@ export default function Products() {
     <div className="py-24">
       <div className="container mx-auto px-4 lg:px-6">
         <div className="text-center mb-16">
-          <h1 className="text-4xl font-bold mb-4">Our Products</h1>
+          <h1 className="text-4xl font-bold mb-4">Powerful Home Protection</h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Professional insecticide solutions designed for Nigerian residential and commercial spaces
+            The insecticides Nigerian families trust to eliminate dangerous pests and keep their homes safe
           </p>
         </div>
 
@@ -33,26 +33,26 @@ export default function Products() {
               </div>
 
               <p className="text-muted-foreground mb-6">
-                Our flagship insecticide with proven effectiveness against a wide range of household pests. 
-                Trusted by Nigerian homes, offices, and shops for reliable protection.
+                Nigeria's #1 choice for home protection. Toprank kills mosquitoes, roaches, ants, and other dangerous pests 
+                that threaten your family's health. Trusted by millions of Nigerian families.
               </p>
 
               <div className="space-y-3 mb-6">
                 <div className="flex items-center text-sm">
                   <Check className="h-4 w-4 text-primary mr-2" />
-                  Professional-grade formulation
+                  Kills mosquitoes that carry malaria
                 </div>
                 <div className="flex items-center text-sm">
                   <Check className="h-4 w-4 text-primary mr-2" />
-                  Wide spectrum pest control
+                  Eliminates roaches and ants completely
                 </div>
                 <div className="flex items-center text-sm">
                   <Check className="h-4 w-4 text-primary mr-2" />
-                  NAFDAC & SON approved
+                  Safe for Nigerian families
                 </div>
                 <div className="flex items-center text-sm">
                   <Check className="h-4 w-4 text-primary mr-2" />
-                  Multiple application methods
+                  Works in any room of your home
                 </div>
               </div>
 
@@ -95,8 +95,8 @@ export default function Products() {
               </div>
 
               <p className="text-muted-foreground mb-6">
-                Our latest innovation in targeted pest control. Advanced formulation designed 
-                for modern challenges in homes, offices, and commercial spaces.
+                The future of home protection is here. Vanish delivers faster, stronger action against stubborn pests 
+                that refuse to leave your home. Perfect for Nigerian families who demand the best.
               </p>
 
               <div className="space-y-3 mb-6">
@@ -149,10 +149,10 @@ export default function Products() {
 
         {/* Call to Action Section */}
         <div className="text-center bg-secondary/30 rounded-2xl p-12">
-          <h3 className="text-2xl font-bold mb-4">Need Help Choosing?</h3>
+          <h3 className="text-2xl font-bold mb-4">Protect Your Family Today</h3>
           <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Our expert team can help you select the right product for your specific needs. 
-            Contact us for personalized recommendations.
+            Don't let dangerous insects threaten your family's health and peace of mind. 
+            Our experts will help you choose the right protection for your home.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
