@@ -23,10 +23,7 @@ export default function Home() {
                 <span className="text-primary"> Toprank Insecticide!</span>
               </h1>
 
-              <p className="text-lg text-muted-foreground mb-8 max-w-lg">
-                Keep your family safe from dangerous insects. Toprank delivers powerful, 
-                reliable protection that Nigerian families trust every day.
-              </p>
+              <p className="text-lg text-muted-foreground mb-8 max-w-lg">Keep your family and space free from insects today! Toprank delivers effective and reliable protection that Nigerian families trust every day.</p>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <Button size="lg" className="hover-scale" data-testid="find-retailer-cta">
@@ -98,7 +95,6 @@ export default function Home() {
           </Card>
         </div>
       </section>
-
       {/* Products Preview */}
       <section className="py-24 bg-secondary/30">
         <div className="container mx-auto px-4 lg:px-6">
