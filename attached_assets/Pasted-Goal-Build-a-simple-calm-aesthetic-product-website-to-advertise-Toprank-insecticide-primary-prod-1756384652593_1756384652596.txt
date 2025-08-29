@@ -1,0 +1,213 @@
+Goal: Build a simple, calm, aesthetic product website to advertise Toprank insecticide (primary product) and Vanish insecticide (new product) — both marketed by C‑SUCCESS MULTISERVICE LTD. Keep the site clean and professional; avoid complex 3D animations. Prioritize clarity, conversions, and trust.
+
+Project summary
+
+Company: C‑SUCCESS MULTISERVICE LIMITED
+
+Primary products to advertise: Toprank (main focus) and Vanish (new, secondary)
+
+Primary market: Nigeria (design and copy must feel local; Naira formatting)
+
+Tone / feel: calm, aesthetic, seamless, trustworthy, and professional
+
+Design constraints: simple micro-animations only (fade, slide, gentle scale). No complex 3D or heavy animations.
+
+Provided assets from client: brand logos and PNG product images (may be low/medium resolution)
+
+Legal & regulatory details (must appear on product pages or a regulatory / certificate block)
+
+Department of Agriculture Agrochemical Registers Certificate: WP20150026
+
+Carry Quit Standard: Q/FJBM 009-2013
+
+Item Number: TR001
+
+Manufacturer: FUJIAN BENMA DAILYCHEMICALS LTD
+
+Manufacturer Address: 38-40 Xukeng Industrial Zone, Luoshan Town, Jinjiang City, Fujian Province, China
+
+Marketed by: C‑Success Multi Services LTD.
+
+Marketed by Address: 4 Georges Street By Port Harcourt Road, Aba, Aba South, Abia, Nigeria
+
+Customer Care Lines: (+234) 08131112348, 09096022577
+
+Customer Care Email: toprankproducts@gmail.com
+
+Approvals: NAFDAC AND SON Approved (displayed as: "NAFDAC AND SON Approved" on product pages and marketing blocks).
+
+Implementation note: Add a clear block on each product detail page showing the above certificate number and manufacturer, and a footer/contact area with the customer care phone numbers & email.
+
+Core requirements (simple & direct)
+
+Pages: Home, Products (listing), Product detail (Toprank & Vanish each), About (company + regulatory block), Contact (form + contact cards), Distributor Signup (form + admin notification / distributor inquiry management), Blog/Resources (optional), 404, Privacy & Terms.
+
+Primary CTA: For Toprank — “Find a retailer / Contact Us / Request Stock”; For Vanish — "Learn More / Try Vanish". Provide one primary and one secondary CTA per page.
+
+Responsiveness: Mobile-first design.
+
+Accessibility: Keyboard nav, alt tags, aria roles, color contrast minimum AA.
+
+Performance: Keep it lightweight. Optimize images and lazy-load. No heavy JS frameworks beyond chosen stack.
+
+SEO basics: Unique titles/descriptions, OpenGraph, robots.txt, sitemap.xml.
+
+Analytics & privacy: Add a simple analytics (Google Analytics or Plausible) and a minimal privacy policy template.
+
+Recommended tech stack (developer choice allowed)
+
+Frontend: Next.js with TypeScript (preferred) or plain React. Server-side rendering or static generation for SEO-friendly pages.
+
+Styling: Tailwind CSS (or CSS modules). Keep animations subtle (Framer Motion optional but minimal).
+
+Hosting: Vercel or Netlify (free tier).
+
+CMS/content: Markdown files for blog and product details, or a lightweight free CMS (Netlify CMS or similar) — keep content editable for a non-technical user.
+
+Forms: Netlify Forms or a simple email webhook (no paid services by default).
+
+Image & asset strategy (explicit — client will only provide logos + PNGs)
+
+Problem: Client only supplies logos + PNGs (may be low-res).
+
+Required workflow (developer must follow):
+
+Upscale provided PNGs using open-source tools (Real-ESRGAN or similar) to at least 1200px width for thumbnails where possible.
+
+Background removal & studio composition: Remove backgrounds and place products on neutral studio backgrounds for product shots.
+
+Generate 3 images per product (Toprank & Vanish) using an image-generation model (open-source Stable Diffusion or similar) when needed: a studio shot, a lifestyle/context shot (no identifiable faces), and a close-up detail shot. Save long edge = 2048px.
+
+Tag & document AI images: Put all AI-generated images under /assets/ai_generated_images/ and include a prompts.json describing the prompt used for each generated image and generation parameters.
+
+Optimization: Export WebP/AVIF versions with responsive srcset and lazy-loading.
+
+Metadata: Provide a short text file next to each generated image describing the source/rights (e.g., "AI-generated with Stable Diffusion vX; composited with client PNG; for marketing use only").
+
+Important: Clearly label AI-generated images in the site repo and on an internal README.
+
+Design & UI rules (calm & aesthetic)
+
+Color palette: suggest muted calm colors; default to white/soft-gray background, one primary brand color (from provided logo), subtle accent for CTAs. Keep high contrast for text.
+
+Typography: 1 clean display font for headings + 1 readable sans for body (Google Fonts only). Provide fallback stacks.
+
+Spacing: generous whitespace to create a calm feel.
+
+Imagery: clean studio product images and one banner hero per product (desktop + mobile variants).
+
+Animations: micro-interactions only — gentle fades, subtle slide-up on scroll, button hover scale 1.03. No parallax or 3D.
+
+Header: compact sticky header with logo, nav, and CTA.
+
+Footer: contact block with the regulatory certificate summary and customer care details.
+
+Content & copy (developer deliverable)
+
+Draft short, localised Nigerian English copy for:
+
+Home hero (focus on Toprank strength and reliability)
+
+Product pages (Toprank product benefits, usage instructions, safety notes, certificate number)
+
+"New product" banner for Vanish (short explanation & call-to-action to learn more)
+
+About / Company paragraph with address
+
+Contact & customer care microcopy
+
+Provide CTA variations for testing.
+
+Suggested hero tagline examples (developer can refine):
+
+"Toprank — Trusted insect control for farms & homes"
+
+"Vanish — The new choice in targeted insect protection"
+
+Acceptance criteria & deliverables (simple)
+
+Minimum deliverables:
+
+GitHub repo with source code and clear README (how to run, build, deploy).
+
+Production deployment URL (Vercel/Netlify).
+
+/assets/ folder containing originals, upscaled images, and ai_generated_images/ with prompt metadata.
+
+design_system.md with colors, fonts, spacing, button variants, and component examples.
+
+Product pages for Toprank and Vanish with regulatory & contact info present.
+
+Contact page with working form (submits email or webhook) and visible customer care numbers.
+
+Simple SEO + sitemap.xml and robots.txt.
+
+Short handoff.md describing how a non-technical user edits product copy/images.
+
+QA checklist (must pass before handoff):
+
+✅ Mobile and desktop layouts tested
+
+✅ No console errors in production build
+
+✅ Images optimized & lazy-loaded
+
+✅ Contact form works and sends to designated email/webhook
+
+✅ Accessibility smoke checks (tab navigation, alt text present)
+
+✅ Regulatory certificate & customer care details visible in footer & product pages
+
+Communication and assumptions
+
+Use only free/open-source tools unless you ask the client and get approval for paid services.
+
+Assume the client will only provide logos and PNGs. Use the image workflow above as needed.
+
+Provide one short paragraph in the submission listing assumptions and any tradeoffs made (e.g., "No paid CDN used — images served from Vercel with caching").
+
+Extra (optional) deliverables — nice to have
+
+1–2 short banner templates (PNG) for social sharing
+
+A 60–90 second screencast (MP4) showing the site and how to edit product copy
+
+Lightweight blog with 2 example posts about product usage & safety
+
+Final note to developer
+
+Build a calm, trustworthy product brochure site that centers Toprank and introduces Vanish clearly. Keep interactions minimal and the UI focused on product trust signals (certificate number, manufacturer, contact lines). Tag all AI-generated assets and document the prompts used.
+
+End of prompt — Please respond with a clear plan of milestones (2–4 sprints), a short list of any additional assets needed (if any), and an expected handoff package.
+
+
+
+
+Additions (user requested)
+New assets to include (from client)
+
+Facebook video of Toprank ad (client will provide link or video file).
+
+Toprank product PNG(s) (provided by client).
+
+Vanish flyer (provided by client).
+
+Developer instructions for these assets:
+
+Embed the Facebook video on the Toprank product page and the home hero section (mobile-friendly embed). If the client provides the raw MP4, host it under /assets/videos/toprank_ad.mp4 and use an HTML5 <video> tag with controls and poster image. If the client provides only a Facebook link, embed using the Facebook video embed snippet (make sure to use privacy-friendly embed options and provide a fallback poster image).
+
+Use the provided Toprank PNG(s) as source assets for upscaling/background removal as previously described.
+
+Use the Vanish flyer as a promotional asset; create both a full-width hero banner (desktop) and a cropped mobile banner from the flyer.
+
+Research task (developer brief)
+
+Perform lightweight online research to gather marketing context and social proof for Toprank: official social accounts, seller listings, and manufacturer details. Add a “Where to buy” section with links to verified retail listings and social pages if available.
+
+Add a “Certifications & Approvals” block to product pages. If the client supplies NAFDAC / SON certificate images or registration numbers, display them with badges and a short verification note ("Registration verified with documents provided").
+
+If the client claims NAFDAC/SON approval but cannot provide certificate images or registration numbers, add a small note: "Approval claims submitted by manufacturer/marketer — awaiting verification." and advise the client to provide the certificate scans for placement on the site.
+
+Note about NAFDAC & SON approval
+
+The client stated that Toprank is NAFDAC and SON approved. Developer should request the certificate images or official registration numbers from the client and (optionally) verify against the NAFDAC/SON public registers. If verification is not possible before launch, the site must clearly indicate whether approval is "documented" or "claimed by marketer".
