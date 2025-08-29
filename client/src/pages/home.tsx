@@ -25,7 +25,7 @@ export default function Home() {
               </h1>
 
               <p className="text-lg text-muted-foreground mb-8 max-w-lg">
-                Professional-grade pest control for Nigerian farms and homes. 
+                Professional-grade pest control for Nigerian homes, offices, and shops. 
                 Proven effectiveness with regulatory compliance you can trust.
               </p>
 
@@ -106,7 +106,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold mb-4">Our Product Range</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Professional insecticide solutions designed for Nigerian agricultural and domestic needs
+              Professional insecticide solutions designed for Nigerian residential and commercial spaces
             </p>
           </div>
 
@@ -127,8 +127,8 @@ export default function Home() {
                 </div>
 
                 <p className="text-muted-foreground mb-4">
-                  Trusted insect control for farms and homes. Professional-grade formulation 
-                  with proven effectiveness against a wide range of agricultural pests.
+                  Trusted insect control for homes and commercial spaces. Professional-grade formulation 
+                  with proven effectiveness against a wide range of household and indoor pests.
                 </p>
 
                 <div className="bg-secondary/50 rounded-lg p-4 mb-4">
