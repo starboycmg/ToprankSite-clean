@@ -60,14 +60,14 @@ export default function Terms() {
             <CardContent className="p-8">
               <h2 className="text-2xl font-bold mb-4">Product Safety and Liability</h2>
               <p className="text-muted-foreground mb-4">
-                Our products are designed for professional and domestic pest control use. Users must:
+                Our products are designed for residential and commercial indoor pest control use. Users must:
               </p>
               <ul className="list-disc pl-6 text-muted-foreground space-y-1">
                 <li>Read and follow all product labels and safety instructions</li>
                 <li>Use appropriate personal protective equipment</li>
                 <li>Store products safely away from children and pets</li>
                 <li>Comply with local regulations and application guidelines</li>
-                <li>Seek professional advice for commercial applications</li>
+                <li>Follow application guidelines for indoor use</li>
               </ul>
               <p className="text-muted-foreground mt-4">
                 C‑SUCCESS MULTISERVICE LTD is not liable for damages resulting from improper use 

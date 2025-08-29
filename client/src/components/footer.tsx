@@ -19,7 +19,7 @@ export function Footer() {
             </div>
 
             <p className="text-muted-foreground mb-6 max-w-md">
-              Professional insecticide solutions for Nigerian agriculture and households. 
+              Professional insecticide solutions for Nigerian homes and commercial spaces. 
               NAFDAC and SON approved products you can trust.
             </p>
 

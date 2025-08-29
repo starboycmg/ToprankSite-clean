@@ -10,7 +10,7 @@ export default function About() {
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold mb-4">About C‑SUCCESS MULTISERVICE LTD</h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Your trusted partner in professional pest control solutions for Nigerian agriculture and households
+            Your trusted partner in professional pest control solutions for Nigerian homes and commercial spaces
           </p>
         </div>
 
@@ -25,7 +25,7 @@ export default function About() {
             
             <p className="text-muted-foreground mb-8">
               We partner with international manufacturers to bring world-class insecticide products 
-              to the Nigerian market, ensuring farmers and households have access to reliable, 
+              to the Nigerian market, ensuring homes, offices, and shops have access to reliable, 
               safe, and effective pest control solutions.
             </p>
 
@@ -69,8 +69,8 @@ export default function About() {
             <CardContent className="p-8">
               <h3 className="text-xl font-bold mb-4 text-primary">Our Mission</h3>
               <p className="text-muted-foreground">
-                To provide Nigerian farmers and households with reliable, safe, and effective 
-                pest control solutions that protect crops, homes, and livelihoods while 
+                To provide Nigerian homes and commercial spaces with reliable, safe, and effective 
+                pest control solutions that protect indoor environments and improve quality of life while 
                 maintaining environmental responsibility.
               </p>
             </CardContent>
@@ -82,7 +82,7 @@ export default function About() {
               <p className="text-muted-foreground">
                 To be Nigeria's leading distributor of premium pest control products, 
                 recognized for quality, reliability, and exceptional customer service 
-                across agricultural and domestic markets.
+                across residential and commercial markets.
               </p>
             </CardContent>
           </Card>

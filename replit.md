@@ -1,6 +1,6 @@
 # Overview
 
-This is a modern full-stack web application for C‑SUCCESS MULTISERVICE LTD, a Nigerian insecticide company that markets Toprank and Vanish pest control products. The application serves as a professional product website with features for product showcasing, contact management, distributor applications, and regulatory compliance display. Built with a React frontend and Express backend, it emphasizes clean design, accessibility, and mobile-first responsiveness while maintaining NAFDAC and SON regulatory compliance requirements.
+This is a modern full-stack web application for C‑SUCCESS MULTISERVICE LTD, a Nigerian insecticide company that markets Toprank and Vanish pest control products specifically for residential and commercial indoor use (homes, offices, shops). The application serves as a professional product website with features for product showcasing, contact management, distributor applications, and regulatory compliance display. Built with a React frontend and Express backend, it emphasizes clean design, accessibility, and mobile-first responsiveness while maintaining NAFDAC and SON regulatory compliance requirements.
 
 # User Preferences
 
@@ -44,8 +44,8 @@ Preferred communication style: Simple, everyday language.
 
 ## Content Management
 - **Regulatory Compliance**: Structured display of NAFDAC/SON certifications and manufacturer information
-- **Product Information**: Detailed product pages for Toprank (primary) and Vanish (new) insecticides
-- **Nigerian Market Focus**: Naira currency formatting and locally relevant content
+- **Product Information**: Detailed product pages for Toprank (primary) and Vanish (new) insecticides for residential/commercial indoor use
+- **Nigerian Market Focus**: Naira currency formatting and locally relevant content targeting homes, offices, and shops
 - **SEO Optimization**: Meta tags, Open Graph, and structured content for search visibility
 
 # External Dependencies

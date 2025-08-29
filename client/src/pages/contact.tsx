@@ -240,9 +240,9 @@ export default function Contact() {
             
             <Card>
               <CardContent className="p-6">
-                <h4 className="font-semibold mb-2">Are your products safe for use around children?</h4>
+                <h4 className="font-semibold mb-2">Are your products safe for home use?</h4>
                 <p className="text-muted-foreground text-sm">
-                  Always follow safety instructions and keep products away from children. 
+                  Our products are designed for residential and indoor use. Always follow safety instructions and keep products away from children. 
                   For specific safety questions, please contact our technical support team.
                 </p>
               </CardContent>

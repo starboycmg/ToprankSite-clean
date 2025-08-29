@@ -22,10 +22,10 @@ export default function ProductDetail() {
     badge: "Primary Product",
     badgeClass: "bg-primary/10 text-primary",
     image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-    description: "Toprank is our flagship professional-grade insecticide designed for comprehensive pest control in agricultural and domestic settings. With proven effectiveness and regulatory compliance, it's trusted by Nigerian farmers and households.",
+    description: "Toprank is our flagship professional-grade insecticide designed for comprehensive pest control in residential and commercial settings. With proven effectiveness and regulatory compliance, it's trusted by Nigerian homes, offices, and shops.",
     features: [
       "Professional-grade formulation",
-      "Wide spectrum pest control",
+      "Wide spectrum household pest control",
       "NAFDAC & SON approved",
       "Multiple application methods",
       "Long-lasting protection",
@@ -136,8 +136,8 @@ export default function ProductDetail() {
                     <h4 className="font-semibold mb-2">Application Rate</h4>
                     <p className="text-muted-foreground">
                       {isToprank ? 
-                        "Mix 10-15ml per liter of water for general pest control. For heavy infestations, increase to 20ml per liter." :
-                        "Use 5-10ml per liter of water for targeted application. Spray directly on affected areas."
+                        "Mix 10-15ml per liter of water for general household pest control. For heavy infestations, increase to 20ml per liter." :
+                        "Use 5-10ml per liter of water for targeted indoor application. Spray directly on affected areas."
                       }
                     </p>
                   </div>
@@ -145,8 +145,8 @@ export default function ProductDetail() {
                   <div>
                     <h4 className="font-semibold mb-2">Application Method</h4>
                     <p className="text-muted-foreground">
-                      Apply using spray equipment during early morning or late evening hours. 
-                      Ensure uniform coverage of target areas. Avoid application during windy conditions.
+                      Apply using spray equipment in well-ventilated areas. 
+                      Ensure uniform coverage of affected indoor areas. Test on small areas first before full application.
                     </p>
                   </div>
                   

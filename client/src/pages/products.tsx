@@ -11,7 +11,7 @@ export default function Products() {
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold mb-4">Our Products</h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Professional insecticide solutions designed for Nigerian agricultural and domestic needs
+            Professional insecticide solutions designed for Nigerian residential and commercial spaces
           </p>
         </div>
 
@@ -33,8 +33,8 @@ export default function Products() {
               </div>
 
               <p className="text-muted-foreground mb-6">
-                Our flagship insecticide with proven effectiveness against a wide range of pests. 
-                Trusted by Nigerian farmers and households for reliable protection.
+                Our flagship insecticide with proven effectiveness against a wide range of household pests. 
+                Trusted by Nigerian homes, offices, and shops for reliable protection.
               </p>
 
               <div className="space-y-3 mb-6">
@@ -96,7 +96,7 @@ export default function Products() {
 
               <p className="text-muted-foreground mb-6">
                 Our latest innovation in targeted pest control. Advanced formulation designed 
-                for modern challenges in domestic and commercial settings.
+                for modern challenges in homes, offices, and commercial spaces.
               </p>
 
               <div className="space-y-3 mb-6">

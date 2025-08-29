@@ -170,7 +170,7 @@ export default function Home() {
 
                 <p className="text-muted-foreground mb-4">
                   The new choice in targeted insect protection. Advanced formulation 
-                  designed for modern pest control challenges in domestic and commercial settings.
+                  designed for modern pest control challenges in homes, offices, and shops.
                 </p>
 
                 <div className="space-y-2 mb-4">
