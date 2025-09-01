@@ -82,14 +82,19 @@ export default function Home() {
               <p className="text-muted-foreground text-center mb-6">Professional demonstration of Toprank effectiveness</p>
             </CardContent>
 
-            <div className="aspect-video bg-secondary/50 flex items-center justify-center">
-              <div className="text-center">
-                <Play className="h-16 w-16 text-primary mb-4 mx-auto" />
-                <p className="text-muted-foreground">Facebook Video Embed</p>
-                <p className="text-sm text-muted-foreground mt-2">
-                  Placeholder for client-provided Facebook video
-                </p>
-              </div>
+            <div className="aspect-video bg-secondary/50">
+              <iframe
+                src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F387135142132311&show_text=false&width=560&t=0"
+                width="100%"
+                height="100%"
+                style={{ border: "none", overflow: "hidden" }}
+                scrolling="no"
+                frameBorder="0"
+                allowFullScreen={true}
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                title="Toprank Insecticide Demonstration"
+                className="rounded-lg"
+              />
             </div>
           </Card>
         </div>
