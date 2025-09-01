@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Shield, Store, Play, Check, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
+import toprankBottleGif from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8Ivu-unscreen_1756732736315.gif";
 
 export default function Home() {
   return (
@@ -63,7 +64,7 @@ export default function Home() {
                       {/* Spinning bottle video */}
                       <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-xl bg-gradient-to-br from-primary/20 via-background to-accent/20">
                         <img 
-                          src="@assets/AQN3NLEGxCcbX452UyYzHlsG8S8Ivu-unscreen_1756732736315.gif"
+                          src={toprankBottleGif}
                           alt="Toprank insecticide bottle 360-degree product view" 
                           className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
                         />
