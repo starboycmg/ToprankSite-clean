@@ -106,12 +106,12 @@ export default function Home() {
         {/* Product Video Section */}
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16">
           <Card className="shadow-lg border border-border overflow-hidden">
-            <CardContent className="p-4 sm:p-6">
-              <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-center">Discover Toprank's Power</h2>
-              <p className="text-sm sm:text-base text-muted-foreground text-center mb-4 sm:mb-6">Watch how Toprank protects Nigerian homes from dangerous pests</p>
+            <CardContent className="p-6 sm:p-8 lg:p-10">
+              <h2 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-center">Discover Toprank's Power</h2>
+              <p className="text-sm sm:text-base text-muted-foreground text-center mb-6 sm:mb-8">Watch how Toprank protects Nigerian homes from dangerous pests</p>
             </CardContent>
 
-            <div className="aspect-video">
+            <div className="aspect-video px-4 sm:px-6 lg:px-8 pb-4 sm:pb-6 lg:pb-8">
               <iframe
                 src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F387135142132311&show_text=false&width=560&t=0"
                 width="100%"
