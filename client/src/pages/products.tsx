@@ -20,9 +20,9 @@ export default function Products() {
           <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
             <div className="relative overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-                alt="Home interior treatment with Toprank insecticide for family protection" 
-                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                src="/attached_assets/tprnk_2bottles_1756751150707.jpg" 
+                alt="Toprank Insecticide bottles showing 300ml and 600ml sizes with eagle logo branding" 
+                className="w-full h-64 object-contain bg-white group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </div>
