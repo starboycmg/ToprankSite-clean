@@ -53,43 +53,44 @@ export default function Home() {
             {/* Hero Product Video */}
             <div className="fade-in">
               <div className="relative">
-                {/* Floating container with gradient background */}
-                <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-primary/20 bg-gradient-to-br from-primary/5 via-secondary/50 to-accent/10 backdrop-blur-sm">
-                  {/* Animated floating effect */}
-                  <div className="animate-pulse absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 opacity-30"></div>
+                {/* Clean floating container */}
+                <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-primary/20 bg-gradient-to-br from-background/80 via-background/70 to-secondary/20 backdrop-blur-lg">
+                  {/* Subtle animated effect */}
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-accent/5 opacity-50"></div>
                   
                   {/* Video container */}
-                  <div className="relative p-8 bg-gradient-to-b from-background/80 to-background/60">
-                    <div className="relative mx-auto max-w-sm">
+                  <div className="relative p-12 bg-gradient-to-b from-background/95 to-background/90">
+                    <div className="relative mx-auto max-w-md">
                       {/* Spinning bottle video */}
-                      <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-xl bg-gradient-to-br from-primary/20 via-background to-accent/20">
+                      <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-white/95 backdrop-blur-sm border border-primary/10">
                         <img 
                           src={toprankBottleGif}
                           alt="Toprank insecticide bottle 360-degree product view" 
-                          className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
+                          className="w-full h-full object-contain p-4 hover:scale-105 transition-transform duration-700 ease-out"
+                          style={{ 
+                            imageRendering: 'crisp-edges',
+                            filter: 'contrast(1.1) brightness(1.05) saturate(1.1)'
+                          }}
                         />
-                        
-                        {/* Subtle overlay for better contrast */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-background/20 via-transparent to-background/10 pointer-events-none"></div>
                       </div>
                       
-                      {/* Floating glow effect */}
-                      <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 to-accent/20 rounded-2xl blur-xl opacity-50 animate-pulse"></div>
+                      {/* Clean floating glow effect */}
+                      <div className="absolute -inset-6 bg-gradient-to-r from-primary/15 to-accent/15 rounded-3xl blur-2xl opacity-60"></div>
                     </div>
                     
-                    {/* Product info with bold styling */}
-                    <div className="text-center mt-6 relative z-10">
-                      <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-1 rounded-full text-sm font-medium mb-3 border border-primary/20">
-                        <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+                    {/* Clean product info */}
+                    <div className="text-center mt-8 relative z-10">
+                      <div className="inline-flex items-center gap-2 bg-primary/15 text-primary px-6 py-2 rounded-full text-sm font-semibold mb-4 border border-primary/30 shadow-sm">
+                        <div className="w-2 h-2 bg-primary rounded-full"></div>
                         Certificate: WP20150026
                       </div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2 tracking-tight">Toprank Professional</h3>
-                      <p className="text-muted-foreground font-medium">Nigeria's Most Trusted Protection</p>
+                      <h3 className="text-3xl font-bold text-foreground mb-3 tracking-tight">Toprank Professional</h3>
+                      <p className="text-muted-foreground font-semibold text-lg">Nigeria's Most Trusted Protection</p>
                     </div>
                   </div>
                   
-                  {/* Decorative border glow */}
-                  <div className="absolute inset-0 rounded-2xl border-2 border-gradient-to-r from-primary/40 via-accent/40 to-primary/40 pointer-events-none"></div>
+                  {/* Clean border highlight */}
+                  <div className="absolute inset-0 rounded-3xl border border-primary/30 pointer-events-none"></div>
                 </div>
 
                 {/* Enhanced floating badge */}
