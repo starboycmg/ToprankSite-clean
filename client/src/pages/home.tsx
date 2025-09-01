@@ -14,17 +14,17 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 lg:items-start min-h-[calc(100vh-8rem)]">
             {/* Hero Content */}
             <div className="fade-in order-1 lg:order-1 flex flex-col justify-center lg:justify-start lg:pt-8">
-              <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-4 sm:mb-6 text-xs sm:text-sm">
-                <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
-                NAFDAC & SON Approved
-              </Badge>
-
               <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-4 sm:mb-6 leading-tight">
                 Protect your home with
                 <span className="text-primary"> Toprank Insecticide!</span>
               </h1>
 
-              <p className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 max-w-lg leading-relaxed">Keep your family and space free from insects today! Toprank delivers effective and reliable protection that Nigerian families trust every day.</p>
+              <p className="text-base sm:text-lg text-muted-foreground mb-4 sm:mb-6 max-w-lg leading-relaxed">Keep your family and space free from insects today! Toprank delivers effective and reliable protection that Nigerian families trust every day.</p>
+
+              <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-6 sm:mb-8 text-xs sm:text-sm w-fit">
+                <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
+                NAFDAC & SON Approved
+              </Badge>
 
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-8">
                 <Button size="lg" className="hover-scale w-full sm:w-auto" data-testid="find-retailer-cta">
