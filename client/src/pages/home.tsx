@@ -105,27 +105,25 @@ export default function Home() {
 
         {/* Product Video Section */}
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16">
-          <Card className="shadow-lg border border-border overflow-hidden">
-            <CardContent className="p-4 sm:p-6">
-              <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-center">Discover Toprank's Power</h2>
-              <p className="text-sm sm:text-base text-muted-foreground text-center mb-4 sm:mb-6">Watch how Toprank protects Nigerian homes from dangerous pests</p>
-            </CardContent>
+          <div className="text-center mb-6 sm:mb-8">
+            <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Discover Toprank's Power</h2>
+            <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6">Watch how Toprank protects Nigerian homes from dangerous pests</p>
+          </div>
 
-            <div className="aspect-video">
-              <iframe
-                src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F387135142132311&show_text=false&width=560&t=0"
-                width="100%"
-                height="100%"
-                style={{ border: "none", overflow: "hidden" }}
-                scrolling="no"
-                frameBorder="0"
-                allowFullScreen={true}
-                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                title="Toprank Insecticide Demonstration"
-                className="rounded-lg"
-              />
-            </div>
-          </Card>
+          <div className="aspect-video max-w-4xl mx-auto">
+            <iframe
+              src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F387135142132311&show_text=false&width=560&t=0"
+              width="100%"
+              height="100%"
+              style={{ border: "none", overflow: "hidden" }}
+              scrolling="no"
+              frameBorder="0"
+              allowFullScreen={true}
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+              title="Toprank Insecticide Demonstration"
+              className="rounded-lg"
+            />
+          </div>
         </div>
       </section>
       {/* Products Preview */}
