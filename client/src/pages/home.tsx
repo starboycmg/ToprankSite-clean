@@ -67,7 +67,7 @@ export default function Home() {
                 </Card>
 
                 <Badge className="absolute -top-4 -right-4 bg-accent text-accent-foreground">
-                  NEW: Vanish
+                  New Look!
                 </Badge>
               </div>
             </div>
