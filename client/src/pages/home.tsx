@@ -11,9 +11,9 @@ export default function Home() {
       {/* Hero Section */}
       <section className="min-h-screen bg-gradient-to-br from-background to-secondary/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-6 lg:pt-8 pb-16 sm:pb-20 lg:pb-24">
-          <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center min-h-[calc(100vh-8rem)]">
+          <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 lg:items-start min-h-[calc(100vh-8rem)]">
             {/* Hero Content */}
-            <div className="fade-in order-1 lg:order-1">
+            <div className="fade-in order-1 lg:order-1 flex flex-col justify-center lg:justify-start lg:pt-8">
               <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-4 sm:mb-6 text-xs sm:text-sm">
                 <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
                 NAFDAC & SON Approved
@@ -51,12 +51,12 @@ export default function Home() {
             </div>
 
             {/* Hero Product Video */}
-            <div className="fade-in order-2 lg:order-2">
+            <div className="fade-in order-2 lg:order-2 flex flex-col justify-center lg:justify-start">
               <div className="relative">
                 {/* Simple video container */}
                 <div className="relative">
                   {/* Video container */}
-                  <div className="relative p-4 sm:p-6 lg:p-8">
+                  <div className="relative p-4 sm:p-6 lg:p-4">
                     <div className="relative mx-auto max-w-xs sm:max-w-sm md:max-w-md">
                       {/* Simple bottle video */}
                       <div className="relative aspect-[3/4] rounded-lg overflow-hidden">
