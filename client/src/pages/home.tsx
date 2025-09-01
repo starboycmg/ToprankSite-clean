@@ -10,7 +10,7 @@ export default function Home() {
     <div>
       {/* Hero Section */}
       <section className="min-h-screen bg-gradient-to-br from-background to-secondary/30">
-        <div className="container mx-auto px-4 lg:px-6 pt-16 pb-24">
+        <div className="container mx-auto px-4 lg:px-6 pt-8 pb-24">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Hero Content */}
             <div className="fade-in">
