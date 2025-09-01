@@ -107,8 +107,8 @@ export default function Home() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16">
           <Card className="shadow-lg border border-border overflow-hidden">
             <CardContent className="p-4 sm:p-6">
-              <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-center">See Toprank in Action</h2>
-              <p className="text-sm sm:text-base text-muted-foreground text-center mb-4 sm:mb-6">Professional demonstration of Toprank effectiveness</p>
+              <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-center">Discover Toprank's Power</h2>
+              <p className="text-sm sm:text-base text-muted-foreground text-center mb-4 sm:mb-6">Watch how Toprank protects Nigerian homes from dangerous pests</p>
             </CardContent>
 
             <div className="aspect-video bg-secondary/50">
