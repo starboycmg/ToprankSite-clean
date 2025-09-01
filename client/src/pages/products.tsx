@@ -65,11 +65,7 @@ export default function Products() {
                 </div>
               </div>
 
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-3xl font-bold text-primary">From ₦2,500</p>
-                  <p className="text-sm text-muted-foreground">Multiple sizes available</p>
-                </div>
+              <div className="flex items-center justify-end">
                 <Link href="/products/toprank">
                   <Button size="lg" className="hover-scale" data-testid="toprank-details">
                     View Details
@@ -127,11 +123,7 @@ export default function Products() {
                 </div>
               </div>
 
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-3xl font-bold text-primary">From ₦3,200</p>
-                  <p className="text-sm text-muted-foreground">Launch pricing</p>
-                </div>
+              <div className="flex items-center justify-end">
                 <Link href="/products/vanish">
                   <Button 
                     size="lg" 

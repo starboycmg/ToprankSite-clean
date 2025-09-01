@@ -18,7 +18,6 @@ export default function ProductDetail() {
   const product = isToprank ? {
     name: "Toprank",
     tagline: "Nigeria's Most Trusted Home Protector",
-    price: "From ₦2,500",
     badge: "Family Favorite",
     badgeClass: "bg-primary/10 text-primary",
     image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
@@ -37,7 +36,6 @@ export default function ProductDetail() {
   } : {
     name: "Vanish",
     tagline: "The Future of Home Protection",
-    price: "From ₦3,200",
     badge: "New & Improved",
     badgeClass: "bg-accent/20 text-accent-foreground",
     image: "https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
@@ -85,9 +83,7 @@ export default function ProductDetail() {
               {product.description}
             </p>
             
-            <div className="text-3xl font-bold text-primary">
-              {product.price}
-            </div>
+
             
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="hover-scale" data-testid="find-retailer-product">
