@@ -76,10 +76,12 @@ export default function Home() {
                           onContextMenu={(e) => e.preventDefault()}
                         />
                         
-                        {/* Animated "New Look!" badge positioned on video */}
-                        <Badge className="absolute top-2 right-2 bg-gradient-to-r from-orange-500 to-red-500 text-white text-xs font-bold px-3 py-1 shadow-lg transform rotate-12 animate-pulse hover:scale-110 transition-transform duration-300 z-10">
-                          New Look!
-                        </Badge>
+                        {/* Soft animated "New Look!" badge positioned on video */}
+                        <div className="absolute top-3 right-3 z-10 animate-bounce">
+                          <Badge className="bg-gradient-to-br from-amber-400 via-orange-400 to-red-400 text-white text-xs font-medium px-4 py-1.5 rounded-full shadow-md transform rotate-6 hover:rotate-3 transition-all duration-700 ease-in-out border border-white/20 backdrop-blur-sm">
+                            <span className="drop-shadow-sm">New Look!</span>
+                          </Badge>
+                        </div>
                       </div>
                     </div>
                     
