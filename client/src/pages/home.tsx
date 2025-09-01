@@ -10,10 +10,10 @@ export default function Home() {
     <div>
       {/* Hero Section */}
       <section className="min-h-screen bg-gradient-to-br from-background to-secondary/30">
-        <div className="container mx-auto px-4 lg:px-6 pt-16 pb-24">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="container mx-auto px-4 lg:px-6 pt-8 pb-24">
+          <div className="grid lg:grid-cols-2 gap-12 items-start lg:items-center">
             {/* Hero Content */}
-            <div className="fade-in">
+            <div className="fade-in lg:pt-12">
               <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-6">
                 <Shield className="mr-2 h-4 w-4" />
                 NAFDAC & SON Approved
@@ -51,7 +51,7 @@ export default function Home() {
             </div>
 
             {/* Hero Product Video */}
-            <div className="fade-in">
+            <div className="fade-in lg:-mt-8">
               <div className="relative">
                 {/* Simple video container */}
                 <div className="relative">
