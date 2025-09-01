@@ -66,7 +66,14 @@ export default function Home() {
                           loop
                           muted
                           playsInline
-                          className="w-full h-full object-contain"
+                          disablePictureInPicture
+                          controls={false}
+                          className="w-full h-full object-contain pointer-events-none"
+                          style={{ 
+                            outline: 'none',
+                            border: 'none'
+                          }}
+                          onContextMenu={(e) => e.preventDefault()}
                         />
                       </div>
                     </div>
