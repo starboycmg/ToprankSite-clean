@@ -75,6 +75,11 @@ export default function Home() {
                           }}
                           onContextMenu={(e) => e.preventDefault()}
                         />
+                        
+                        {/* Animated "New Look!" badge positioned on video */}
+                        <Badge className="absolute top-2 right-2 bg-gradient-to-r from-orange-500 to-red-500 text-white text-xs font-bold px-3 py-1 shadow-lg transform rotate-12 animate-pulse hover:scale-110 transition-transform duration-300 z-10">
+                          New Look!
+                        </Badge>
                       </div>
                     </div>
                     
@@ -90,10 +95,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Simple badge */}
-                <Badge className="absolute -top-2 sm:-top-3 -right-2 sm:-right-3 bg-accent text-accent-foreground text-xs sm:text-sm">
-                  New Look!
-                </Badge>
+
               </div>
             </div>
           </div>
