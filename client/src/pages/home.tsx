@@ -31,9 +31,9 @@ export default function Home() {
                   <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
                   Find a Retailer
                 </Button>
-                <Button variant="outline" size="lg" className="hover-scale w-full sm:w-auto" data-testid="watch-demo-button">
-                  <Play className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                  Watch Demo
+                <Button variant="outline" size="lg" className="hover-scale w-full sm:w-auto" data-testid="become-distributor-button">
+                  <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                  Become a Distributor
                 </Button>
               </div>
 
