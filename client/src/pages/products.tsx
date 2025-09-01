@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Check, Shield } from "lucide-react";
 import { Link } from "wouter";
+import toprankProductImage from "@assets/upscalemedia-transformed_1756751314934.png";
 
 export default function Products() {
   return (
@@ -18,11 +19,11 @@ export default function Products() {
         <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto mb-12 sm:mb-16">
           {/* Toprank Product */}
           <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
-            <div className="relative overflow-hidden">
+            <div className="relative overflow-hidden bg-gradient-to-br from-green-50 to-green-100 dark:from-green-950 dark:to-green-900 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-                alt="Home interior treatment with Toprank insecticide for family protection" 
-                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                src={toprankProductImage}
+                alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection" 
+                className="w-full h-64 object-contain p-6 group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </div>
