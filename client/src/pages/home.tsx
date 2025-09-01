@@ -63,7 +63,7 @@ export default function Home() {
                       {/* Spinning bottle video */}
                       <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-xl bg-gradient-to-br from-primary/20 via-background to-accent/20">
                         <img 
-                          src="/attached_assets/AQN3NLEGxCcbX452UyYzHlsG8S8Ivu-unscreen_1756732736315.gif"
+                          src="@assets/AQN3NLEGxCcbX452UyYzHlsG8S8Ivu-unscreen_1756732736315.gif"
                           alt="Toprank insecticide bottle 360-degree product view" 
                           className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
                         />
