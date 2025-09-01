@@ -3,33 +3,33 @@ import { Shield, MapPin, Phone, Mail } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-card border-t border-border py-16">
-      <div className="container mx-auto px-4 lg:px-6">
-        <div className="grid md:grid-cols-4 gap-8 mb-12">
+    <footer className="bg-card border-t border-border py-12 sm:py-14 lg:py-16">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-8 sm:mb-10 lg:mb-12">
           {/* Company Info */}
-          <div className="md:col-span-2">
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-primary-foreground font-bold text-lg">
+          <div className="sm:col-span-2 lg:col-span-2">
+            <div className="flex items-center space-x-2 mb-3 sm:mb-4">
+              <div className="w-8 h-8 sm:w-10 sm:h-10 bg-primary rounded-lg flex items-center justify-center text-primary-foreground font-bold text-sm sm:text-lg">
                 CS
               </div>
               <div className="flex flex-col">
-                <span className="font-semibold">C‑SUCCESS MULTISERVICE LTD</span>
-                <span className="text-sm text-muted-foreground">Protecting Nigerian Homes</span>
+                <span className="font-semibold text-sm sm:text-base">C‑SUCCESS MULTISERVICE LTD</span>
+                <span className="text-xs sm:text-sm text-muted-foreground">Protecting Nigerian Homes</span>
               </div>
             </div>
 
-            <p className="text-muted-foreground mb-6 max-w-md">
+            <p className="text-muted-foreground mb-4 sm:mb-6 max-w-md text-sm sm:text-base leading-relaxed">
               Keeping Nigerian families safe from dangerous insects. 
               NAFDAC and SON approved protection your home deserves.
             </p>
 
             {/* Regulatory Information */}
-            <div className="bg-secondary/50 rounded-lg p-4">
-              <h4 className="font-semibold mb-2 text-sm flex items-center">
-                <Shield className="h-4 w-4 mr-2" />
+            <div className="bg-secondary/50 rounded-lg p-3 sm:p-4">
+              <h4 className="font-semibold mb-2 text-xs sm:text-sm flex items-center">
+                <Shield className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2" />
                 Regulatory Information
               </h4>
-              <div className="text-xs text-muted-foreground space-y-1">
+              <div className="text-[10px] sm:text-xs text-muted-foreground space-y-1">
                 <div><strong>Certificate:</strong> WP20150026</div>
                 <div><strong>Standard:</strong> Q/FJBM 009-2013</div>
                 <div><strong>Manufacturer:</strong> FUJIAN BENMA DAILYCHEMICALS LTD</div>
@@ -40,8 +40,8 @@ export function Footer() {
 
           {/* Products */}
           <div>
-            <h4 className="font-semibold mb-4">Products</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
+            <h4 className="font-semibold mb-3 sm:mb-4 text-sm sm:text-base">Products</h4>
+            <ul className="space-y-1 sm:space-y-2 text-xs sm:text-sm text-muted-foreground">
               <li>
                 <Link href="/products/toprank" className="hover:text-primary transition-colors">
                   Toprank Insecticide
@@ -62,23 +62,23 @@ export function Footer() {
 
           {/* Contact & Support */}
           <div>
-            <h4 className="font-semibold mb-4">Contact & Support</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
+            <h4 className="font-semibold mb-3 sm:mb-4 text-sm sm:text-base">Contact & Support</h4>
+            <ul className="space-y-2 sm:space-y-3 text-xs sm:text-sm text-muted-foreground">
               <li className="flex items-center">
-                <Phone className="h-4 w-4 mr-2" />
-                +234 08131112348
+                <Phone className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0" />
+                <span className="break-all">+234 08131112348</span>
               </li>
               <li className="flex items-center">
-                <Phone className="h-4 w-4 mr-2" />
-                +234 09096022577
+                <Phone className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0" />
+                <span className="break-all">+234 09096022577</span>
               </li>
               <li className="flex items-center">
-                <Mail className="h-4 w-4 mr-2" />
-                toprankproducts@gmail.com
+                <Mail className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0" />
+                <span className="break-all">toprankproducts@gmail.com</span>
               </li>
-              <li className="flex items-start pt-2">
-                <MapPin className="h-4 w-4 mr-2 mt-0.5" />
-                <span>
+              <li className="flex items-start pt-1 sm:pt-2">
+                <MapPin className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 mt-0.5 flex-shrink-0" />
+                <span className="leading-relaxed">
                   4 Georges Street By Port Harcourt Road<br />
                   Aba, Aba South, Abia, Nigeria
                 </span>
@@ -88,12 +88,12 @@ export function Footer() {
         </div>
 
         {/* Footer Bottom */}
-        <div className="border-t border-border pt-8">
-          <div className="flex flex-col md:flex-row justify-between items-center">
-            <div className="text-sm text-muted-foreground mb-4 md:mb-0">
+        <div className="border-t border-border pt-6 sm:pt-8">
+          <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div className="text-xs sm:text-sm text-muted-foreground text-center sm:text-left">
               © 2024 C‑SUCCESS MULTISERVICE LTD. All rights reserved.
             </div>
-            <div className="flex space-x-6 text-sm">
+            <div className="flex space-x-4 sm:space-x-6 text-xs sm:text-sm">
               <Link href="/privacy" className="text-muted-foreground hover:text-primary transition-colors">
                 Privacy Policy
               </Link>

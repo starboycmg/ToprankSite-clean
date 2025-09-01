@@ -79,6 +79,49 @@
   .current-page {
     @apply bg-primary text-primary-foreground;
   }
+
+  /* Responsive utilities */
+  .text-responsive-sm {
+    @apply text-xs sm:text-sm;
+  }
+  
+  .text-responsive-base {
+    @apply text-sm sm:text-base;
+  }
+  
+  .text-responsive-lg {
+    @apply text-base sm:text-lg;
+  }
+  
+  .text-responsive-xl {
+    @apply text-lg sm:text-xl lg:text-2xl;
+  }
+  
+  .text-responsive-2xl {
+    @apply text-xl sm:text-2xl lg:text-3xl;
+  }
+  
+  .text-responsive-3xl {
+    @apply text-2xl sm:text-3xl lg:text-4xl xl:text-5xl;
+  }
+
+  /* Spacing utilities */
+  .spacing-responsive-sm {
+    @apply p-2 sm:p-3 lg:p-4;
+  }
+  
+  .spacing-responsive-md {
+    @apply p-4 sm:p-6 lg:p-8;
+  }
+  
+  .spacing-responsive-lg {
+    @apply p-6 sm:p-8 lg:p-12;
+  }
+
+  /* Container responsive */
+  .container-responsive {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
 }
 
 @keyframes fadeIn {

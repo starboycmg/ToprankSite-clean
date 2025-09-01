@@ -25,26 +25,26 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b border-border">
-      <div className="container mx-auto px-4 lg:px-6">
-        <div className="flex h-16 items-center justify-between">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex h-14 sm:h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2" data-testid="logo-link">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-primary-foreground font-bold text-lg">
+            <div className="w-8 h-8 sm:w-10 sm:h-10 bg-primary rounded-lg flex items-center justify-center text-primary-foreground font-bold text-sm sm:text-lg">
               CS
             </div>
             <div className="flex flex-col">
-              <span className="font-semibold text-sm">C‑SUCCESS</span>
-              <span className="text-xs text-muted-foreground">MULTISERVICE LTD</span>
+              <span className="font-semibold text-xs sm:text-sm">C‑SUCCESS</span>
+              <span className="text-[10px] sm:text-xs text-muted-foreground">MULTISERVICE LTD</span>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8">
             {navigation.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className={`text-sm font-medium transition-colors px-3 py-2 rounded-md ${
+                className={`text-sm font-medium transition-colors px-2 xl:px-3 py-2 rounded-md ${
                   isCurrentPage(item.href)
                     ? "current-page"
                     : "hover:text-primary"
@@ -57,22 +57,24 @@ export function Header() {
           </nav>
 
           {/* CTA and Theme Toggle */}
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-2 sm:space-x-4">
             {/* Theme Toggle */}
             <Button
               variant="ghost"
               size="sm"
               onClick={() => setTheme(theme === "light" ? "dark" : "light")}
               data-testid="theme-toggle"
+              className="p-2"
             >
-              <Sun className="h-4 w-4 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-              <Moon className="absolute h-4 w-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+              <Sun className="h-3 w-3 sm:h-4 sm:w-4 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
+              <Moon className="absolute h-3 w-3 sm:h-4 sm:w-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
               <span className="sr-only">Toggle theme</span>
             </Button>
 
             <Button 
-              className="hidden md:inline-flex hover-scale" 
+              className="hidden lg:inline-flex hover-scale text-xs sm:text-sm" 
               data-testid="find-retailer-button"
+              size="sm"
             >
               Find Retailer
             </Button>
@@ -81,14 +83,14 @@ export function Header() {
             <Button
               variant="ghost"
               size="sm"
-              className="md:hidden"
+              className="lg:hidden p-2"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               data-testid="mobile-menu-toggle"
             >
               {mobileMenuOpen ? (
-                <X className="h-5 w-5" />
+                <X className="h-4 w-4 sm:h-5 sm:w-5" />
               ) : (
-                <Menu className="h-5 w-5" />
+                <Menu className="h-4 w-4 sm:h-5 sm:w-5" />
               )}
             </Button>
           </div>
@@ -96,8 +98,8 @@ export function Header() {
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <nav className="md:hidden py-4 border-t border-border" data-testid="mobile-menu">
-            <div className="flex flex-col space-y-2">
+          <nav className="lg:hidden py-3 sm:py-4 border-t border-border animate-in slide-in-from-top duration-200" data-testid="mobile-menu">
+            <div className="flex flex-col space-y-1 sm:space-y-2">
               {navigation.map((item) => (
                 <Link
                   key={item.name}
@@ -113,7 +115,7 @@ export function Header() {
                   {item.name}
                 </Link>
               ))}
-              <Button className="mt-2 mx-3" data-testid="mobile-find-retailer">
+              <Button className="mt-3 mx-3 text-sm" data-testid="mobile-find-retailer" size="sm">
                 Find Retailer
               </Button>
             </div>

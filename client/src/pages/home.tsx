@@ -10,54 +10,54 @@ export default function Home() {
     <div>
       {/* Hero Section */}
       <section className="min-h-screen bg-gradient-to-br from-background to-secondary/30">
-        <div className="container mx-auto px-4 lg:px-6 pt-8 pb-24">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-6 lg:pt-8 pb-16 sm:pb-20 lg:pb-24">
+          <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center min-h-[calc(100vh-8rem)]">
             {/* Hero Content */}
-            <div className="fade-in">
-              <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-6">
-                <Shield className="mr-2 h-4 w-4" />
+            <div className="fade-in order-2 lg:order-1">
+              <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-4 sm:mb-6 text-xs sm:text-sm">
+                <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
                 NAFDAC & SON Approved
               </Badge>
 
-              <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-4 sm:mb-6 leading-tight">
                 Protect your home with
                 <span className="text-primary"> Toprank Insecticide!</span>
               </h1>
 
-              <p className="text-lg text-muted-foreground mb-8 max-w-lg">Keep your family and space free from insects today! Toprank delivers effective and reliable protection that Nigerian families trust every day.</p>
+              <p className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 max-w-lg leading-relaxed">Keep your family and space free from insects today! Toprank delivers effective and reliable protection that Nigerian families trust every day.</p>
 
-              <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                <Button size="lg" className="hover-scale" data-testid="find-retailer-cta">
-                  <Store className="mr-2 h-5 w-5" />
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-8">
+                <Button size="lg" className="hover-scale w-full sm:w-auto" data-testid="find-retailer-cta">
+                  <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
                   Find a Retailer
                 </Button>
-                <Button variant="outline" size="lg" className="hover-scale" data-testid="watch-demo-button">
-                  <Play className="mr-2 h-5 w-5" />
+                <Button variant="outline" size="lg" className="hover-scale w-full sm:w-auto" data-testid="watch-demo-button">
+                  <Play className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
                   Watch Demo
                 </Button>
               </div>
 
               {/* Contact Info */}
-              <div className="flex flex-col sm:flex-row gap-6 text-sm text-muted-foreground">
-                <div className="flex items-center">
-                  <Phone className="mr-2 h-4 w-4 text-primary" />
-                  +234 08131112348
+              <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 text-xs sm:text-sm text-muted-foreground">
+                <div className="flex items-center justify-center sm:justify-start">
+                  <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0" />
+                  <span className="break-all">+234 08131112348</span>
                 </div>
-                <div className="flex items-center">
-                  <Mail className="mr-2 h-4 w-4 text-primary" />
-                  toprankproducts@gmail.com
+                <div className="flex items-center justify-center sm:justify-start">
+                  <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0" />
+                  <span className="break-all">toprankproducts@gmail.com</span>
                 </div>
               </div>
             </div>
 
             {/* Hero Product Video */}
-            <div className="fade-in">
+            <div className="fade-in order-1 lg:order-2">
               <div className="relative">
                 {/* Simple video container */}
                 <div className="relative">
                   {/* Video container */}
-                  <div className="relative p-8">
-                    <div className="relative mx-auto max-w-md">
+                  <div className="relative p-4 sm:p-6 lg:p-8">
+                    <div className="relative mx-auto max-w-xs sm:max-w-sm md:max-w-md">
                       {/* Simple bottle video */}
                       <div className="relative aspect-[3/4] rounded-lg overflow-hidden">
                         <video 
@@ -72,19 +72,19 @@ export default function Home() {
                     </div>
                     
                     {/* Simple product info */}
-                    <div className="text-center mt-6">
-                      <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-1 rounded-full text-sm font-medium mb-3">
-                        <div className="w-2 h-2 bg-primary rounded-full"></div>
-                        Certificate: WP20150026
+                    <div className="text-center mt-4 sm:mt-6">
+                      <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-3 sm:px-4 py-1 rounded-full text-xs sm:text-sm font-medium mb-2 sm:mb-3">
+                        <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-primary rounded-full"></div>
+                        <span className="hidden sm:inline">Certificate: </span>WP20150026
                       </div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2">Toprank Professional</h3>
-                      <p className="text-muted-foreground">Nigeria's Most Trusted Protection</p>
+                      <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-1 sm:mb-2">Toprank Professional</h3>
+                      <p className="text-sm sm:text-base text-muted-foreground">Nigeria's Most Trusted Protection</p>
                     </div>
                   </div>
                 </div>
 
                 {/* Simple badge */}
-                <Badge className="absolute -top-3 -right-3 bg-accent text-accent-foreground">
+                <Badge className="absolute -top-2 sm:-top-3 -right-2 sm:-right-3 bg-accent text-accent-foreground text-xs sm:text-sm">
                   New Look!
                 </Badge>
               </div>
@@ -93,11 +93,11 @@ export default function Home() {
         </div>
 
         {/* Product Video Section */}
-        <div className="container mx-auto px-4 lg:px-6 pb-16">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16">
           <Card className="shadow-lg border border-border overflow-hidden">
-            <CardContent className="p-6">
-              <h2 className="text-2xl font-bold mb-4 text-center">See Toprank in Action</h2>
-              <p className="text-muted-foreground text-center mb-6">Professional demonstration of Toprank effectiveness</p>
+            <CardContent className="p-4 sm:p-6">
+              <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-center">See Toprank in Action</h2>
+              <p className="text-sm sm:text-base text-muted-foreground text-center mb-4 sm:mb-6">Professional demonstration of Toprank effectiveness</p>
             </CardContent>
 
             <div className="aspect-video bg-secondary/50">
@@ -118,16 +118,16 @@ export default function Home() {
         </div>
       </section>
       {/* Products Preview */}
-      <section className="py-24 bg-secondary/30">
-        <div className="container mx-auto px-4 lg:px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold mb-4">Defend Your Home & Family</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+      <section className="py-16 sm:py-20 lg:py-24 bg-secondary/30">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12 sm:mb-16">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Defend Your Home & Family</h2>
+            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4">
               Powerful insecticides that Nigerian families rely on to keep their homes safe, clean, and comfortable
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto">
             {/* Toprank Product Card */}
             <Card className="shadow-lg border border-border overflow-hidden hover-scale">
               <img 
@@ -213,27 +213,27 @@ export default function Home() {
           </div>
 
           {/* Where to Buy Section */}
-          <div className="mt-16 text-center">
-            <h3 className="text-2xl font-bold mb-8">Get Toprank for Your Home Today</h3>
-            <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-              <Card className="p-6 border border-border">
-                <Store className="h-12 w-12 text-primary mb-4 mx-auto" />
-                <h4 className="font-semibold mb-2">Local Retailers</h4>
-                <p className="text-muted-foreground text-sm">Available at stores near your home</p>
+          <div className="mt-12 sm:mt-16 text-center">
+            <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 px-4">Get Toprank for Your Home Today</h3>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-4xl mx-auto">
+              <Card className="p-4 sm:p-6 border border-border">
+                <Store className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto" />
+                <h4 className="font-semibold mb-2 text-sm sm:text-base">Local Retailers</h4>
+                <p className="text-muted-foreground text-xs sm:text-sm">Available at stores near your home</p>
               </Card>
-              <Card className="p-6 border border-border">
-                <div className="h-12 w-12 text-primary mb-4 mx-auto flex items-center justify-center">
-                  <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+              <Card className="p-4 sm:p-6 border border-border">
+                <div className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto flex items-center justify-center">
+                  <svg className="h-6 w-6 sm:h-8 sm:w-8" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M19 7h-3V6a4 4 0 0 0-8 0v1H5a1 1 0 0 0-1 1v11a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V8a1 1 0 0 0-1-1zM10 6a2 2 0 0 1 4 0v1h-4V6zm8 15a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V9h2v1a1 1 0 0 0 2 0V9h4v1a1 1 0 0 0 2 0V9h2v12z"/>
                   </svg>
                 </div>
-                <h4 className="font-semibold mb-2">Bulk Family Packs</h4>
-                <p className="text-muted-foreground text-sm">Save more with larger quantities</p>
+                <h4 className="font-semibold mb-2 text-sm sm:text-base">Bulk Family Packs</h4>
+                <p className="text-muted-foreground text-xs sm:text-sm">Save more with larger quantities</p>
               </Card>
-              <Card className="p-6 border border-border">
-                <Phone className="h-12 w-12 text-primary mb-4 mx-auto" />
-                <h4 className="font-semibold mb-2">Expert Help</h4>
-                <p className="text-muted-foreground text-sm">Get advice for your home's needs</p>
+              <Card className="p-4 sm:p-6 border border-border sm:col-span-2 lg:col-span-1">
+                <Phone className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto" />
+                <h4 className="font-semibold mb-2 text-sm sm:text-base">Expert Help</h4>
+                <p className="text-muted-foreground text-xs sm:text-sm">Get advice for your home's needs</p>
               </Card>
             </div>
           </div>

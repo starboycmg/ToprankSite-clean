@@ -4,21 +4,21 @@ import { MapPin, Building, Shield, Award } from "lucide-react";
 
 export default function About() {
   return (
-    <div className="py-24">
-      <div className="container mx-auto px-4 lg:px-6">
+    <div className="py-16 sm:py-20 lg:py-24">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Hero Section */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl font-bold mb-4">Protecting Nigerian Families Since Day One</h1>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+        <div className="text-center mb-12 sm:mb-16">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4">Protecting Nigerian Families Since Day One</h1>
+          <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto px-4">
             We understand the daily battle Nigerian families face against dangerous insects. That's why we bring you the most effective home protection available.
           </p>
         </div>
 
         {/* Company Overview */}
-        <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
-          <div>
-            <h2 className="text-3xl font-bold mb-6">Fighting for Nigerian Families</h2>
-            <p className="text-lg text-muted-foreground mb-6">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center mb-16 sm:mb-20 lg:mb-24">
+          <div className="order-2 lg:order-1">
+            <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-4 sm:mb-6">Fighting for Nigerian Families</h2>
+            <p className="text-base sm:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
               Every Nigerian family deserves to feel safe in their own home. From our base in Aba, Abia State, 
               we've made it our mission to eliminate the insects that disrupt your family's peace and health.
             </p>

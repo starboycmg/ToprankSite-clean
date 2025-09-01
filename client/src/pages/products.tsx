@@ -6,16 +6,16 @@ import { Link } from "wouter";
 
 export default function Products() {
   return (
-    <div className="py-24">
-      <div className="container mx-auto px-4 lg:px-6">
-        <div className="text-center mb-16">
-          <h1 className="text-4xl font-bold mb-4">Powerful Home Protection</h1>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+    <div className="py-16 sm:py-20 lg:py-24">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12 sm:mb-16">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Powerful Home Protection</h1>
+          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4">
             The insecticides Nigerian families trust to eliminate dangerous pests and keep their homes safe
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-16">
+        <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto mb-12 sm:mb-16">
           {/* Toprank Product */}
           <Card className="shadow-lg border border-border overflow-hidden">
             <img 
@@ -23,51 +23,51 @@ export default function Products() {
               alt="Agricultural field treatment with Toprank insecticide" 
               className="w-full h-64 object-cover"
             />
-            <CardContent className="p-8">
-              <div className="flex items-center justify-between mb-4">
-                <h2 className="text-3xl font-bold">Toprank</h2>
-                <Badge variant="secondary" className="bg-primary/10 text-primary">
+            <CardContent className="p-4 sm:p-6 lg:p-8">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4 gap-2 sm:gap-4">
+                <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold">Toprank</h2>
+                <Badge variant="secondary" className="bg-primary/10 text-primary text-xs sm:text-sm w-fit">
                   <Shield className="mr-1 h-3 w-3" />
                   Primary Product
                 </Badge>
               </div>
 
-              <p className="text-muted-foreground mb-6">
+              <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
                 Nigeria's #1 choice for home protection. Toprank kills mosquitoes, roaches, ants, and other dangerous pests 
                 that threaten your family's health. Trusted by millions of Nigerian families.
               </p>
 
-              <div className="space-y-3 mb-6">
-                <div className="flex items-center text-sm">
-                  <Check className="h-4 w-4 text-primary mr-2" />
+              <div className="space-y-2 sm:space-y-3 mb-4 sm:mb-6">
+                <div className="flex items-center text-xs sm:text-sm">
+                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Kills mosquitoes that carry malaria
                 </div>
-                <div className="flex items-center text-sm">
-                  <Check className="h-4 w-4 text-primary mr-2" />
+                <div className="flex items-center text-xs sm:text-sm">
+                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Eliminates roaches and ants completely
                 </div>
-                <div className="flex items-center text-sm">
-                  <Check className="h-4 w-4 text-primary mr-2" />
+                <div className="flex items-center text-xs sm:text-sm">
+                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Safe for Nigerian families
                 </div>
-                <div className="flex items-center text-sm">
-                  <Check className="h-4 w-4 text-primary mr-2" />
+                <div className="flex items-center text-xs sm:text-sm">
+                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Works in any room of your home
                 </div>
               </div>
 
-              <div className="bg-secondary/50 rounded-lg p-4 mb-6">
-                <h4 className="font-semibold mb-2 text-sm">Regulatory Information</h4>
-                <div className="text-xs text-muted-foreground space-y-1">
+              <div className="bg-secondary/50 rounded-lg p-3 sm:p-4 mb-4 sm:mb-6">
+                <h4 className="font-semibold mb-2 text-xs sm:text-sm">Regulatory Information</h4>
+                <div className="text-[10px] sm:text-xs text-muted-foreground space-y-1">
                   <div><strong>Certificate:</strong> WP20150026</div>
                   <div><strong>Standard:</strong> Q/FJBM 009-2013</div>
                   <div><strong>Item Number:</strong> TR001</div>
                 </div>
               </div>
 
-              <div className="flex items-center justify-end">
-                <Link href="/products/toprank">
-                  <Button size="lg" className="hover-scale" data-testid="toprank-details">
+              <div className="flex items-center justify-center sm:justify-end">
+                <Link href="/products/toprank" className="w-full sm:w-auto">
+                  <Button size="lg" className="hover-scale w-full sm:w-auto" data-testid="toprank-details">
                     View Details
                   </Button>
                 </Link>

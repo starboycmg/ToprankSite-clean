@@ -29,17 +29,17 @@ export default function Distributor() {
   };
 
   return (
-    <div className="py-24">
-      <div className="container mx-auto px-4 lg:px-6">
-        <div className="max-w-4xl mx-auto text-center mb-16">
-          <h1 className="text-4xl font-bold mb-6">Become a Distributor</h1>
-          <p className="text-lg text-muted-foreground">
+    <div className="py-16 sm:py-20 lg:py-24">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center mb-12 sm:mb-16">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4 sm:mb-6 px-4">Become a Distributor</h1>
+          <p className="text-base sm:text-lg text-muted-foreground px-4">
             Join our network of trusted distributors and bring quality pest control solutions to your community.
           </p>
         </div>
 
         {/* Benefits Section */}
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-12 sm:mb-16">
           <Card className="text-center p-6 border border-border">
             <Handshake className="h-12 w-12 text-primary mb-4 mx-auto" />
             <h3 className="font-semibold mb-2">Partnership Benefits</h3>
