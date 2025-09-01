@@ -111,7 +111,7 @@ export default function Home() {
               <p className="text-sm sm:text-base text-muted-foreground text-center mb-4 sm:mb-6">Watch how Toprank protects Nigerian homes from dangerous pests</p>
             </CardContent>
 
-            <div className="aspect-video bg-secondary/50">
+            <div className="aspect-video">
               <iframe
                 src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F387135142132311&show_text=false&width=560&t=0"
                 width="100%"
