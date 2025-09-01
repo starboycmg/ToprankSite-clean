@@ -53,59 +53,40 @@ export default function Home() {
             {/* Hero Product Video */}
             <div className="fade-in">
               <div className="relative">
-                {/* Clean floating container */}
-                <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-primary/20 bg-gradient-to-br from-background/80 via-background/70 to-secondary/20 backdrop-blur-lg">
-                  {/* Subtle animated effect */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-accent/5 opacity-50"></div>
-                  
+                {/* Simple video container */}
+                <div className="relative">
                   {/* Video container */}
-                  <div className="relative p-12 bg-gradient-to-b from-background/95 to-background/90">
+                  <div className="relative p-8">
                     <div className="relative mx-auto max-w-md">
-                      {/* Spinning bottle video */}
-                      <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-white/95 backdrop-blur-sm border border-primary/10">
+                      {/* Simple bottle video */}
+                      <div className="relative aspect-[3/4] rounded-lg overflow-hidden">
                         <video 
                           src={toprankBottleVideo}
                           autoPlay
                           loop
                           muted
                           playsInline
-                          className="w-full h-full object-contain p-4 hover:scale-105 transition-transform duration-700 ease-out"
-                          style={{ 
-                            filter: 'contrast(1.1) brightness(1.05) saturate(1.1)'
-                          }}
+                          className="w-full h-full object-contain"
                         />
                       </div>
-                      
-                      {/* Clean floating glow effect */}
-                      <div className="absolute -inset-6 bg-gradient-to-r from-primary/15 to-accent/15 rounded-3xl blur-2xl opacity-60"></div>
                     </div>
                     
-                    {/* Clean product info */}
-                    <div className="text-center mt-8 relative z-10">
-                      <div className="inline-flex items-center gap-2 bg-primary/15 text-primary px-6 py-2 rounded-full text-sm font-semibold mb-4 border border-primary/30 shadow-sm">
+                    {/* Simple product info */}
+                    <div className="text-center mt-6">
+                      <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-1 rounded-full text-sm font-medium mb-3">
                         <div className="w-2 h-2 bg-primary rounded-full"></div>
                         Certificate: WP20150026
                       </div>
-                      <h3 className="text-3xl font-bold text-foreground mb-3 tracking-tight">Toprank Professional</h3>
-                      <p className="text-muted-foreground font-semibold text-lg">Nigeria's Most Trusted Protection</p>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">Toprank Professional</h3>
+                      <p className="text-muted-foreground">Nigeria's Most Trusted Protection</p>
                     </div>
                   </div>
-                  
-                  {/* Clean border highlight */}
-                  <div className="absolute inset-0 rounded-3xl border border-primary/30 pointer-events-none"></div>
                 </div>
 
-                {/* Enhanced floating badge */}
-                <Badge className="absolute -top-4 -right-4 bg-gradient-to-r from-accent to-accent/80 text-accent-foreground shadow-lg border border-accent/30 animate-bounce">
-                  <div className="flex items-center gap-1">
-                    <div className="w-2 h-2 bg-accent-foreground rounded-full animate-pulse"></div>
-                    New Look!
-                  </div>
+                {/* Simple badge */}
+                <Badge className="absolute -top-3 -right-3 bg-accent text-accent-foreground">
+                  New Look!
                 </Badge>
-
-                {/* Additional floating elements for visual appeal */}
-                <div className="absolute -top-2 -left-2 w-4 h-4 bg-primary/30 rounded-full blur-sm animate-pulse"></div>
-                <div className="absolute -bottom-3 -right-6 w-6 h-6 bg-accent/40 rounded-full blur-md animate-pulse delay-300"></div>
               </div>
             </div>
           </div>
