@@ -59,7 +59,7 @@ export default function Home() {
                   <div className="relative p-4 sm:p-6 lg:p-4">
                     <div className="relative mx-auto max-w-xs sm:max-w-sm md:max-w-md">
                       {/* Simple bottle video */}
-                      <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-secondary/40 shadow-lg border border-border/50">
+                      <div className="relative aspect-[3/4] rounded-lg overflow-hidden">
                         <video 
                           src={toprankBottleVideo}
                           autoPlay
@@ -68,11 +68,10 @@ export default function Home() {
                           playsInline
                           disablePictureInPicture
                           controls={false}
-                          className="w-full h-full object-contain pointer-events-none rounded-2xl"
+                          className="w-full h-full object-contain pointer-events-none"
                           style={{ 
                             outline: 'none',
-                            border: 'none',
-                            filter: 'contrast(1.05) brightness(1.02)'
+                            border: 'none'
                           }}
                           onContextMenu={(e) => e.preventDefault()}
                         />
