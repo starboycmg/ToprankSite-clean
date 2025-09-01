@@ -13,7 +13,7 @@ export default function Home() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-6 lg:pt-8 pb-16 sm:pb-20 lg:pb-24">
           <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center min-h-[calc(100vh-8rem)]">
             {/* Hero Content */}
-            <div className="fade-in order-2 lg:order-1">
+            <div className="fade-in order-1 lg:order-1">
               <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-4 sm:mb-6 text-xs sm:text-sm">
                 <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
                 NAFDAC & SON Approved
@@ -51,7 +51,7 @@ export default function Home() {
             </div>
 
             {/* Hero Product Video */}
-            <div className="fade-in order-1 lg:order-2">
+            <div className="fade-in order-2 lg:order-2">
               <div className="relative">
                 {/* Simple video container */}
                 <div className="relative">
