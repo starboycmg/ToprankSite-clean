@@ -2,10 +2,28 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Shield, Store, Play, Check, Phone, Mail } from "lucide-react";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
 
 export default function Home() {
+  const [, setLocation] = useLocation();
+
+  const handleFindRetailer = () => {
+    setLocation('/contact');
+  };
+
+  const handleBecomeDistributor = () => {
+    setLocation('/distributor');
+  };
+
+  const handleCallPhone = () => {
+    window.location.href = 'tel:+2348131112348';
+  };
+
+  const handleSendEmail = () => {
+    window.location.href = 'mailto:toprankproducts@gmail.com';
+  };
+
   return (
     <div>
       {/* Hero Section */}
@@ -27,11 +45,22 @@ export default function Home() {
               </Badge>
 
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-8">
-                <Button size="lg" className="hover-scale w-full sm:w-auto" data-testid="find-retailer-cta">
+                <Button 
+                  size="lg" 
+                  className="hover-scale animate-pulse hover:animate-none transition-all duration-300 w-full sm:w-auto" 
+                  onClick={handleFindRetailer}
+                  data-testid="find-retailer-cta"
+                >
                   <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
                   Find a Retailer
                 </Button>
-                <Button variant="outline" size="lg" className="hover-scale w-full sm:w-auto" data-testid="become-distributor-button">
+                <Button 
+                  variant="outline" 
+                  size="lg" 
+                  className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full sm:w-auto" 
+                  onClick={handleBecomeDistributor}
+                  data-testid="become-distributor-button"
+                >
                   <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
                   Become a Distributor
                 </Button>
@@ -39,14 +68,22 @@ export default function Home() {
 
               {/* Contact Info */}
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 text-xs sm:text-sm text-muted-foreground">
-                <div className="flex items-center justify-center sm:justify-start">
-                  <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0" />
+                <button 
+                  onClick={handleCallPhone}
+                  className="flex items-center justify-center sm:justify-start hover:text-primary transition-colors duration-200 cursor-pointer group"
+                  data-testid="contact-phone"
+                >
+                  <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
                   <span className="break-all">+234 08131112348</span>
-                </div>
-                <div className="flex items-center justify-center sm:justify-start">
-                  <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0" />
+                </button>
+                <button 
+                  onClick={handleSendEmail}
+                  className="flex items-center justify-center sm:justify-start hover:text-primary transition-colors duration-200 cursor-pointer group"
+                  data-testid="contact-email"
+                >
+                  <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
                   <span className="break-all">toprankproducts@gmail.com</span>
-                </div>
+                </button>
               </div>
             </div>
 
@@ -131,21 +168,24 @@ export default function Home() {
       {/* Products Preview */}
       <section className="py-16 sm:py-20 lg:py-24 bg-secondary/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12 sm:mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Defend Your Home & Family</h2>
-            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4">
+          <div className="text-center mb-12 sm:mb-16 fade-in">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 animate-pulse">Defend Your Home & Family</h2>
+            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4 animate-slide-up">
               Powerful insecticides that Nigerian families rely on to keep their homes safe, clean, and comfortable
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto">
             {/* Toprank Product Card */}
-            <Card className="shadow-lg border border-border overflow-hidden hover-scale">
-              <img 
-                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-                alt="Agricultural field treatment with Toprank insecticide showing crop protection" 
-                className="w-full h-48 object-cover"
-              />
+            <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
+              <div className="relative overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                  alt="Home interior treatment with Toprank insecticide for family protection" 
+                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="text-2xl font-bold">Toprank</h3>
@@ -178,12 +218,15 @@ export default function Home() {
             </Card>
 
             {/* Vanish Product Card */}
-            <Card className="shadow-lg border border-border overflow-hidden hover-scale">
-              <img 
-                src="https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-                alt="Modern home pest control application with Vanish insecticide spray" 
-                className="w-full h-48 object-cover"
-              />
+            <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
+              <div className="relative overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                  alt="Modern home pest control application with Vanish insecticide spray" 
+                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="text-2xl font-bold">Vanish</h3>
@@ -224,16 +267,24 @@ export default function Home() {
           </div>
 
           {/* Where to Buy Section */}
-          <div className="mt-12 sm:mt-16 text-center">
-            <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 px-4">Get Toprank for Your Home Today</h3>
+          <div className="mt-12 sm:mt-16 text-center fade-in">
+            <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 px-4 animate-pulse">Get Toprank for Your Home Today</h3>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-4xl mx-auto">
-              <Card className="p-4 sm:p-6 border border-border">
-                <Store className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto" />
+              <Card 
+                className="p-4 sm:p-6 border border-border hover-scale cursor-pointer transition-all duration-300 hover:shadow-lg hover:bg-primary/5 group"
+                onClick={handleFindRetailer}
+                data-testid="local-retailers-card"
+              >
+                <Store className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto group-hover:animate-bounce" />
                 <h4 className="font-semibold mb-2 text-sm sm:text-base">Local Retailers</h4>
                 <p className="text-muted-foreground text-xs sm:text-sm">Available at stores near your home</p>
               </Card>
-              <Card className="p-4 sm:p-6 border border-border">
-                <div className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto flex items-center justify-center">
+              <Card 
+                className="p-4 sm:p-6 border border-border hover-scale cursor-pointer transition-all duration-300 hover:shadow-lg hover:bg-primary/5 group"
+                onClick={handleFindRetailer}
+                data-testid="bulk-packs-card"
+              >
+                <div className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto flex items-center justify-center group-hover:animate-bounce">
                   <svg className="h-6 w-6 sm:h-8 sm:w-8" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M19 7h-3V6a4 4 0 0 0-8 0v1H5a1 1 0 0 0-1 1v11a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V8a1 1 0 0 0-1-1zM10 6a2 2 0 0 1 4 0v1h-4V6zm8 15a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V9h2v1a1 1 0 0 0 2 0V9h4v1a1 1 0 0 0 2 0V9h2v12z"/>
                   </svg>
@@ -241,8 +292,12 @@ export default function Home() {
                 <h4 className="font-semibold mb-2 text-sm sm:text-base">Bulk Family Packs</h4>
                 <p className="text-muted-foreground text-xs sm:text-sm">Save more with larger quantities</p>
               </Card>
-              <Card className="p-4 sm:p-6 border border-border sm:col-span-2 lg:col-span-1">
-                <Phone className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto" />
+              <Card 
+                className="p-4 sm:p-6 border border-border hover-scale cursor-pointer transition-all duration-300 hover:shadow-lg hover:bg-primary/5 group sm:col-span-2 lg:col-span-1"
+                onClick={handleFindRetailer}
+                data-testid="expert-help-card"
+              >
+                <Phone className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto group-hover:animate-bounce" />
                 <h4 className="font-semibold mb-2 text-sm sm:text-base">Expert Help</h4>
                 <p className="text-muted-foreground text-xs sm:text-sm">Get advice for your home's needs</p>
               </Card>

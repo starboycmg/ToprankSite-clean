@@ -5,7 +5,7 @@ import { useTheme } from "./theme-provider";
 import { Menu, Moon, Sun, X } from "lucide-react";
 
 export function Header() {
-  const [location] = useLocation();
+  const [location, setLocation] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { theme, setTheme } = useTheme();
 
@@ -72,7 +72,8 @@ export function Header() {
             </Button>
 
             <Button 
-              className="hidden lg:inline-flex hover-scale text-xs sm:text-sm" 
+              className="hidden lg:inline-flex hover-scale text-xs sm:text-sm animate-pulse hover:animate-none transition-all duration-300" 
+              onClick={() => setLocation('/contact')}
               data-testid="find-retailer-button"
               size="sm"
             >
@@ -115,7 +116,12 @@ export function Header() {
                   {item.name}
                 </Link>
               ))}
-              <Button className="mt-3 mx-3 text-sm" data-testid="mobile-find-retailer" size="sm">
+              <Button 
+                className="mt-3 mx-3 text-sm hover-scale transition-all duration-300" 
+                onClick={() => {setLocation('/contact'); setMobileMenuOpen(false);}}
+                data-testid="mobile-find-retailer" 
+                size="sm"
+              >
                 Find Retailer
               </Button>
             </div>

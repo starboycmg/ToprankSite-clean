@@ -7,9 +7,9 @@ export default function About() {
     <div className="py-16 sm:py-20 lg:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Hero Section */}
-        <div className="text-center mb-12 sm:mb-16">
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4">Protecting Nigerian Families Since Day One</h1>
-          <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto px-4">
+        <div className="text-center mb-12 sm:mb-16 fade-in">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4 animate-glow">Protecting Nigerian Families Since Day One</h1>
+          <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto px-4 animate-slide-up">
             We understand the daily battle Nigerian families face against dangerous insects. That's why we bring you the most effective home protection available.
           </p>
         </div>

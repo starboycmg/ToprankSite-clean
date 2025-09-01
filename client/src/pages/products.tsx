@@ -8,21 +8,24 @@ export default function Products() {
   return (
     <div className="py-16 sm:py-20 lg:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12 sm:mb-16">
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Powerful Home Protection</h1>
-          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4">
+        <div className="text-center mb-12 sm:mb-16 fade-in">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 animate-glow">Powerful Home Protection</h1>
+          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4 animate-slide-up">
             The insecticides Nigerian families trust to eliminate dangerous pests and keep their homes safe
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto mb-12 sm:mb-16">
           {/* Toprank Product */}
-          <Card className="shadow-lg border border-border overflow-hidden">
-            <img 
-              src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-              alt="Agricultural field treatment with Toprank insecticide" 
-              className="w-full h-64 object-cover"
-            />
+          <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
+            <div className="relative overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                alt="Home interior treatment with Toprank insecticide for family protection" 
+                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
             <CardContent className="p-4 sm:p-6 lg:p-8">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4 gap-2 sm:gap-4">
                 <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold">Toprank</h2>

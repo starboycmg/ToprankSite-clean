@@ -64,17 +64,32 @@ export function Footer() {
           <div>
             <h4 className="font-semibold mb-3 sm:mb-4 text-sm sm:text-base">Contact & Support</h4>
             <ul className="space-y-2 sm:space-y-3 text-xs sm:text-sm text-muted-foreground">
-              <li className="flex items-center">
-                <Phone className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0" />
-                <span className="break-all">+234 08131112348</span>
+              <li>
+                <button 
+                  onClick={() => window.location.href = 'tel:+2348131112348'}
+                  className="flex items-center hover:text-primary transition-colors cursor-pointer group"
+                >
+                  <Phone className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0 group-hover:animate-bounce" />
+                  <span className="break-all">+234 08131112348</span>
+                </button>
               </li>
-              <li className="flex items-center">
-                <Phone className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0" />
-                <span className="break-all">+234 09096022577</span>
+              <li>
+                <button 
+                  onClick={() => window.location.href = 'tel:+2349096022577'}
+                  className="flex items-center hover:text-primary transition-colors cursor-pointer group"
+                >
+                  <Phone className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0 group-hover:animate-bounce" />
+                  <span className="break-all">+234 09096022577</span>
+                </button>
               </li>
-              <li className="flex items-center">
-                <Mail className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0" />
-                <span className="break-all">toprankproducts@gmail.com</span>
+              <li>
+                <button 
+                  onClick={() => window.location.href = 'mailto:toprankproducts@gmail.com'}
+                  className="flex items-center hover:text-primary transition-colors cursor-pointer group"
+                >
+                  <Mail className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 flex-shrink-0 group-hover:animate-bounce" />
+                  <span className="break-all">toprankproducts@gmail.com</span>
+                </button>
               </li>
               <li className="flex items-start pt-1 sm:pt-2">
                 <MapPin className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 mt-0.5 flex-shrink-0" />
