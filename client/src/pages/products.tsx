@@ -9,7 +9,7 @@ export default function Products() {
     <div className="py-16 sm:py-20 lg:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16 fade-in">
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 animate-glow">Powerful Home Protection</h1>
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Powerful Home Protection</h1>
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4 animate-slide-up">
             The insecticides Nigerian families trust to eliminate dangerous pests and keep their homes safe
           </p>

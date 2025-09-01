@@ -47,7 +47,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-8">
                 <Button 
                   size="lg" 
-                  className="hover-scale animate-pulse hover:animate-none transition-all duration-300 w-full sm:w-auto" 
+                  className="hover-scale transition-all duration-300 w-full sm:w-auto" 
                   onClick={handleFindRetailer}
                   data-testid="find-retailer-cta"
                 >
@@ -169,7 +169,7 @@ export default function Home() {
       <section className="py-16 sm:py-20 lg:py-24 bg-secondary/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 sm:mb-16 fade-in">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 animate-pulse">Defend Your Home & Family</h2>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Defend Your Home & Family</h2>
             <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4 animate-slide-up">
               Powerful insecticides that Nigerian families rely on to keep their homes safe, clean, and comfortable
             </p>
@@ -268,7 +268,7 @@ export default function Home() {
 
           {/* Where to Buy Section */}
           <div className="mt-12 sm:mt-16 text-center fade-in">
-            <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 px-4 animate-pulse">Get Toprank for Your Home Today</h3>
+            <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 px-4">Get Toprank for Your Home Today</h3>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-4xl mx-auto">
               <Card 
                 className="p-4 sm:p-6 border border-border hover-scale cursor-pointer transition-all duration-300 hover:shadow-lg hover:bg-primary/5 group"

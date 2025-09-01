@@ -72,7 +72,7 @@ export function Header() {
             </Button>
 
             <Button 
-              className="hidden lg:inline-flex hover-scale text-xs sm:text-sm animate-pulse hover:animate-none transition-all duration-300" 
+              className="hidden lg:inline-flex hover-scale text-xs sm:text-sm transition-all duration-300" 
               onClick={() => setLocation('/contact')}
               data-testid="find-retailer-button"
               size="sm"
