@@ -49,26 +49,59 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Hero Product */}
+            {/* Hero Product Video */}
             <div className="fade-in">
               <div className="relative">
-                <Card className="shadow-lg border border-border">
-                  <CardContent className="p-8">
-                    <img 
-                      src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-                      alt="Toprank insecticide bottle in professional studio setting" 
-                      className="w-full h-80 object-cover rounded-xl mb-6"
-                    />
-                    <div className="text-center">
-                      <h3 className="text-xl font-semibold mb-2">Toprank Professional</h3>
-                      <p className="text-muted-foreground mb-4">Certificate: WP20150026</p>
+                {/* Floating container with gradient background */}
+                <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-primary/20 bg-gradient-to-br from-primary/5 via-secondary/50 to-accent/10 backdrop-blur-sm">
+                  {/* Animated floating effect */}
+                  <div className="animate-pulse absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 opacity-30"></div>
+                  
+                  {/* Video container */}
+                  <div className="relative p-8 bg-gradient-to-b from-background/80 to-background/60">
+                    <div className="relative mx-auto max-w-sm">
+                      {/* Spinning bottle video */}
+                      <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-xl bg-gradient-to-br from-primary/20 via-background to-accent/20">
+                        <img 
+                          src="/attached_assets/AQN3NLEGxCcbX452UyYzHlsG8S8Ivu-unscreen_1756732736315.gif"
+                          alt="Toprank insecticide bottle 360-degree product view" 
+                          className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
+                        />
+                        
+                        {/* Subtle overlay for better contrast */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-background/20 via-transparent to-background/10 pointer-events-none"></div>
+                      </div>
+                      
+                      {/* Floating glow effect */}
+                      <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 to-accent/20 rounded-2xl blur-xl opacity-50 animate-pulse"></div>
                     </div>
-                  </CardContent>
-                </Card>
+                    
+                    {/* Product info with bold styling */}
+                    <div className="text-center mt-6 relative z-10">
+                      <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-1 rounded-full text-sm font-medium mb-3 border border-primary/20">
+                        <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+                        Certificate: WP20150026
+                      </div>
+                      <h3 className="text-2xl font-bold text-foreground mb-2 tracking-tight">Toprank Professional</h3>
+                      <p className="text-muted-foreground font-medium">Nigeria's Most Trusted Protection</p>
+                    </div>
+                  </div>
+                  
+                  {/* Decorative border glow */}
+                  <div className="absolute inset-0 rounded-2xl border-2 border-gradient-to-r from-primary/40 via-accent/40 to-primary/40 pointer-events-none"></div>
+                </div>
 
-                <Badge className="absolute -top-4 -right-4 bg-accent text-accent-foreground">
-                  New Look!
+                {/* Enhanced floating badge */}
+                <Badge className="absolute -top-4 -right-4 bg-gradient-to-r from-accent to-accent/80 text-accent-foreground shadow-lg border border-accent/30 animate-bounce">
+                  <div className="flex items-center gap-1">
+                    <div className="w-2 h-2 bg-accent-foreground rounded-full animate-pulse"></div>
+                    New Look!
+                  </div>
                 </Badge>
+
+                {/* Additional floating elements for visual appeal */}
+                <div className="absolute -top-2 -left-2 w-4 h-4 bg-primary/30 rounded-full blur-sm animate-pulse"></div>
+                <div className="absolute -bottom-3 -right-6 w-6 h-6 bg-accent/40 rounded-full blur-md animate-pulse delay-300"></div>
               </div>
             </div>
           </div>
