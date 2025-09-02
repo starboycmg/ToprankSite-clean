@@ -97,7 +97,7 @@ export default function Home() {
                   <div className="relative p-4 sm:p-6 lg:p-4">
                     <div className="relative mx-auto max-w-xs sm:max-w-sm md:max-w-md">
                       {/* Simple bottle video */}
-                      <div className="relative aspect-[3/4] rounded-lg overflow-hidden bg-gradient-to-br from-green-50 to-green-100 dark:from-green-950 dark:to-green-900 flex items-center justify-center">
+                      <div className="relative aspect-[3/4] rounded-lg overflow-hidden">
                         <video 
                           src={toprankBottleVideo}
                           autoPlay
@@ -112,26 +112,6 @@ export default function Home() {
                             border: 'none'
                           }}
                           onContextMenu={(e) => e.preventDefault()}
-                          onError={(e) => {
-                            console.error('Video failed to load. Video src:', toprankBottleVideo);
-                            const target = e.target as HTMLVideoElement;
-                            target.style.display = 'none';
-                            const fallbackImg = target.parentNode?.querySelector('.fallback-image') as HTMLImageElement;
-                            if (fallbackImg) {
-                              fallbackImg.style.display = 'block';
-                              fallbackImg.style.opacity = '1';
-                            }
-                          }}
-                          onLoadStart={() => console.log('Video loading started')}
-                          onCanPlay={() => console.log('Video can play')}
-                        />
-                        
-                        {/* Fallback image in case video doesn't load */}
-                        <img 
-                          src={toprankProductImage}
-                          alt="Toprank Insecticide Bottles"
-                          className="fallback-image absolute inset-0 w-full h-full object-contain p-4 opacity-0 transition-opacity duration-300"
-                          style={{ display: 'none' }}
                         />
                         
                         {/* Soft animated "New Look!" badge positioned on video */}
