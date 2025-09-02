@@ -102,8 +102,15 @@ export default function Home() {
                   {/* Video container */}
                   <div className="relative p-4 sm:p-6 lg:p-4">
                     <div className="relative mx-auto max-w-xs sm:max-w-sm md:max-w-md">
-                      {/* Simple bottle video */}
+                      {/* Simple bottle video with clickable image overlay */}
                       <div className="relative aspect-[3/4] rounded-lg overflow-hidden">
+                        <ClickableImage
+                          src={toprankProductImage}
+                          alt="Toprank Insecticide spray bottles showcasing effective home protection"
+                          className="w-full h-full object-cover rounded-lg"
+                          containerClassName="absolute inset-0 z-10 cursor-pointer"
+                          onClick={openModal}
+                        />
                         <video 
                           src={toprankBottleVideo}
                           autoPlay
