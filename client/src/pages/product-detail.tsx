@@ -6,6 +6,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Check, Shield, AlertTriangle, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
 import { useNavigateWithScroll } from "@/hooks/use-smooth-navigation";
+import { useImageModal } from "@/hooks/use-image-modal";
+import { ImageModal } from "@/components/ui/image-modal";
+import { ClickableImage } from "@/components/ui/clickable-image";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
 
@@ -13,6 +16,7 @@ export default function ProductDetail() {
   const [match, params] = useRoute("/products/:productId");
   const productId = params?.productId;
   const navigateAndScroll = useNavigateWithScroll();
+  const { isOpen, imageSrc, imageAlt, openModal, closeModal } = useImageModal();
 
   const handleFindRetailer = () => {
     navigateAndScroll('/contact');
@@ -67,11 +71,13 @@ export default function ProductDetail() {
         {/* Product Hero */}
         <div className="grid lg:grid-cols-2 gap-12 mb-16">
           <div>
-            <div className="bg-white dark:bg-gray-100 rounded-2xl shadow-lg overflow-hidden">
-              <img 
+            <div className="bg-white dark:bg-gray-100 rounded-2xl shadow-lg overflow-hidden hover-scale group transition-all duration-500">
+              <ClickableImage
                 src={product.image}
-                alt={`${product.name} insecticide product`}
-                className="w-full h-96 object-cover"
+                alt={`${product.name} insecticide product - view full image`}
+                className="h-96 object-contain"
+                containerClassName="w-full group img-bg-light"
+                onClick={openModal}
               />
             </div>
           </div>
@@ -96,11 +102,11 @@ export default function ProductDetail() {
 
             
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="hover-scale" onClick={handleFindRetailer} data-testid="find-retailer-product">
+              <Button size="lg" className="btn-enhanced focus-enhanced" onClick={handleFindRetailer} data-testid="find-retailer-product">
                 Find a Retailer
               </Button>
               <Link href="/contact">
-                <Button variant="outline" size="lg" data-testid="contact-support">
+                <Button variant="outline" size="lg" className="btn-enhanced focus-enhanced" data-testid="contact-support">
                   Contact Support
                 </Button>
               </Link>
@@ -344,6 +350,14 @@ export default function ProductDetail() {
             </Card>
           </div>
         </div>
+
+        {/* Image Modal */}
+        <ImageModal
+          src={imageSrc}
+          alt={imageAlt}
+          isOpen={isOpen}
+          onClose={closeModal}
+        />
       </div>
     </div>
   );

@@ -154,6 +154,86 @@
   .container-responsive {
     @apply px-4 sm:px-6 lg:px-8;
   }
+
+  /* Enhanced responsive image containers */
+  .image-container {
+    @apply relative overflow-hidden rounded-lg bg-white dark:bg-gray-100;
+    aspect-ratio: 16 / 9;
+  }
+
+  .image-container img {
+    @apply w-full h-full object-contain transition-transform duration-500;
+  }
+
+  .image-container:hover img {
+    transform: scale(1.05);
+  }
+
+  /* Clickable image cursor */
+  .image-clickable {
+    @apply cursor-pointer transition-all duration-300;
+  }
+
+  .image-clickable:hover {
+    @apply shadow-lg;
+  }
+
+  /* Modal overlay */
+  .modal-overlay {
+    @apply fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4;
+    animation: fadeIn 0.3s ease-out;
+  }
+
+  .modal-content {
+    @apply relative max-w-4xl max-h-[90vh] w-full h-auto;
+    animation: scaleIn 0.3s ease-out;
+  }
+
+  /* Enhanced button states for all themes */
+  .btn-enhanced {
+    @apply transition-all duration-300 ease-in-out transform focus-enhanced;
+  }
+
+  .btn-enhanced:hover {
+    @apply shadow-lg scale-105;
+  }
+
+  .btn-enhanced:active {
+    @apply scale-95;
+  }
+
+  /* Card hover effects for better interactivity */
+  .card-interactive {
+    @apply transition-all duration-300 ease-in-out cursor-pointer;
+  }
+
+  .card-interactive:hover {
+    @apply shadow-xl scale-[1.02];
+    background-color: hsl(var(--primary) / 0.05);
+  }
+
+  .dark .card-interactive:hover {
+    background-color: hsl(var(--primary) / 0.1);
+  }
+
+  /* Enhanced focus states for accessibility */
+  .focus-enhanced:focus {
+    @apply ring-2 ring-primary ring-offset-2 dark:ring-offset-background outline-none;
+  }
+
+  /* Improved responsive grid */
+  .grid-responsive {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8;
+  }
+
+  /* Better dark mode image backgrounds */
+  .img-bg-light {
+    @apply bg-white dark:bg-gray-100;
+  }
+
+  .img-bg-neutral {
+    @apply bg-gray-50 dark:bg-gray-800;
+  }
 }
 
 @keyframes fadeIn {
@@ -230,5 +310,16 @@
     opacity: 1;
     transform: translateY(0);
     filter: blur(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
   }
 }

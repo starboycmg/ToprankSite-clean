@@ -4,12 +4,16 @@ import { Badge } from "@/components/ui/badge";
 import { Shield, Store, Play, Check, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
 import { useNavigateWithScroll } from "@/hooks/use-smooth-navigation";
+import { useImageModal } from "@/hooks/use-image-modal";
+import { ImageModal } from "@/components/ui/image-modal";
+import { ClickableImage } from "@/components/ui/clickable-image";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
 
 export default function Home() {
   const navigateAndScroll = useNavigateWithScroll();
+  const { isOpen, imageSrc, imageAlt, openModal, closeModal } = useImageModal();
 
   const handleFindRetailer = () => {
     navigateAndScroll('/contact');
@@ -180,15 +184,16 @@ export default function Home() {
 
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto">
             {/* Toprank Product Card */}
-            <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
-              <div className="relative overflow-hidden bg-white dark:bg-gray-100 flex items-center justify-center">
-                <img 
-                  src={toprankProductImage}
-                  alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection" 
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                />
+            <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in card-interactive">
+              <ClickableImage
+                src={toprankProductImage}
+                alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection"
+                className="h-48 sm:h-52 md:h-56 lg:h-48 object-contain"
+                containerClassName="aspect-[4/3] group"
+                onClick={openModal}
+              >
                 <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              </div>
+              </ClickableImage>
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="text-2xl font-bold">Toprank</h3>
@@ -221,7 +226,7 @@ export default function Home() {
 
                 <div className="flex items-center justify-end">
                   <Link href="/products/toprank">
-                    <Button className="hover-scale" data-testid="toprank-learn-more">
+                    <Button className="btn-enhanced focus-enhanced" data-testid="toprank-learn-more">
                       Learn More
                     </Button>
                   </Link>
@@ -230,18 +235,19 @@ export default function Home() {
             </Card>
 
             {/* Vanish Product Card */}
-            <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
-              <div className="relative overflow-hidden bg-white dark:bg-gray-100 flex items-center justify-center">
-                <img 
-                  src={vanishProductImage}
-                  alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects" 
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                />
+            <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in card-interactive">
+              <ClickableImage
+                src={vanishProductImage}
+                alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects"
+                className="h-48 sm:h-52 md:h-56 lg:h-48 object-contain"
+                containerClassName="aspect-[4/3] group"
+                onClick={openModal}
+              >
                 <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <Badge className="absolute top-2 right-2 bg-red-500 text-white font-bold px-2 py-1 text-xs">
+                <Badge className="absolute top-2 right-2 bg-red-500 text-white font-bold px-2 py-1 text-xs sm:text-sm z-10">
                   NEW!
                 </Badge>
-              </div>
+              </ClickableImage>
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="text-2xl font-bold">Vanish</h3>
@@ -272,7 +278,7 @@ export default function Home() {
 
                 <div className="flex items-center justify-end">
                   <Link href="/products/vanish">
-                    <Button variant="secondary" className="bg-accent text-accent-foreground hover-scale" data-testid="vanish-try-now">
+                    <Button variant="secondary" className="bg-accent text-accent-foreground btn-enhanced focus-enhanced" data-testid="vanish-try-now">
                       Try Vanish
                     </Button>
                   </Link>
@@ -286,8 +292,17 @@ export default function Home() {
             <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 px-4">Get Toprank for Your Home Today</h3>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-4xl mx-auto">
               <Card 
-                className="p-4 sm:p-6 border border-border hover-scale cursor-pointer transition-all duration-300 hover:shadow-lg hover:bg-primary/5 group"
+                className="p-4 sm:p-6 border border-border card-interactive btn-enhanced focus-enhanced"
                 onClick={handleFindRetailer}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleFindRetailer();
+                  }
+                }}
+                tabIndex={0}
+                role="button"
+                aria-label="Find local retailers"
                 data-testid="local-retailers-card"
               >
                 <Store className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto group-hover:animate-bounce" />
@@ -295,8 +310,17 @@ export default function Home() {
                 <p className="text-muted-foreground text-xs sm:text-sm">Available at stores near your home</p>
               </Card>
               <Card 
-                className="p-4 sm:p-6 border border-border hover-scale cursor-pointer transition-all duration-300 hover:shadow-lg hover:bg-primary/5 group"
+                className="p-4 sm:p-6 border border-border card-interactive btn-enhanced focus-enhanced"
                 onClick={handleFindRetailer}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleFindRetailer();
+                  }
+                }}
+                tabIndex={0}
+                role="button"
+                aria-label="Find bulk family packs"
                 data-testid="bulk-packs-card"
               >
                 <div className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto flex items-center justify-center group-hover:animate-bounce">
@@ -308,8 +332,17 @@ export default function Home() {
                 <p className="text-muted-foreground text-xs sm:text-sm">Save more with larger quantities</p>
               </Card>
               <Card 
-                className="p-4 sm:p-6 border border-border hover-scale cursor-pointer transition-all duration-300 hover:shadow-lg hover:bg-primary/5 group sm:col-span-2 lg:col-span-1"
+                className="p-4 sm:p-6 border border-border card-interactive btn-enhanced focus-enhanced sm:col-span-2 lg:col-span-1"
                 onClick={handleFindRetailer}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleFindRetailer();
+                  }
+                }}
+                tabIndex={0}
+                role="button"
+                aria-label="Get expert help"
                 data-testid="expert-help-card"
               >
                 <Phone className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-3 sm:mb-4 mx-auto group-hover:animate-bounce" />
@@ -320,6 +353,14 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Image Modal */}
+      <ImageModal
+        src={imageSrc}
+        alt={imageAlt}
+        isOpen={isOpen}
+        onClose={closeModal}
+      />
     </div>
   );
 }

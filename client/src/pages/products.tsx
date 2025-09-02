@@ -3,10 +3,15 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Check, Shield } from "lucide-react";
 import { Link } from "wouter";
+import { useImageModal } from "@/hooks/use-image-modal";
+import { ImageModal } from "@/components/ui/image-modal";
+import { ClickableImage } from "@/components/ui/clickable-image";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
 
 export default function Products() {
+  const { isOpen, imageSrc, imageAlt, openModal, closeModal } = useImageModal();
+
   return (
     <div className="py-16 sm:py-20 lg:py-24 page-fade-in">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,15 +24,14 @@ export default function Products() {
 
         <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto mb-12 sm:mb-16">
           {/* Toprank Product */}
-          <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
-            <div className="relative overflow-hidden bg-white dark:bg-gray-100 flex items-center justify-center">
-              <img 
-                src={toprankProductImage}
-                alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection" 
-                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-            </div>
+          <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in card-interactive">
+            <ClickableImage
+              src={toprankProductImage}
+              alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection"
+              className="h-64 sm:h-72 md:h-80 lg:h-64 object-contain"
+              containerClassName="aspect-[4/3] group img-bg-light"
+              onClick={openModal}
+            />
             <CardContent className="p-4 sm:p-6 lg:p-8">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4 gap-2 sm:gap-4">
                 <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold">Toprank</h2>
@@ -72,7 +76,7 @@ export default function Products() {
 
               <div className="flex items-center justify-center sm:justify-end">
                 <Link href="/products/toprank" className="w-full sm:w-auto">
-                  <Button size="lg" className="hover-scale w-full sm:w-auto" data-testid="toprank-details">
+                  <Button size="lg" className="btn-enhanced focus-enhanced w-full sm:w-auto" data-testid="toprank-details">
                     View Details
                   </Button>
                 </Link>
@@ -81,17 +85,18 @@ export default function Products() {
           </Card>
 
           {/* Vanish Product */}
-          <Card className="shadow-lg border border-border overflow-hidden">
-            <div className="relative bg-white dark:bg-gray-100 flex items-center justify-center">
-              <img 
-                src={vanishProductImage}
-                alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects" 
-                className="w-full h-64 object-cover"
-              />
-              <Badge className="absolute top-4 right-4 bg-red-500 text-white font-bold px-3 py-2 text-sm">
+          <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl card-interactive">
+            <ClickableImage
+              src={vanishProductImage}
+              alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects"
+              className="h-64 sm:h-72 md:h-80 lg:h-64 object-contain"
+              containerClassName="aspect-[4/3] group img-bg-light"
+              onClick={openModal}
+            >
+              <Badge className="absolute top-4 right-4 bg-red-500 text-white font-bold px-3 py-2 text-sm z-10">
                 NEW!
               </Badge>
-            </div>
+            </ClickableImage>
             <CardContent className="p-8">
               <div className="flex items-center justify-between mb-4">
                 <h2 className="text-3xl font-bold">Vanish</h2>
@@ -138,7 +143,7 @@ export default function Products() {
                   <Button 
                     size="lg" 
                     variant="secondary" 
-                    className="bg-accent text-accent-foreground hover-scale" 
+                    className="bg-accent text-accent-foreground btn-enhanced focus-enhanced" 
                     data-testid="vanish-details"
                   >
                     Learn More
@@ -169,6 +174,14 @@ export default function Products() {
             </Link>
           </div>
         </div>
+
+        {/* Image Modal */}
+        <ImageModal
+          src={imageSrc}
+          alt={imageAlt}
+          isOpen={isOpen}
+          onClose={closeModal}
+        />
       </div>
     </div>
   );
