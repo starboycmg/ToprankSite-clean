@@ -202,10 +202,19 @@ export default function Home() {
                 </p>
 
                 <div className="bg-secondary/50 rounded-lg p-4 mb-4">
-                  <div className="text-sm text-muted-foreground space-y-1">
-                    <div><strong>Certificate:</strong> WP20150026</div>
-                    <div><strong>Standard:</strong> Q/FJBM 009-2013</div>
-                    <div><strong>Item:</strong> TR001</div>
+                  <div className="space-y-2">
+                    <div className="flex items-center text-sm">
+                      <Check className="h-4 w-4 text-primary mr-2" />
+                      Kills mosquitoes that carry malaria
+                    </div>
+                    <div className="flex items-center text-sm">
+                      <Check className="h-4 w-4 text-primary mr-2" />
+                      Eliminates roaches and ants completely
+                    </div>
+                    <div className="flex items-center text-sm">
+                      <Check className="h-4 w-4 text-primary mr-2" />
+                      Safe for Nigerian families
+                    </div>
                   </div>
                 </div>
 
