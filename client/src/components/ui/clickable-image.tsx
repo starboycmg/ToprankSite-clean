@@ -68,7 +68,7 @@ export function ClickableImage({
           src={src}
           alt={alt}
           className={cn(
-            "w-full h-full object-contain transition-transform duration-500 group-hover:scale-105",
+            "w-full h-full object-cover transition-transform duration-500 group-hover:scale-105",
             className
           )}
           onLoad={handleLoad}

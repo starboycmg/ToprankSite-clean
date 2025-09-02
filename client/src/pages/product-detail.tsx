@@ -75,8 +75,8 @@ export default function ProductDetail() {
               <ClickableImage
                 src={product.image}
                 alt={`${product.name} insecticide product - view full image`}
-                className="h-96 object-contain"
-                containerClassName="w-full group img-bg-light"
+                className="w-full h-full object-cover"
+                containerClassName="h-96 group img-bg-light"
                 onClick={openModal}
               />
             </div>

@@ -28,8 +28,8 @@ export default function Products() {
             <ClickableImage
               src={toprankProductImage}
               alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection"
-              className="h-64 sm:h-72 md:h-80 lg:h-64 object-contain"
-              containerClassName="aspect-[4/3] group img-bg-light"
+              className="w-full h-full object-cover"
+              containerClassName="h-64 sm:h-72 md:h-80 lg:h-64 group img-bg-light"
               onClick={openModal}
             />
             <CardContent className="p-4 sm:p-6 lg:p-8">
@@ -89,8 +89,8 @@ export default function Products() {
             <ClickableImage
               src={vanishProductImage}
               alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects"
-              className="h-64 sm:h-72 md:h-80 lg:h-64 object-contain"
-              containerClassName="aspect-[4/3] group img-bg-light"
+              className="w-full h-full object-cover"
+              containerClassName="h-64 sm:h-72 md:h-80 lg:h-64 group img-bg-light"
               onClick={openModal}
             >
               <Badge className="absolute top-4 right-4 bg-red-500 text-white font-bold px-3 py-2 text-sm z-10">

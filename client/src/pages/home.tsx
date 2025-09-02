@@ -188,8 +188,8 @@ export default function Home() {
               <ClickableImage
                 src={toprankProductImage}
                 alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection"
-                className="h-48 sm:h-52 md:h-56 lg:h-48 object-contain"
-                containerClassName="aspect-[4/3] group"
+                className="w-full h-full object-cover"
+                containerClassName="h-48 sm:h-52 md:h-56 lg:h-48 group"
                 onClick={openModal}
               >
                 <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -239,8 +239,8 @@ export default function Home() {
               <ClickableImage
                 src={vanishProductImage}
                 alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects"
-                className="h-48 sm:h-52 md:h-56 lg:h-48 object-contain"
-                containerClassName="aspect-[4/3] group"
+                className="w-full h-full object-cover"
+                containerClassName="h-48 sm:h-52 md:h-56 lg:h-48 group"
                 onClick={openModal}
               >
                 <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
