@@ -39,7 +39,7 @@ export default function Home() {
                 <span className="text-primary"> Toprank Insecticide!</span>
               </h1>
 
-              <p className="text-base sm:text-lg text-muted-foreground mb-4 sm:mb-6 max-w-lg leading-relaxed text-center lg:text-left mx-auto lg:mx-0">Keep your family and space free from insects today! Toprank delivers effective and reliable protection that Nigerian families trust every day.</p>
+              <p className="text-base sm:text-lg text-muted-foreground mb-4 sm:mb-6 max-w-lg leading-relaxed text-center lg:text-left mx-auto lg:mx-0">New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. Trusted protection for Nigerian homes.</p>
 
               <Badge variant="secondary" className="bg-primary/10 text-primary px-3 py-1 mb-6 sm:mb-8 text-xs sm:text-sm w-fit">
                 <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
@@ -197,8 +197,8 @@ export default function Home() {
                 </div>
 
                 <p className="text-muted-foreground mb-4">
-                  Nigeria's most trusted home protection. Toprank eliminates mosquitoes, roaches, ants, 
-                  and other dangerous pests that threaten your family's health and peace of mind.
+                  New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. 
+                  Available in 300ml (₦1,224) and 600ml (₦1,850) sizes.
                 </p>
 
                 <div className="bg-secondary/50 rounded-lg p-4 mb-4">

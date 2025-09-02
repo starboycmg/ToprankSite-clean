@@ -8,35 +8,35 @@ export default function About() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Hero Section */}
         <div className="text-center mb-12 sm:mb-16 fade-in">
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4">Protecting Nigerian Families Since Day One</h1>
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4">C‑SUCCESS MULTISERVICE LTD</h1>
           <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto px-4 animate-slide-up">
-            We understand the daily battle Nigerian families face against dangerous insects. That's why we bring you the most effective home protection available.
+            Trademark owners and sole global marketers of TOPRANK INSECTICIDE and VANISH INSECTICIDE products. Bringing hi-tech pest protection to Nigerian homes.
           </p>
         </div>
 
         {/* Company Overview */}
         <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center mb-16 sm:mb-20 lg:mb-24">
           <div className="order-2 lg:order-1">
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-4 sm:mb-6">Fighting for Nigerian Families</h2>
+            <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-4 sm:mb-6">Hi-Tech Insecticide Innovation</h2>
             <p className="text-base sm:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
-              Every Nigerian family deserves to feel safe in their own home. From our base in Aba, Abia State, 
-              we've made it our mission to eliminate the insects that disrupt your family's peace and health.
+              We are the trademark owners and exclusive global marketers of TOPRANK and VANISH insecticides. 
+              From our headquarters in Aba, Abia State, we bring Nigerian families new generation hi-tech pest control solutions.
             </p>
             
             <p className="text-muted-foreground mb-8">
-              We work with the world's best manufacturers to bring you insecticides that actually work. 
-              No more sleepless nights from mosquitoes. No more embarrassment from roaches. 
-              Just effective protection that keeps your family safe.
+              Our products are engineered with high quality raw materials to kill all types of insects while remaining eco-friendly. 
+              Available nationwide in convenient 300ml and 600ml sizes through authorized retailers.
             </p>
 
             <div className="space-y-4">
               <div className="flex items-start space-x-3">
                 <MapPin className="text-primary mt-1 h-5 w-5" />
                 <div>
-                  <strong>Nigerian Headquarters</strong><br />
+                  <strong>Company Headquarters</strong><br />
                   <span className="text-muted-foreground">
-                    4 Georges Street By Port Harcourt Road<br />
-                    Aba, Aba South, Abia, Nigeria
+                    4 Georges Street<br />
+                    Aba, Abia State, Nigeria<br />
+                    (With branches in other locations)
                   </span>
                 </div>
               </div>

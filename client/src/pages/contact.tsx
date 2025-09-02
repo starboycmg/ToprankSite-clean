@@ -32,10 +32,10 @@ export default function Contact() {
     <div className="py-16 sm:py-20 lg:py-24 page-fade-in">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16">
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4">We're Here to Help Your Family</h1>
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4">Contact C‑SUCCESS MULTISERVICE LTD</h1>
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4">
-            Worried about insects in your home? Need advice on protecting your family? 
-            Our experts understand Nigerian homes and will help you choose the right protection.
+            Need information about Toprank and Vanish insecticides? Looking for authorized retailers? 
+            Contact the trademark owners and sole global marketers of our hi-tech pest control products.
           </p>
         </div>
 
@@ -44,7 +44,7 @@ export default function Contact() {
           <div className="space-y-6 sm:space-y-8 order-2 lg:order-1">
             <Card className="shadow-lg border border-border">
               <CardContent className="p-4 sm:p-6 lg:p-8">
-                <h3 className="text-lg sm:text-xl font-semibold mb-4 sm:mb-6">Customer Care</h3>
+                <h3 className="text-lg sm:text-xl font-semibold mb-4 sm:mb-6">Company Information</h3>
                 
                 <div className="space-y-4 sm:space-y-6">
                   <div className="flex items-center space-x-3 sm:space-x-4">
@@ -77,8 +77,9 @@ export default function Contact() {
                     <div>
                       <div className="font-medium">Visit Us</div>
                       <div className="text-muted-foreground">
-                        4 Georges Street By Port Harcourt Road<br />
-                        Aba, Aba South, Abia, Nigeria
+                        4 Georges Street<br />
+                        Aba, Abia State, Nigeria<br />
+                        (With branches in other locations)
                       </div>
                     </div>
                   </div>
@@ -215,8 +216,60 @@ export default function Contact() {
           </Card>
         </div>
 
+        {/* Authorized Retailers */}
+        <div className="mt-16 mb-16">
+          <h2 className="text-3xl font-bold text-center mb-8">Where to Buy Toprank Products</h2>
+          <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
+            Available at these authorized retailers across Nigeria
+          </p>
+          
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
+            <Card className="text-center p-6">
+              <div className="h-12 w-12 text-primary mb-4 mx-auto flex items-center justify-center">
+                <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7M9 3V4H15V3H9M7 6V19H17V6H7Z"/>
+                </svg>
+              </div>
+              <h4 className="font-semibold mb-2">DACEMPCS Supermart</h4>
+              <p className="text-muted-foreground text-sm mb-3">600ml - ₦1,850</p>
+              <p className="text-xs text-muted-foreground">
+                Contact: 08020768090<br />
+                09099107148, 08027644464
+              </p>
+            </Card>
+            
+            <Card className="text-center p-6">
+              <div className="h-12 w-12 text-primary mb-4 mx-auto flex items-center justify-center">
+                <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2L13.09 8.26L22 9L13.09 9.74L12 16L10.91 9.74L2 9L10.91 8.26L12 2Z"/>
+                </svg>
+              </div>
+              <h4 className="font-semibold mb-2">Uzoebo Agricultural Hub</h4>
+              <p className="text-muted-foreground text-sm mb-3">300ml - ₦1,224</p>
+              <p className="text-xs text-muted-foreground">
+                Online agricultural<br />
+                products platform
+              </p>
+            </Card>
+            
+            <Card className="text-center p-6">
+              <div className="h-12 w-12 text-primary mb-4 mx-auto flex items-center justify-center">
+                <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M17 18C15.89 18 15 18.89 15 20C15 21.11 15.89 22 17 22C18.11 22 19 21.11 19 20C19 18.89 18.11 18 17 18M1 2V4H3L6.6 11.59L5.25 14.04C5.09 14.32 5 14.65 5 15C5 16.11 5.89 17 7 17H19V15H7.42C7.28 15 7.17 14.89 7.17 14.75L7.2 14.63L8.1 13H15.55C16.3 13 16.96 12.59 17.3 11.97L20.88 5H5.21L4.27 3H1M7 18C5.89 18 5 18.89 5 20C5 21.11 5.89 22 7 22C8.11 22 9 21.11 9 20C9 18.89 8.11 18 7 18Z"/>
+                </svg>
+              </div>
+              <h4 className="font-semibold mb-2">AlafiaHub Marketplace</h4>
+              <p className="text-muted-foreground text-sm mb-3">600ml - ₦1,850</p>
+              <p className="text-xs text-muted-foreground">
+                Online marketplace<br />
+                platform
+              </p>
+            </Card>
+          </div>
+        </div>
+
         {/* FAQ Section */}
-        <div className="mt-24">
+        <div className="mt-16">
           <h2 className="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
           <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             <Card>
@@ -233,8 +286,8 @@ export default function Contact() {
               <CardContent className="p-6">
                 <h4 className="font-semibold mb-2">Where can I buy your products?</h4>
                 <p className="text-muted-foreground text-sm">
-                  Our products are available through authorized retailers across Nigeria. 
-                  Contact us to find the nearest distributor in your area.
+                  Available at DACEMPCS Supermart, Uzoebo, AlafiaHub, and authorized retailers nationwide. 
+                  300ml (₦1,224) and 600ml (₦1,850) sizes available.
                 </p>
               </CardContent>
             </Card>

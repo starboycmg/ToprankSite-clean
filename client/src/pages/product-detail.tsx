@@ -28,14 +28,14 @@ export default function ProductDetail() {
     badge: "Family Favorite",
     badgeClass: "bg-primary/10 text-primary",
     image: toprankProductImage,
-    description: "Millions of Nigerian families trust Toprank to keep their homes safe from dangerous insects. Whether it's malaria-carrying mosquitoes or disease-spreading roaches, Toprank eliminates them fast so your family can sleep peacefully.",
+    description: "New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. Available in 300ml (₦1,224) and 600ml (₦1,850) sizes from authorized retailers nationwide.",
     features: [
-      "Kills mosquitoes that spread malaria",
-      "Eliminates roaches, ants, and other pests",
-      "Safe for Nigerian families",
-      "Works in every room of your home",
-      "Protection lasts for weeks",
-      "Affordable for every family"
+      "Kills all types of insects effectively",
+      "Hi-tech formula with quality raw materials", 
+      "Eco-friendly insecticide spray",
+      "Available in 300ml and 600ml sizes",
+      "NAFDAC registered for safety",
+      "Engineered for Nigerian homes"
     ],
     certificate: "WP20150026",
     standard: "Q/FJBM 009-2013",
@@ -141,8 +141,8 @@ export default function ProductDetail() {
                     <h4 className="font-semibold mb-2">Application Rate</h4>
                     <p className="text-muted-foreground">
                       {isToprank ? 
-                        "Mix 10-15ml per liter of water for general household pest control. For heavy infestations, increase to 20ml per liter." :
-                        "Use 5-10ml per liter of water for targeted indoor application. Spray directly on affected areas."
+                        "Ready-to-use spray - no dilution required. Apply directly to affected areas. Use 300ml size for small rooms, 600ml for larger spaces or heavy infestations." :
+                        "Ready-to-use formulation for targeted indoor application. Spray directly on affected areas where insects are present."
                       }
                     </p>
                   </div>
