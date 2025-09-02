@@ -5,11 +5,17 @@ import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Check, Shield, AlertTriangle, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
+import { useNavigateWithScroll } from "@/hooks/use-smooth-navigation";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 
 export default function ProductDetail() {
   const [match, params] = useRoute("/products/:productId");
   const productId = params?.productId;
+  const navigateAndScroll = useNavigateWithScroll();
+
+  const handleFindRetailer = () => {
+    navigateAndScroll('/contact');
+  };
 
   if (!match || !productId) {
     return <div>Product not found</div>;
@@ -55,7 +61,7 @@ export default function ProductDetail() {
   };
 
   return (
-    <div className="py-12">
+    <div className="py-12 page-fade-in">
       <div className="container mx-auto px-4 lg:px-6">
         {/* Product Hero */}
         <div className="grid lg:grid-cols-2 gap-12 mb-16">
@@ -89,7 +95,7 @@ export default function ProductDetail() {
 
             
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="hover-scale" data-testid="find-retailer-product">
+              <Button size="lg" className="hover-scale" onClick={handleFindRetailer} data-testid="find-retailer-product">
                 Find a Retailer
               </Button>
               <Link href="/contact">

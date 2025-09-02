@@ -29,7 +29,7 @@ export default function Distributor() {
   };
 
   return (
-    <div className="py-16 sm:py-20 lg:py-24">
+    <div className="py-16 sm:py-20 lg:py-24 page-fade-in">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center mb-12 sm:mb-16">
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4 sm:mb-6 px-4">Become a Distributor</h1>

@@ -2,19 +2,20 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Shield, Store, Play, Check, Phone, Mail } from "lucide-react";
-import { Link, useLocation } from "wouter";
+import { Link } from "wouter";
+import { useNavigateWithScroll } from "@/hooks/use-smooth-navigation";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 
 export default function Home() {
-  const [, setLocation] = useLocation();
+  const navigateAndScroll = useNavigateWithScroll();
 
   const handleFindRetailer = () => {
-    setLocation('/contact');
+    navigateAndScroll('/contact');
   };
 
   const handleBecomeDistributor = () => {
-    setLocation('/distributor');
+    navigateAndScroll('/distributor');
   };
 
   const handleCallPhone = () => {
@@ -26,7 +27,7 @@ export default function Home() {
   };
 
   return (
-    <div>
+    <div className="welcome-entrance">
       {/* Hero Section */}
       <section className="min-h-screen bg-gradient-to-br from-background to-secondary/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 lg:pt-20 pb-16 sm:pb-20 lg:pb-24">

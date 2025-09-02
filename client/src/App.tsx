@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { useSmoothNavigation } from "@/hooks/use-smooth-navigation";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Products from "@/pages/products";
@@ -17,10 +18,13 @@ import Privacy from "@/pages/privacy";
 import Terms from "@/pages/terms";
 
 function Router() {
+  // Enable smooth scroll-to-top for all page navigations
+  useSmoothNavigation();
+
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
-      <main className="flex-1">
+      <main className="flex-1 page-transition">
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/products" component={Products} />

@@ -4,7 +4,7 @@ import { MapPin, Building, Shield, Award } from "lucide-react";
 
 export default function About() {
   return (
-    <div className="py-16 sm:py-20 lg:py-24">
+    <div className="py-16 sm:py-20 lg:py-24 page-fade-in">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Hero Section */}
         <div className="text-center mb-12 sm:mb-16 fade-in">

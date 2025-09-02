@@ -29,7 +29,7 @@ export default function Contact() {
   };
 
   return (
-    <div className="py-16 sm:py-20 lg:py-24">
+    <div className="py-16 sm:py-20 lg:py-24 page-fade-in">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16">
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 px-4">We're Here to Help Your Family</h1>
