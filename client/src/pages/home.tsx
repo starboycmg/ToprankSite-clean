@@ -6,6 +6,7 @@ import { Link } from "wouter";
 import { useNavigateWithScroll } from "@/hooks/use-smooth-navigation";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
+import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
 
 export default function Home() {
   const navigateAndScroll = useNavigateWithScroll();
@@ -230,13 +231,16 @@ export default function Home() {
 
             {/* Vanish Product Card */}
             <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
-              <div className="relative overflow-hidden">
+              <div className="relative overflow-hidden bg-white dark:bg-gray-100 flex items-center justify-center">
                 <img 
-                  src="https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-                  alt="Modern home pest control application with Vanish insecticide spray" 
+                  src={vanishProductImage}
+                  alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects" 
                   className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <Badge className="absolute top-2 right-2 bg-red-500 text-white font-bold px-2 py-1 text-xs">
+                  NEW!
+                </Badge>
               </div>
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-4">

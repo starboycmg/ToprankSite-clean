@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Check, Shield } from "lucide-react";
 import { Link } from "wouter";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
+import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
 
 export default function Products() {
   return (
@@ -81,11 +82,16 @@ export default function Products() {
 
           {/* Vanish Product */}
           <Card className="shadow-lg border border-border overflow-hidden">
-            <img 
-              src="https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-              alt="Modern home pest control with Vanish insecticide" 
-              className="w-full h-64 object-cover"
-            />
+            <div className="relative bg-white dark:bg-gray-100 flex items-center justify-center">
+              <img 
+                src={vanishProductImage}
+                alt="Vanish Multi-Insect Killer - eco-friendly insecticide spray for mosquitoes, roaches and insects" 
+                className="w-full h-64 object-cover"
+              />
+              <Badge className="absolute top-4 right-4 bg-red-500 text-white font-bold px-3 py-2 text-sm">
+                NEW!
+              </Badge>
+            </div>
             <CardContent className="p-8">
               <div className="flex items-center justify-between mb-4">
                 <h2 className="text-3xl font-bold">Vanish</h2>

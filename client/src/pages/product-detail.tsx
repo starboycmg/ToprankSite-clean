@@ -7,6 +7,7 @@ import { Check, Shield, AlertTriangle, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
 import { useNavigateWithScroll } from "@/hooks/use-smooth-navigation";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
+import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
 
 export default function ProductDetail() {
   const [match, params] = useRoute("/products/:productId");
@@ -45,7 +46,7 @@ export default function ProductDetail() {
     tagline: "The Future of Home Protection",
     badge: "New & Improved",
     badgeClass: "bg-accent/20 text-accent-foreground",
-    image: "https://images.unsplash.com/photo-1595147389795-37094173bfd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    image: vanishProductImage,
     description: "When stubborn pests won't leave your home, Vanish delivers the extra power Nigerian families need. This advanced formula works faster and stronger, giving your family the ultimate protection against the toughest insects.",
     features: [
       "Kills pests faster than regular insecticides",
