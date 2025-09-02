@@ -60,11 +60,11 @@ export default function ProductDetail() {
         {/* Product Hero */}
         <div className="grid lg:grid-cols-2 gap-12 mb-16">
           <div>
-            <div className="bg-white dark:bg-gray-100 rounded-2xl shadow-lg overflow-hidden flex items-center justify-center px-[5px]">
+            <div className="bg-white dark:bg-gray-100 rounded-2xl shadow-lg overflow-hidden">
               <img 
                 src={product.image}
                 alt={`${product.name} insecticide product`}
-                className="w-[95%] h-96 object-cover"
+                className="w-full h-96 object-cover"
               />
             </div>
           </div>
