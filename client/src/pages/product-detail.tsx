@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Check, Shield, AlertTriangle, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
+import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 
 export default function ProductDetail() {
   const [match, params] = useRoute("/products/:productId");
@@ -20,7 +21,7 @@ export default function ProductDetail() {
     tagline: "Nigeria's Most Trusted Home Protector",
     badge: "Family Favorite",
     badgeClass: "bg-primary/10 text-primary",
-    image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    image: toprankProductImage,
     description: "Millions of Nigerian families trust Toprank to keep their homes safe from dangerous insects. Whether it's malaria-carrying mosquitoes or disease-spreading roaches, Toprank eliminates them fast so your family can sleep peacefully.",
     features: [
       "Kills mosquitoes that spread malaria",
@@ -59,11 +60,13 @@ export default function ProductDetail() {
         {/* Product Hero */}
         <div className="grid lg:grid-cols-2 gap-12 mb-16">
           <div>
-            <img 
-              src={product.image}
-              alt={`${product.name} insecticide product`}
-              className="w-full h-96 object-cover rounded-2xl shadow-lg"
-            />
+            <div className="bg-white dark:bg-gray-100 rounded-2xl shadow-lg overflow-hidden flex items-center justify-center">
+              <img 
+                src={product.image}
+                alt={`${product.name} insecticide product`}
+                className="w-full h-96 object-cover"
+              />
+            </div>
           </div>
           
           <div className="space-y-6">
