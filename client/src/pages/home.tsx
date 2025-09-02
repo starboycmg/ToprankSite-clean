@@ -198,7 +198,7 @@ export default function Home() {
 
                 <p className="text-muted-foreground mb-4">
                   New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. 
-                  Available in 300ml (₦1,224) and 600ml (₦1,850) sizes.
+                  Available in convenient 300ml and 600ml sizes.
                 </p>
 
                 <div className="bg-secondary/50 rounded-lg p-4 mb-4">

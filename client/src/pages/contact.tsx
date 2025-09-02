@@ -231,7 +231,7 @@ export default function Contact() {
                 </svg>
               </div>
               <h4 className="font-semibold mb-2">DACEMPCS Supermart</h4>
-              <p className="text-muted-foreground text-sm mb-3">600ml - ₦1,850</p>
+              <p className="text-muted-foreground text-sm mb-3">600ml Size Available</p>
               <p className="text-xs text-muted-foreground">
                 Contact: 08020768090<br />
                 09099107148, 08027644464
@@ -245,7 +245,7 @@ export default function Contact() {
                 </svg>
               </div>
               <h4 className="font-semibold mb-2">Uzoebo Agricultural Hub</h4>
-              <p className="text-muted-foreground text-sm mb-3">300ml - ₦1,224</p>
+              <p className="text-muted-foreground text-sm mb-3">300ml Size Available</p>
               <p className="text-xs text-muted-foreground">
                 Online agricultural<br />
                 products platform
@@ -259,7 +259,7 @@ export default function Contact() {
                 </svg>
               </div>
               <h4 className="font-semibold mb-2">AlafiaHub Marketplace</h4>
-              <p className="text-muted-foreground text-sm mb-3">600ml - ₦1,850</p>
+              <p className="text-muted-foreground text-sm mb-3">600ml Size Available</p>
               <p className="text-xs text-muted-foreground">
                 Online marketplace<br />
                 platform
@@ -287,7 +287,7 @@ export default function Contact() {
                 <h4 className="font-semibold mb-2">Where can I buy your products?</h4>
                 <p className="text-muted-foreground text-sm">
                   Available at DACEMPCS Supermart, Uzoebo, AlafiaHub, and authorized retailers nationwide. 
-                  300ml (₦1,224) and 600ml (₦1,850) sizes available.
+                  Available in convenient 300ml and 600ml sizes.
                 </p>
               </CardContent>
             </Card>
