@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Shield, Store, Play, Check, Phone, Mail } from "lucide-react";
 import { Link, useLocation } from "wouter";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
-import toprankProductImage from "@assets/upscalemedia-transformed_1756751314934.png";
+import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 
 export default function Home() {
   const [, setLocation] = useLocation();
@@ -179,11 +179,11 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto">
             {/* Toprank Product Card */}
             <Card className="shadow-lg border border-border overflow-hidden hover-scale group transition-all duration-500 hover:shadow-2xl fade-in">
-              <div className="relative overflow-hidden bg-gradient-to-br from-green-50 to-green-100 dark:from-green-950 dark:to-green-900 flex items-center justify-center">
+              <div className="relative overflow-hidden bg-white dark:bg-gray-100 flex items-center justify-center">
                 <img 
                   src={toprankProductImage}
                   alt="Toprank Insecticide spray bottles - Nigeria's trusted home protection" 
-                  className="w-full h-48 object-contain p-4 group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
