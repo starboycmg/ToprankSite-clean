@@ -4,7 +4,6 @@ import { Badge } from "@/components/ui/badge";
 import { Shield, Store, Play, Check, Phone, Mail } from "lucide-react";
 import { Link, useLocation } from "wouter";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
-import fallbackGif from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8Ivu-unscreen_1756732736315.gif";
 import toprankProductImage from "@assets/upscalemedia-transformed_1756751314934.png";
 
 export default function Home() {
@@ -98,8 +97,7 @@ export default function Home() {
                   <div className="relative p-4 sm:p-6 lg:p-4">
                     <div className="relative mx-auto max-w-xs sm:max-w-sm md:max-w-md">
                       {/* Simple bottle video */}
-                      <div className="relative aspect-[3/4] rounded-lg overflow-hidden bg-gradient-to-br from-green-50 to-green-100 dark:from-green-950 dark:to-green-900">
-                        {/* Try video first, fallback to GIF if needed */}
+                      <div className="relative aspect-[3/4] rounded-lg overflow-hidden">
                         <video 
                           src={toprankBottleVideo}
                           autoPlay
@@ -108,26 +106,12 @@ export default function Home() {
                           playsInline
                           disablePictureInPicture
                           controls={false}
-                          className="w-full h-full object-contain pointer-events-none relative z-10"
+                          className="w-full h-full object-contain pointer-events-none"
                           style={{ 
                             outline: 'none',
                             border: 'none'
                           }}
                           onContextMenu={(e) => e.preventDefault()}
-                          onLoadStart={() => console.log('Video loading started')}
-                          onCanPlay={() => console.log('Video can play')}
-                          onError={(e) => {
-                            console.error('Video error:', e);
-                            // Hide video and show GIF fallback
-                            (e.target as HTMLVideoElement).style.display = 'none';
-                          }}
-                        />
-                        
-                        {/* GIF fallback - always present but hidden behind video */}
-                        <img 
-                          src={fallbackGif}
-                          alt="Toprank Insecticide bottle animation"
-                          className="absolute inset-0 w-full h-full object-contain pointer-events-none z-5"
                         />
                         
                         {/* Soft animated "New Look!" badge positioned on video */}
