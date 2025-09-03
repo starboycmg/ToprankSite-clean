@@ -5,6 +5,7 @@ import nafdacLogo from "@assets/nafdac-logo.webp";
 import sonLogo from "@assets/son-logo.png";
 import premiumQualityLogo from "@assets/premium-quality.jpg";
 import ecoFriendlyLogo from "@assets/eco-friendly.jpg";
+import teamPhoto from "@assets/image_1756927692719.png";
 
 export default function About() {
   return (
@@ -60,8 +61,8 @@ export default function About() {
           
           <div>
             <img 
-              src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-              alt="Modern agricultural chemical facility and quality control laboratory" 
+              src={teamPhoto} 
+              alt="C-SUCCESS MULTISERVICE LTD team members and distributors in company uniforms" 
               className="rounded-2xl shadow-lg w-full"
             />
           </div>
