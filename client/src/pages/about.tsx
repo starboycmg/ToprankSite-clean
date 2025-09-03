@@ -4,7 +4,7 @@ import { MapPin, Building, Shield, Award } from "lucide-react";
 import nafdacLogo from "@assets/nafdac-logo.webp";
 import sonLogo from "@assets/son-logo.png";
 import premiumQualityLogo from "@assets/premium-quality.jpg";
-import ecoFriendlyLogo from "@assets/eco-friendly.webp";
+import ecoFriendlyLogo from "@assets/eco-friendly.jpg";
 
 export default function About() {
   return (
