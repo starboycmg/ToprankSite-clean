@@ -346,10 +346,8 @@ export default function ProductDetail() {
                   href="https://www.facebook.com/obiomaobidiegwu/posts/everybody-my-review-is-hereyay-it-is-top-rank-insecticide-or-nothing-it-even-kee/2483310148688342/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="text-primary hover:underline"
-                >
-                  AlafiaHub Marketplace
-                </a>
+                  className="hover:underline text-[#5a6dd6]"
+                >facebook!</a>
               </div>
             </Card>
           </div>
