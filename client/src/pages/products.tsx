@@ -131,7 +131,7 @@ export default function Products() {
               </div>
 
               <div className="bg-accent/5 rounded-lg p-4 mb-6 border border-accent/20">
-                <h4 className="font-semibold mb-2 text-sm text-accent-foreground">New Product Features</h4>
+                <h4 className="font-semibold mb-2 text-sm text-accent-foreground dark:text-accent">New Product Features</h4>
                 <div className="text-xs text-muted-foreground space-y-1">
                   <div>• Improved active ingredient concentration</div>
                   <div>• Faster knockdown effect</div>
