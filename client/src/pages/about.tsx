@@ -1,6 +1,10 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { MapPin, Building, Shield, Award } from "lucide-react";
+import nafdacLogo from "@assets/nafdac-logo.webp";
+import sonLogo from "@assets/son-logo.png";
+import premiumQualityLogo from "@assets/premium-quality.jpg";
+import ecoFriendlyLogo from "@assets/eco-friendly.webp";
 
 export default function About() {
   return (
@@ -92,37 +96,61 @@ export default function About() {
         <div className="mb-24">
           <h2 className="text-3xl font-bold text-center mb-12">Certifications & Approvals</h2>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-            <Card className="text-center p-6">
-              <Shield className="h-12 w-12 text-primary mb-4 mx-auto" />
-              <h4 className="font-semibold mb-2">NAFDAC</h4>
-              <Badge variant="secondary" className="bg-green-100 text-green-800">Approved</Badge>
-            </Card>
-            
-            <Card className="text-center p-6">
-              <Award className="h-12 w-12 text-primary mb-4 mx-auto" />
-              <h4 className="font-semibold mb-2">SON</h4>
-              <Badge variant="secondary" className="bg-blue-100 text-blue-800">Certified</Badge>
-            </Card>
-            
-            <Card className="text-center p-6">
-              <div className="h-12 w-12 text-primary mb-4 mx-auto flex items-center justify-center">
-                <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                </svg>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto mb-12">
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-nafdac-about">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={nafdacLogo} 
+                  alt="NAFDAC Certification" 
+                  className="h-full w-full object-cover transition-transform duration-300"
+                />
               </div>
-              <h4 className="font-semibold mb-2">Quality Assurance</h4>
-              <Badge variant="secondary">ISO Standards</Badge>
+              <h4 className="font-semibold mb-2 text-sm">NAFDAC Approved</h4>
+              <p className="text-xs text-muted-foreground mb-2">Toprank: A5-1051</p>
+              <p className="text-xs text-muted-foreground">Vanish: A10-100846</p>
+              <Badge variant="secondary" className="bg-green-100 text-green-800 text-xs mt-2">Verified</Badge>
             </Card>
-            
-            <Card className="text-center p-6">
-              <div className="h-12 w-12 text-primary mb-4 mx-auto flex items-center justify-center">
-                <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
+
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-son-about">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={sonLogo} 
+                  alt="SON Certification" 
+                  className="h-full w-full object-cover transition-transform duration-300"
+                />
               </div>
-              <h4 className="font-semibold mb-2">Environmental</h4>
-              <Badge variant="secondary">Safety Compliant</Badge>
+              <h4 className="font-semibold mb-2 text-sm">SON Certified</h4>
+              <p className="text-xs text-muted-foreground mb-2">Quality Standards</p>
+              <p className="text-xs text-muted-foreground">Q/FJBM 009-2013</p>
+              <Badge variant="secondary" className="bg-blue-100 text-blue-800 text-xs mt-2">Certified</Badge>
+            </Card>
+
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-quality-about">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={premiumQualityLogo} 
+                  alt="Premium Quality Assurance" 
+                  className="h-full w-full object-cover transition-transform duration-300"
+                />
+              </div>
+              <h4 className="font-semibold mb-2 text-sm">Premium Quality</h4>
+              <p className="text-xs text-muted-foreground mb-2">Hi-Tech Formula</p>
+              <p className="text-xs text-muted-foreground">Raw Materials</p>
+              <Badge variant="secondary" className="bg-purple-100 text-purple-800 text-xs mt-2">Assured</Badge>
+            </Card>
+
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-eco-about">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={ecoFriendlyLogo} 
+                  alt="Eco-Friendly Certification" 
+                  className="h-full w-full object-cover transition-transform duration-300"
+                />
+              </div>
+              <h4 className="font-semibold mb-2 text-sm">Eco-Friendly</h4>
+              <p className="text-xs text-muted-foreground mb-2">Safe for Families</p>
+              <p className="text-xs text-muted-foreground">Nigerian Homes</p>
+              <Badge variant="secondary" className="bg-emerald-100 text-emerald-800 text-xs mt-2">Safe</Badge>
             </Card>
           </div>
 
@@ -135,8 +163,12 @@ export default function About() {
                   <h4 className="font-semibold mb-4">Product Certifications</h4>
                   <div className="space-y-3 text-sm">
                     <div className="flex justify-between">
-                      <span>Toprank Certificate:</span>
-                      <span className="font-medium">WP20150026</span>
+                      <span>Toprank NAFDAC:</span>
+                      <span className="font-medium">A5-1051</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span>Vanish NAFDAC:</span>
+                      <span className="font-medium">A10-100846</span>
                     </div>
                     <div className="flex justify-between">
                       <span>Quality Standard:</span>
