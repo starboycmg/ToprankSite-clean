@@ -146,7 +146,7 @@ export default function Home() {
                         <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-primary rounded-full"></div>
                         <span className="hidden sm:inline">Certificate: </span>WP20150026
                       </div>
-                      <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-1 sm:mb-2">Toprank Professional</h3>
+                      <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-1 sm:mb-2">Toprank Insecticide</h3>
                       <p className="text-sm sm:text-base text-muted-foreground">Nigeria's Most Trusted Protection</p>
                     </div>
                   </div>
@@ -433,7 +433,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Image Modal */}
       <ImageModal
         src={imageSrc}
