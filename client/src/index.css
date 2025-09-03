@@ -234,6 +234,25 @@
   .img-bg-neutral {
     @apply bg-gray-50 dark:bg-gray-800;
   }
+
+  /* Mobile-specific warm, soothing animations */
+  @media (max-width: 768px) {
+    .mobile-warm-glow {
+      animation: mobileWarmGlow 3s ease-in-out infinite alternate;
+    }
+    
+    .mobile-gentle-fade {
+      animation: mobileGentleFade 2s ease-out 0.5s both;
+    }
+    
+    .mobile-warm-pulse {
+      animation: mobileWarmPulse 4s ease-in-out infinite;
+    }
+    
+    .mobile-contact-breathe {
+      animation: mobileContactBreathe 5s ease-in-out infinite;
+    }
+  }
 }
 
 @keyframes fadeIn {
@@ -327,4 +346,53 @@
 /* Modal and image container utilities */
 .animate-scaleIn {
   animation: scaleIn 0.3s ease-out;
+}
+
+/* Mobile warm animations keyframes */
+@keyframes mobileWarmGlow {
+  0% {
+    text-shadow: 0 0 10px rgba(251, 191, 36, 0.3), 0 0 20px rgba(251, 191, 36, 0.1);
+    transform: translateY(0px);
+  }
+  100% {
+    text-shadow: 0 0 20px rgba(251, 191, 36, 0.5), 0 0 40px rgba(251, 191, 36, 0.2);
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes mobileGentleFade {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+    filter: blur(1px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes mobileWarmPulse {
+  0%, 100% {
+    background-color: rgba(34, 197, 94, 0.1);
+    box-shadow: 0 0 15px rgba(251, 191, 36, 0.2);
+    transform: scale(1);
+  }
+  50% {
+    background-color: rgba(34, 197, 94, 0.15);
+    box-shadow: 0 0 25px rgba(251, 191, 36, 0.3);
+    transform: scale(1.02);
+  }
+}
+
+@keyframes mobileContactBreathe {
+  0%, 100% {
+    opacity: 0.9;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-1px);
+  }
 }

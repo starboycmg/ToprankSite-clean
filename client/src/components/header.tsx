@@ -33,8 +33,8 @@ export function Header() {
               CS
             </div>
             <div className="flex flex-col">
-              <span className="font-semibold text-xs sm:text-sm">C‑SUCCESS</span>
-              <span className="text-[10px] sm:text-xs text-muted-foreground">MULTISERVICE LTD</span>
+              <span className="font-semibold text-sm sm:text-base">C‑SUCCESS</span>
+              <span className="text-xs sm:text-sm text-muted-foreground">MULTISERVICE LTD</span>
             </div>
           </Link>
 
@@ -99,13 +99,13 @@ export function Header() {
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <nav className="lg:hidden py-3 sm:py-4 border-t border-border animate-in slide-in-from-top duration-200" data-testid="mobile-menu">
-            <div className="flex flex-col space-y-1 sm:space-y-2">
+          <nav className="lg:hidden py-4 sm:py-6 border-t border-border animate-in slide-in-from-top duration-300 bg-gradient-to-br from-background/95 to-secondary/20 backdrop-blur-md" data-testid="mobile-menu">
+            <div className="flex flex-col space-y-2 sm:space-y-3">
               {navigation.map((item) => (
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={`text-sm font-medium transition-colors px-3 py-2 rounded-md ${
+                  className={`text-base sm:text-lg font-medium transition-colors px-4 py-3 rounded-md ${
                     isCurrentPage(item.href)
                       ? "current-page"
                       : "hover:text-primary"
@@ -117,10 +117,10 @@ export function Header() {
                 </Link>
               ))}
               <Button 
-                className="mt-3 mx-3 text-sm hover-scale transition-all duration-300" 
+                className="mt-4 mx-3 text-base hover-scale transition-all duration-300" 
                 onClick={() => {setLocation('/contact'); setMobileMenuOpen(false);}}
                 data-testid="mobile-find-retailer" 
-                size="sm"
+                size="default"
               >
                 Find Retailer
               </Button>

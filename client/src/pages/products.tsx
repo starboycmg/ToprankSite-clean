@@ -16,8 +16,8 @@ export default function Products() {
     <div className="py-16 sm:py-20 lg:py-24 page-fade-in">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16 fade-in">
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Powerful Home Protection</h1>
-          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4 animate-slide-up">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 mobile-warm-glow">Powerful Home Protection</h1>
+          <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto px-4 animate-slide-up mobile-gentle-fade">
             The insecticides Nigerian families trust to eliminate dangerous pests and keep their homes safe
           </p>
         </div>
@@ -34,32 +34,32 @@ export default function Products() {
             />
             <CardContent className="p-4 sm:p-6 lg:p-8">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4 gap-2 sm:gap-4">
-                <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold">Toprank</h2>
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold">Toprank</h2>
                 <Badge variant="secondary" className="bg-primary/10 text-primary text-xs sm:text-sm w-fit">
                   <Shield className="mr-1 h-3 w-3" />
                   Primary Product
                 </Badge>
               </div>
 
-              <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
+              <p className="text-base sm:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
                 Hi-tech insecticide spray engineered with high quality raw materials. Kills all types of insects while being eco-friendly.
                 Available in convenient 300ml and 600ml sizes from authorized retailers.
               </p>
 
               <div className="space-y-2 sm:space-y-3 mb-4 sm:mb-6">
-                <div className="flex items-center text-xs sm:text-sm">
+                <div className="flex items-center text-sm sm:text-base">
                   <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Kills mosquitoes that carry malaria
                 </div>
-                <div className="flex items-center text-xs sm:text-sm">
+                <div className="flex items-center text-sm sm:text-base">
                   <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Eliminates roaches and ants completely
                 </div>
-                <div className="flex items-center text-xs sm:text-sm">
+                <div className="flex items-center text-sm sm:text-base">
                   <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Safe for Nigerian families
                 </div>
-                <div className="flex items-center text-xs sm:text-sm">
+                <div className="flex items-center text-sm sm:text-base">
                   <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
                   Works in any room of your home
                 </div>
@@ -100,31 +100,31 @@ export default function Products() {
             </ClickableImage>
             <CardContent className="p-8">
               <div className="flex items-center justify-between mb-4">
-                <h2 className="text-3xl font-bold">Vanish</h2>
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold">Vanish</h2>
                 <Badge className="bg-accent/20 text-accent-foreground">
                   New Product
                 </Badge>
               </div>
 
-              <p className="text-muted-foreground mb-6">
+              <p className="text-base sm:text-lg text-muted-foreground mb-6">
                 The future of home protection is here. Vanish delivers faster, stronger action against stubborn pests 
                 that refuse to leave your home. Perfect for Nigerian families who demand the best.
               </p>
 
               <div className="space-y-3 mb-6">
-                <div className="flex items-center text-sm">
+                <div className="flex items-center text-base">
                   <Check className="h-4 w-4 text-primary mr-2" />
                   Enhanced targeting formula
                 </div>
-                <div className="flex items-center text-sm">
+                <div className="flex items-center text-base">
                   <Check className="h-4 w-4 text-primary mr-2" />
                   Reduced environmental impact
                 </div>
-                <div className="flex items-center text-sm">
+                <div className="flex items-center text-base">
                   <Check className="h-4 w-4 text-primary mr-2" />
                   Quick-action formulation
                 </div>
-                <div className="flex items-center text-sm">
+                <div className="flex items-center text-base">
                   <Check className="h-4 w-4 text-primary mr-2" />
                   Easy application system
                 </div>
@@ -165,9 +165,9 @@ export default function Products() {
         </div>
 
         {/* Call to Action Section */}
-        <div className="text-center bg-secondary/30 rounded-2xl p-12">
-          <h3 className="text-2xl font-bold mb-4">Protect Your Family Today</h3>
-          <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
+        <div className="text-center bg-secondary/30 rounded-2xl p-12 mobile-warm-pulse">
+          <h3 className="text-3xl sm:text-4xl font-bold mb-4">Protect Your Family Today</h3>
+          <p className="text-base sm:text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
             Don't let dangerous insects threaten your family's health and peace of mind. 
             Our experts will help you choose the right protection for your home.
           </p>
