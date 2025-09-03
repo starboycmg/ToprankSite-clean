@@ -321,56 +321,56 @@ export default function ProductDetail() {
           </p>
           
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-nafdac">
-              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-nafdac">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
                 <img 
                   src={nafdacLogo} 
                   alt="NAFDAC Certification" 
-                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                  className="h-full w-full object-cover transition-transform duration-300"
                 />
               </div>
               <h4 className="font-semibold mb-1 text-sm">NAFDAC</h4>
               <p className="text-xs text-muted-foreground mb-2">No. {product.nafdacNumber}</p>
-              <Badge variant="secondary" className="bg-green-100 text-green-800 text-xs animate-pulse">Approved</Badge>
+              <Badge variant="secondary" className="bg-green-100 text-green-800 text-xs">Approved</Badge>
             </Card>
 
-            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-son">
-              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-son">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
                 <img 
                   src={sonLogo} 
                   alt="SON Certification" 
-                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                  className="h-full w-full object-cover transition-transform duration-300"
                 />
               </div>
               <h4 className="font-semibold mb-1 text-sm">SON</h4>
               <p className="text-xs text-muted-foreground mb-2">Standard Certified</p>
-              <Badge variant="secondary" className="bg-blue-100 text-blue-800 text-xs animate-pulse">Certified</Badge>
+              <Badge variant="secondary" className="bg-blue-100 text-blue-800 text-xs">Certified</Badge>
             </Card>
 
-            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-quality">
-              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-quality">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
                 <img 
                   src={premiumQualityLogo} 
                   alt="Premium Quality Assurance" 
-                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                  className="h-full w-full object-cover transition-transform duration-300"
                 />
               </div>
               <h4 className="font-semibold mb-1 text-sm">Premium Quality</h4>
               <p className="text-xs text-muted-foreground mb-2">Hi-Tech Formula</p>
-              <Badge variant="secondary" className="bg-purple-100 text-purple-800 text-xs animate-pulse">Assured</Badge>
+              <Badge variant="secondary" className="bg-purple-100 text-purple-800 text-xs">Assured</Badge>
             </Card>
 
-            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-eco">
-              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+            <Card className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:scale-105 group cursor-pointer" data-testid="cert-eco">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center transition-transform duration-300 overflow-hidden">
                 <img 
                   src={ecoFriendlyLogo} 
                   alt="Eco-Friendly Certification" 
-                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                  className="h-full w-full object-cover transition-transform duration-300"
                 />
               </div>
               <h4 className="font-semibold mb-1 text-sm">Eco-Friendly</h4>
               <p className="text-xs text-muted-foreground mb-2">Safe for Homes</p>
-              <Badge variant="secondary" className="bg-emerald-100 text-emerald-800 text-xs animate-pulse">Verified</Badge>
+              <Badge variant="secondary" className="bg-emerald-100 text-emerald-800 text-xs">Verified</Badge>
             </Card>
           </div>
         </div>
@@ -501,9 +501,9 @@ export default function ProductDetail() {
               onClick={() => window.open('https://www.facebook.com/csuccesstoprank', '_blank')}
               data-testid="card-facebook-contact"
             >
-              <div className="h-8 w-8 text-primary mx-auto mb-4 flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
+              <div className="h-8 w-8 text-primary mx-auto mb-4 flex items-center justify-center group-hover:scale-110 transition-transform duration-200 bg-blue-600 rounded-full">
                 <svg
-                  className="h-6 w-6"
+                  className="h-5 w-5 text-white"
                   fill="currentColor"
                   viewBox="0 0 24 24"
                 >
