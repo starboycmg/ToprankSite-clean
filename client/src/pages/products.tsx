@@ -32,7 +32,7 @@ export default function Products() {
               containerClassName="h-64 sm:h-72 md:h-80 lg:h-64 group img-bg-light"
               onClick={openModal}
             />
-            <CardContent className="p-4 sm:p-6 lg:p-8 flex flex-col h-full">
+            <CardContent className="p-4 sm:p-6 lg:p-8">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4 gap-2 sm:gap-4">
                 <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold">Toprank</h2>
                 <Badge variant="secondary" className="bg-primary/10 text-primary text-xs sm:text-sm w-fit">
@@ -75,9 +75,9 @@ export default function Products() {
                 </div>
               </div>
 
-              <div className="mt-auto flex items-center justify-end">
-                <Link href="/products/toprank">
-                  <Button size="lg" className="btn-enhanced focus-enhanced" data-testid="toprank-details">
+              <div className="flex items-center justify-center sm:justify-end">
+                <Link href="/products/toprank" className="w-full sm:w-auto">
+                  <Button size="lg" className="btn-enhanced focus-enhanced w-full sm:w-auto" data-testid="toprank-details">
                     View Details
                   </Button>
                 </Link>
@@ -98,34 +98,34 @@ export default function Products() {
                 NEW!
               </Badge>
             </ClickableImage>
-            <CardContent className="p-4 sm:p-6 lg:p-8 flex flex-col h-full">
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4 gap-2 sm:gap-4">
-                <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold">Vanish</h2>
-                <Badge className="bg-accent/20 text-accent-foreground dark:text-accent text-xs sm:text-sm w-fit">
+            <CardContent className="p-8">
+              <div className="flex items-center justify-between mb-4">
+                <h2 className="text-3xl font-bold">Vanish</h2>
+                <Badge className="bg-accent/20 text-accent-foreground">
                   New Product
                 </Badge>
               </div>
 
-              <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
+              <p className="text-muted-foreground mb-6">
                 The future of home protection is here. Vanish delivers faster, stronger action against stubborn pests 
                 that refuse to leave your home. Perfect for Nigerian families who demand the best.
               </p>
 
-              <div className="space-y-2 sm:space-y-3 mb-4 sm:mb-6">
-                <div className="flex items-center text-xs sm:text-sm">
-                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
+              <div className="space-y-3 mb-6">
+                <div className="flex items-center text-sm">
+                  <Check className="h-4 w-4 text-primary mr-2" />
                   Enhanced targeting formula
                 </div>
-                <div className="flex items-center text-xs sm:text-sm">
-                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
+                <div className="flex items-center text-sm">
+                  <Check className="h-4 w-4 text-primary mr-2" />
                   Reduced environmental impact
                 </div>
-                <div className="flex items-center text-xs sm:text-sm">
-                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
+                <div className="flex items-center text-sm">
+                  <Check className="h-4 w-4 text-primary mr-2" />
                   Quick-action formulation
                 </div>
-                <div className="flex items-center text-xs sm:text-sm">
-                  <Check className="h-3 w-3 sm:h-4 sm:w-4 text-primary mr-2 flex-shrink-0" />
+                <div className="flex items-center text-sm">
+                  <Check className="h-4 w-4 text-primary mr-2" />
                   Easy application system
                 </div>
               </div>
@@ -148,11 +148,12 @@ export default function Products() {
                 </div>
               </div>
 
-              <div className="mt-auto flex items-center justify-end">
+              <div className="flex items-center justify-end">
                 <Link href="/products/vanish">
                   <Button 
                     size="lg" 
-                    className="btn-enhanced focus-enhanced" 
+                    variant="secondary" 
+                    className="bg-accent text-accent-foreground btn-enhanced focus-enhanced" 
                     data-testid="vanish-details"
                   >
                     Learn More
