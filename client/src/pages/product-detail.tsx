@@ -221,7 +221,7 @@ export default function ProductDetail() {
                     <h4 className="font-semibold mb-2">Storage & Handling</h4>
                     <ul className="text-muted-foreground space-y-1">
                       <li>• Store in cool, dry place away from children</li>
-                      <li>• Keep in original container</li>
+                      <li>• The product is inflammable, keep away from fire or direct sunlight.</li>
                       <li>• Do not spray directly on food surfaces</li>
                       <li>• Available in convenient 300ml and 600ml sizes</li>
                     </ul>
