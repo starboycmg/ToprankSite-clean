@@ -19,7 +19,7 @@ export default function ProductDetail() {
   const { isOpen, imageSrc, imageAlt, openModal, closeModal } = useImageModal();
 
   const handleFindRetailer = () => {
-    navigateAndScroll('/contact');
+    navigateAndScroll("/contact");
   };
 
   if (!match || !productId) {
@@ -27,43 +27,47 @@ export default function ProductDetail() {
   }
 
   const isToprank = productId === "toprank";
-  const product = isToprank ? {
-    name: "Toprank",
-    tagline: "Nigeria's Most Trusted Home Protector",
-    badge: "Family Favorite",
-    badgeClass: "bg-primary/10 text-primary",
-    image: toprankProductImage,
-    description: "New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. Available in convenient 300ml and 600ml sizes from authorized retailers nationwide.",
-    features: [
-      "Kills all types of insects effectively",
-      "Hi-tech formula with quality raw materials", 
-      "Eco-friendly insecticide spray",
-      "Available in 300ml and 600ml sizes",
-      "NAFDAC registered for safety",
-      "Engineered for Nigerian homes"
-    ],
-    certificate: "WP20150026",
-    standard: "Q/FJBM 009-2013",
-    itemNumber: "TR001"
-  } : {
-    name: "Vanish",
-    tagline: "The Future of Home Protection",
-    badge: "New & Improved",
-    badgeClass: "bg-accent/20 text-accent-foreground",
-    image: vanishProductImage,
-    description: "When stubborn pests won't leave your home, Vanish delivers the extra power Nigerian families need. This advanced formula works faster and stronger, giving your family the ultimate protection against the toughest insects.",
-    features: [
-      "Kills pests faster than regular insecticides",
-      "Extra strong against stubborn insects", 
-      "Starts working in minutes",
-      "Simple spray application",
-      "Keeps working for weeks",
-      "Advanced protection technology"
-    ],
-    certificate: "Pending Registration",
-    standard: "Enhanced Formula",
-    itemNumber: "VN001"
-  };
+  const product = isToprank
+    ? {
+        name: "Toprank",
+        tagline: "Nigeria's Most Trusted Home Protector",
+        badge: "Family Favorite",
+        badgeClass: "bg-primary/10 text-primary",
+        image: toprankProductImage,
+        description:
+          "New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. Available in convenient 300ml and 600ml sizes from authorized retailers nationwide.",
+        features: [
+          "Kills all types of insects effectively",
+          "Hi-tech formula with quality raw materials",
+          "Eco-friendly insecticide spray",
+          "Available in 300ml and 600ml sizes",
+          "NAFDAC registered for safety",
+          "Engineered for Nigerian homes",
+        ],
+        certificate: "WP20150026",
+        standard: "Q/FJBM 009-2013",
+        itemNumber: "TR001",
+      }
+    : {
+        name: "Vanish",
+        tagline: "The Future of Home Protection",
+        badge: "New & Improved",
+        badgeClass: "bg-accent/20 text-accent-foreground",
+        image: vanishProductImage,
+        description:
+          "When stubborn pests won't leave your home, Vanish delivers the extra power Nigerian families need. This advanced formula works faster and stronger, giving your family the ultimate protection against the toughest insects.",
+        features: [
+          "Kills pests faster than regular insecticides",
+          "Extra strong against stubborn insects",
+          "Starts working in minutes",
+          "Simple spray application",
+          "Keeps working for weeks",
+          "Advanced protection technology",
+        ],
+        certificate: "Pending Registration",
+        standard: "Enhanced Formula",
+        itemNumber: "VN001",
+      };
 
   return (
     <div className="py-12 page-fade-in">
@@ -81,7 +85,7 @@ export default function ProductDetail() {
               />
             </div>
           </div>
-          
+
           <div className="space-y-6">
             <div>
               <Badge className={product.badgeClass}>
@@ -89,24 +93,32 @@ export default function ProductDetail() {
                 {product.badge}
               </Badge>
             </div>
-            
+
             <div>
               <h1 className="text-4xl font-bold mb-2">{product.name}</h1>
               <p className="text-xl text-muted-foreground">{product.tagline}</p>
             </div>
-            
+
             <p className="text-lg text-muted-foreground">
               {product.description}
             </p>
-            
 
-            
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="btn-enhanced focus-enhanced" onClick={handleFindRetailer} data-testid="find-retailer-product">
+              <Button
+                size="lg"
+                className="btn-enhanced focus-enhanced"
+                onClick={handleFindRetailer}
+                data-testid="find-retailer-product"
+              >
                 Find a Retailer
               </Button>
               <Link href="/contact">
-                <Button variant="outline" size="lg" className="btn-enhanced focus-enhanced" data-testid="contact-support">
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="btn-enhanced focus-enhanced"
+                  data-testid="contact-support"
+                >
                   Contact Support
                 </Button>
               </Link>
@@ -122,7 +134,7 @@ export default function ProductDetail() {
             <TabsTrigger value="safety">Safety</TabsTrigger>
             <TabsTrigger value="regulatory">Regulatory</TabsTrigger>
           </TabsList>
-          
+
           <TabsContent value="features" className="mt-8">
             <Card>
               <CardContent className="p-8">
@@ -138,7 +150,7 @@ export default function ProductDetail() {
               </CardContent>
             </Card>
           </TabsContent>
-          
+
           <TabsContent value="usage" className="mt-8">
             <Card>
               <CardContent className="p-8">
@@ -147,21 +159,21 @@ export default function ProductDetail() {
                   <div>
                     <h4 className="font-semibold mb-2">Application Rate</h4>
                     <p className="text-muted-foreground">
-                      {isToprank ? 
-                        "Ready-to-use spray - no dilution required. Apply directly to affected areas. Use smaller size for small rooms, larger size for bigger spaces or heavy infestations." :
-                        "Ready-to-use formulation for targeted indoor application. Spray directly on affected areas where insects are present."
-                      }
+                      {isToprank
+                        ? "Ready-to-use spray - no dilution required. Apply directly to affected areas. Use smaller size for small rooms, larger size for bigger spaces or heavy infestations."
+                        : "Ready-to-use formulation for targeted indoor application. Spray directly on affected areas where insects are present."}
                     </p>
                   </div>
-                  
+
                   <div>
                     <h4 className="font-semibold mb-2">Application Method</h4>
                     <p className="text-muted-foreground">
-                      Apply using spray equipment in well-ventilated areas. 
-                      Ensure uniform coverage of affected indoor areas. Test on small areas first before full application.
+                      Apply using spray equipment in well-ventilated areas.
+                      Ensure uniform coverage of affected indoor areas. Test on
+                      small areas first before full application.
                     </p>
                   </div>
-                  
+
                   <div>
                     <h4 className="font-semibold mb-2">Best Practices</h4>
                     <ul className="text-muted-foreground space-y-1">
@@ -175,7 +187,7 @@ export default function ProductDetail() {
               </CardContent>
             </Card>
           </TabsContent>
-          
+
           <TabsContent value="safety" className="mt-8">
             <Card>
               <CardContent className="p-8">
@@ -185,13 +197,16 @@ export default function ProductDetail() {
                 </h3>
                 <div className="space-y-6">
                   <div className="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-4">
-                    <h4 className="font-semibold mb-2 text-yellow-800 dark:text-yellow-200">Important Safety Notice</h4>
+                    <h4 className="font-semibold mb-2 text-yellow-800 dark:text-yellow-200">
+                      Important Safety Notice
+                    </h4>
                     <p className="text-yellow-700 dark:text-yellow-300 text-sm">
-                      Toprank is eco-friendly and engineered with high quality raw materials for safe home use. 
-                      NAFDAC registered for consumer safety. Always follow label directions.
+                      Toprank is eco-friendly and engineered with high quality
+                      raw materials for safe home use. NAFDAC registered for
+                      consumer safety. Always follow label directions.
                     </p>
                   </div>
-                  
+
                   <div>
                     <h4 className="font-semibold mb-2">Safe Home Usage</h4>
                     <ul className="text-muted-foreground space-y-1">
@@ -201,7 +216,7 @@ export default function ProductDetail() {
                       <li>• Use as directed on product label</li>
                     </ul>
                   </div>
-                  
+
                   <div>
                     <h4 className="font-semibold mb-2">Storage & Handling</h4>
                     <ul className="text-muted-foreground space-y-1">
@@ -215,18 +230,22 @@ export default function ProductDetail() {
               </CardContent>
             </Card>
           </TabsContent>
-          
+
           <TabsContent value="regulatory" className="mt-8">
             <Card>
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Regulatory Information</h3>
+                <h3 className="text-2xl font-bold mb-6">
+                  Regulatory Information
+                </h3>
                 <div className="grid md:grid-cols-2 gap-8">
                   <div>
                     <h4 className="font-semibold mb-4">Product Registration</h4>
                     <div className="space-y-3 text-sm">
                       <div className="flex justify-between">
                         <span>Certificate Number:</span>
-                        <span className="font-medium">{product.certificate}</span>
+                        <span className="font-medium">
+                          {product.certificate}
+                        </span>
                       </div>
                       <div className="flex justify-between">
                         <span>Quality Standard:</span>
@@ -234,28 +253,47 @@ export default function ProductDetail() {
                       </div>
                       <div className="flex justify-between">
                         <span>Item Number:</span>
-                        <span className="font-medium">{product.itemNumber}</span>
+                        <span className="font-medium">
+                          {product.itemNumber}
+                        </span>
                       </div>
                     </div>
                   </div>
-                  
+
                   <div>
                     <h4 className="font-semibold mb-4">Manufacturer Details</h4>
                     <div className="space-y-2 text-sm text-muted-foreground">
-                      <div><strong>Manufacturer:</strong> FUJIAN BENMA DAILYCHEMICALS LTD</div>
-                      <div><strong>Address:</strong> 38-40 Xukeng Industrial Zone, Luoshan Town, Jinjiang City, Fujian Province, China</div>
-                      <div><strong>Marketed by:</strong> C‑Success Multi Services LTD.</div>
+                      <div>
+                        <strong>Manufacturer:</strong> FUJIAN BENMA
+                        DAILYCHEMICALS LTD
+                      </div>
+                      <div>
+                        <strong>Address:</strong> 38-40 Xukeng Industrial Zone,
+                        Luoshan Town, Jinjiang City, Fujian Province, China
+                      </div>
+                      <div>
+                        <strong>Marketed by:</strong> C‑Success Multi Services
+                        LTD.
+                      </div>
                     </div>
                   </div>
                 </div>
-                
+
                 <div className="mt-8 bg-primary/5 rounded-lg p-6 border border-primary/20">
-                  <h4 className="font-semibold mb-2 text-primary">Approval Status</h4>
+                  <h4 className="font-semibold mb-2 text-primary">
+                    Approval Status
+                  </h4>
                   <div className="flex items-center space-x-4">
-                    <Badge variant="secondary" className="bg-green-100 text-green-800">
+                    <Badge
+                      variant="secondary"
+                      className="bg-green-100 text-green-800"
+                    >
                       NAFDAC Approved
                     </Badge>
-                    <Badge variant="secondary" className="bg-blue-100 text-blue-800">
+                    <Badge
+                      variant="secondary"
+                      className="bg-blue-100 text-blue-800"
+                    >
                       SON Certified
                     </Badge>
                   </div>
@@ -267,23 +305,24 @@ export default function ProductDetail() {
 
         {/* Customer Reviews */}
         <div className="mt-16 mb-16">
-          <h2 className="text-3xl font-bold text-center mb-12">Customer Reviews</h2>
+          <h2 className="text-3xl font-bold text-center mb-12">
+            Customer Reviews
+          </h2>
           <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             <Card className="p-6">
               <div className="flex items-center mb-4">
-                <div className="flex text-yellow-500 mr-2">
-                  {"★".repeat(5)}
-                </div>
+                <div className="flex text-yellow-500 mr-2">{"★".repeat(5)}</div>
                 <span className="font-semibold">Excellent Product</span>
               </div>
               <p className="text-muted-foreground mb-3">
-                "Very effective insecticide. Works well on all types of insects in our home. The eco-friendly formula gives me peace of mind."
+                "Very effective insecticide. Works well on all types of insects
+                in our home. The eco-friendly formula gives me peace of mind."
               </p>
               <div className="text-sm text-muted-foreground">
                 - Customer Review from{" "}
-                <a 
-                  href="https://www.alafiahub.ng/toprank-insecticide-spray-600ml/" 
-                  target="_blank" 
+                <a
+                  href="https://www.alafiahub.ng/toprank-insecticide-spray-600ml/"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-primary hover:underline"
                 >
@@ -291,19 +330,25 @@ export default function ProductDetail() {
                 </a>
               </div>
             </Card>
-            
+
             <Card className="p-6">
               <div className="flex items-center mb-4">
-                <div className="flex text-yellow-500 mr-2">
-                  {"★".repeat(4)}
-                </div>
+                <div className="flex text-yellow-500 mr-2">{"★".repeat(4)}</div>
                 <span className="font-semibold">Good Quality</span>
               </div>
               <p className="text-muted-foreground mb-3">
-                "Quality insecticide spray that does the job. The hi-tech formula is noticeable in how well it works. Recommended for household use."
+                “The best part is that it doesn’t even have that harsh,
+                offensive smell like some other insecticides.”
               </p>
               <div className="text-sm text-muted-foreground">
-                - Verified Customer Review
+                - Verified Customer Review from{" "}
+                <a 
+                  href="https://www.facebook.com/obiomaobidiegwu/posts/everybody-my-review-is-hereyay-it-is-top-rank-insecticide-or-nothing-it-even-kee/2483310148688342/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline"
+                >
+                  AlafiaHub Marketplace
               </div>
             </Card>
           </div>
@@ -314,20 +359,22 @@ export default function ProductDetail() {
           <div className="text-center mb-8">
             <h3 className="text-2xl font-bold mb-4">Need More Information?</h3>
             <p className="text-muted-foreground">
-              Our customer care team is ready to help with product questions and support.
+              Our customer care team is ready to help with product questions and
+              support.
             </p>
           </div>
-          
+
           <div className="grid md:grid-cols-3 gap-6">
             <Card className="text-center p-6">
               <Phone className="h-8 w-8 text-primary mx-auto mb-4" />
               <h4 className="font-semibold mb-2">Call Us</h4>
               <div className="text-sm text-muted-foreground">
-                +234 08131112348<br />
+                +234 08131112348
+                <br />
                 +234 09096022577
               </div>
             </Card>
-            
+
             <Card className="text-center p-6">
               <Mail className="h-8 w-8 text-primary mx-auto mb-4" />
               <h4 className="font-semibold mb-2">Email Support</h4>
@@ -335,16 +382,21 @@ export default function ProductDetail() {
                 toprankproducts@gmail.com
               </div>
             </Card>
-            
+
             <Card className="text-center p-6">
               <div className="h-8 w-8 text-primary mx-auto mb-4 flex items-center justify-center">
-                <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                <svg
+                  className="h-6 w-6"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
                 </svg>
               </div>
               <h4 className="font-semibold mb-2">Visit Us</h4>
               <div className="text-sm text-muted-foreground">
-                4 Georges Street<br />
+                4 Georges Street
+                <br />
                 Aba, Abia, Nigeria
               </div>
             </Card>
