@@ -10,6 +10,10 @@ import { ClickableImage } from "@/components/ui/clickable-image";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
+import nafdacLogo from "@assets/nafdac-logo.webp";
+import sonLogo from "@assets/son-logo.png";
+import premiumQualityLogo from "@assets/premium-quality.jpg";
+import ecoFriendlyLogo from "@assets/eco-friendly.jpg";
 
 export default function Home() {
   const navigateAndScroll = useNavigateWithScroll();
@@ -292,6 +296,80 @@ export default function Home() {
                 </div>
               </CardContent>
             </Card>
+          </div>
+
+          {/* Regulatory Compliance Section */}
+          <div className="mt-16 mb-16">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-4">Quality & Regulatory Assurance</h2>
+              <p className="text-muted-foreground max-w-3xl mx-auto">
+                Our products are approved and certified by Nigeria's leading regulatory bodies, ensuring the highest standards of safety, quality, and effectiveness for your family.
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+              <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 group cursor-pointer hover:bg-green-50 dark:hover:bg-green-900/10" data-testid="cert-nafdac-home">
+                <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center group-hover:scale-125 transition-transform duration-500 overflow-hidden group-hover:animate-pulse">
+                  <img 
+                    src={nafdacLogo} 
+                    alt="NAFDAC Certification" 
+                    className="h-16 w-16 object-contain group-hover:rotate-6 transition-transform duration-500"
+                  />
+                </div>
+                <h4 className="font-semibold mb-2 text-sm group-hover:text-green-700 transition-colors">NAFDAC Approved</h4>
+                <p className="text-xs text-muted-foreground mb-2">Toprank: A5-1051</p>
+                <p className="text-xs text-muted-foreground">Vanish: A10-100846</p>
+                <Badge variant="secondary" className="bg-green-100 text-green-800 text-xs mt-2 animate-bounce">Verified</Badge>
+              </Card>
+
+              <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 group cursor-pointer hover:bg-blue-50 dark:hover:bg-blue-900/10" data-testid="cert-son-home">
+                <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center group-hover:scale-125 transition-transform duration-500 overflow-hidden group-hover:animate-pulse">
+                  <img 
+                    src={sonLogo} 
+                    alt="SON Certification" 
+                    className="h-16 w-16 object-contain group-hover:rotate-6 transition-transform duration-500"
+                  />
+                </div>
+                <h4 className="font-semibold mb-2 text-sm group-hover:text-blue-700 transition-colors">SON Certified</h4>
+                <p className="text-xs text-muted-foreground mb-2">Quality Standards</p>
+                <p className="text-xs text-muted-foreground">Q/FJBM 009-2013</p>
+                <Badge variant="secondary" className="bg-blue-100 text-blue-800 text-xs mt-2 animate-bounce">Certified</Badge>
+              </Card>
+
+              <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 group cursor-pointer hover:bg-purple-50 dark:hover:bg-purple-900/10" data-testid="cert-quality-home">
+                <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center group-hover:scale-125 transition-transform duration-500 overflow-hidden group-hover:animate-pulse">
+                  <img 
+                    src={premiumQualityLogo} 
+                    alt="Premium Quality Assurance" 
+                    className="h-16 w-16 object-contain group-hover:rotate-6 transition-transform duration-500"
+                  />
+                </div>
+                <h4 className="font-semibold mb-2 text-sm group-hover:text-purple-700 transition-colors">Premium Quality</h4>
+                <p className="text-xs text-muted-foreground mb-2">Hi-Tech Formula</p>
+                <p className="text-xs text-muted-foreground">Raw Materials</p>
+                <Badge variant="secondary" className="bg-purple-100 text-purple-800 text-xs mt-2 animate-bounce">Assured</Badge>
+              </Card>
+
+              <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 group cursor-pointer hover:bg-emerald-50 dark:hover:bg-emerald-900/10" data-testid="cert-eco-home">
+                <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center group-hover:scale-125 transition-transform duration-500 overflow-hidden group-hover:animate-pulse">
+                  <img 
+                    src={ecoFriendlyLogo} 
+                    alt="Eco-Friendly Certification" 
+                    className="h-16 w-16 object-contain group-hover:rotate-6 transition-transform duration-500"
+                  />
+                </div>
+                <h4 className="font-semibold mb-2 text-sm group-hover:text-emerald-700 transition-colors">Eco-Friendly</h4>
+                <p className="text-xs text-muted-foreground mb-2">Safe for Families</p>
+                <p className="text-xs text-muted-foreground">Nigerian Homes</p>
+                <Badge variant="secondary" className="bg-emerald-100 text-emerald-800 text-xs mt-2 animate-bounce">Safe</Badge>
+              </Card>
+            </div>
+            
+            <div className="text-center mt-8">
+              <p className="text-sm text-muted-foreground">
+                Connect with us: <a href="https://www.facebook.com/csuccesstoprank" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">@csuccesstoprank on Facebook</a>
+              </p>
+            </div>
           </div>
 
           {/* Where to Buy Section */}

@@ -11,6 +11,10 @@ import { ImageModal } from "@/components/ui/image-modal";
 import { ClickableImage } from "@/components/ui/clickable-image";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
+import nafdacLogo from "@assets/nafdac-logo.webp";
+import sonLogo from "@assets/son-logo.png";
+import premiumQualityLogo from "@assets/premium-quality.jpg";
+import ecoFriendlyLogo from "@assets/eco-friendly.jpg";
 
 export default function ProductDetail() {
   const [match, params] = useRoute("/products/:productId");
@@ -45,6 +49,7 @@ export default function ProductDetail() {
           "Engineered for Nigerian homes",
         ],
         certificate: "WP20150026",
+        nafdacNumber: "A5-1051",
         standard: "Q/FJBM 009-2013",
         itemNumber: "TR001",
       }
@@ -65,6 +70,7 @@ export default function ProductDetail() {
           "Advanced protection technology",
         ],
         certificate: "Pending Registration",
+        nafdacNumber: "A10-100846",
         standard: "Enhanced Formula",
         itemNumber: "VN001",
       };
@@ -238,6 +244,12 @@ export default function ProductDetail() {
                     <h4 className="font-semibold mb-4">Product Registration</h4>
                     <div className="space-y-3 text-sm">
                       <div className="flex justify-between">
+                        <span>NAFDAC Number:</span>
+                        <span className="font-medium text-green-700">
+                          {product.nafdacNumber}
+                        </span>
+                      </div>
+                      <div className="flex justify-between">
                         <span>Certificate Number:</span>
                         <span className="font-medium">
                           {product.certificate}
@@ -299,6 +311,70 @@ export default function ProductDetail() {
           </TabsContent>
         </Tabs>
 
+        {/* Animated Certifications Section */}
+        <div className="mt-16 mb-16">
+          <h2 className="text-3xl font-bold text-center mb-4">
+            Quality Certifications & Compliance
+          </h2>
+          <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
+            Our products meet the highest regulatory standards and quality requirements for Nigerian consumers.
+          </p>
+          
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-nafdac">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={nafdacLogo} 
+                  alt="NAFDAC Certification" 
+                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                />
+              </div>
+              <h4 className="font-semibold mb-1 text-sm">NAFDAC</h4>
+              <p className="text-xs text-muted-foreground mb-2">No. {product.nafdacNumber}</p>
+              <Badge variant="secondary" className="bg-green-100 text-green-800 text-xs animate-pulse">Approved</Badge>
+            </Card>
+
+            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-son">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={sonLogo} 
+                  alt="SON Certification" 
+                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                />
+              </div>
+              <h4 className="font-semibold mb-1 text-sm">SON</h4>
+              <p className="text-xs text-muted-foreground mb-2">Standard Certified</p>
+              <Badge variant="secondary" className="bg-blue-100 text-blue-800 text-xs animate-pulse">Certified</Badge>
+            </Card>
+
+            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-quality">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={premiumQualityLogo} 
+                  alt="Premium Quality Assurance" 
+                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                />
+              </div>
+              <h4 className="font-semibold mb-1 text-sm">Premium Quality</h4>
+              <p className="text-xs text-muted-foreground mb-2">Hi-Tech Formula</p>
+              <Badge variant="secondary" className="bg-purple-100 text-purple-800 text-xs animate-pulse">Assured</Badge>
+            </Card>
+
+            <Card className="text-center p-6 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group cursor-pointer" data-testid="cert-eco">
+              <div className="h-20 w-20 mx-auto mb-4 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+                <img 
+                  src={ecoFriendlyLogo} 
+                  alt="Eco-Friendly Certification" 
+                  className="h-16 w-16 object-contain group-hover:rotate-3 transition-transform duration-300"
+                />
+              </div>
+              <h4 className="font-semibold mb-1 text-sm">Eco-Friendly</h4>
+              <p className="text-xs text-muted-foreground mb-2">Safe for Homes</p>
+              <Badge variant="secondary" className="bg-emerald-100 text-emerald-800 text-xs animate-pulse">Verified</Badge>
+            </Card>
+          </div>
+        </div>
+
         {/* Customer Reviews */}
         <div className="mt-16 mb-16">
           <h2 className="text-3xl font-bold text-center mb-12">
@@ -359,7 +435,7 @@ export default function ProductDetail() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="text-center p-6 hover:shadow-lg transition-shadow duration-200 cursor-pointer group" data-testid="card-phone-contact">
               <Phone className="h-8 w-8 text-primary mx-auto mb-4 group-hover:scale-110 transition-transform duration-200" />
               <h4 className="font-semibold mb-2">Call Us</h4>
@@ -417,6 +493,28 @@ export default function ProductDetail() {
                 4 Georges Street
                 <br />
                 Aba, Abia, Nigeria
+              </div>
+            </Card>
+
+            <Card 
+              className="text-center p-6 hover:shadow-lg transition-shadow duration-200 cursor-pointer group" 
+              onClick={() => window.open('https://www.facebook.com/csuccesstoprank', '_blank')}
+              data-testid="card-facebook-contact"
+            >
+              <div className="h-8 w-8 text-primary mx-auto mb-4 flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
+                <svg
+                  className="h-6 w-6"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+              </div>
+              <h4 className="font-semibold mb-2">Follow Us</h4>
+              <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
+                @csuccesstoprank
+                <br />
+                Facebook Page
               </div>
             </Card>
           </div>

@@ -1,5 +1,9 @@
 import { Link } from "wouter";
 import { Shield, MapPin, Phone, Mail } from "lucide-react";
+import nafdacLogo from "@assets/nafdac-logo.webp";
+import sonLogo from "@assets/son-logo.png";
+import premiumQualityLogo from "@assets/premium-quality.jpg";
+import ecoFriendlyLogo from "@assets/eco-friendly.jpg";
 
 export function Footer() {
   return (
@@ -30,10 +34,27 @@ export function Footer() {
                 Regulatory Information
               </h4>
               <div className="text-[10px] sm:text-xs text-muted-foreground space-y-1">
+                <div><strong>NAFDAC No.:</strong> Toprank A5-1051, Vanish A10-100846</div>
                 <div><strong>Certificate:</strong> WP20150026</div>
                 <div><strong>Standard:</strong> Q/FJBM 009-2013</div>
                 <div><strong>Manufacturer:</strong> FUJIAN BENMA DAILYCHEMICALS LTD</div>
                 <div><strong>Approvals:</strong> NAFDAC AND SON Approved</div>
+              </div>
+              
+              {/* Certification Logos */}
+              <div className="flex items-center justify-start gap-2 mt-3">
+                <div className="h-8 w-8 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center overflow-hidden">
+                  <img src={nafdacLogo} alt="NAFDAC" className="h-6 w-6 object-contain" />
+                </div>
+                <div className="h-8 w-8 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center overflow-hidden">
+                  <img src={sonLogo} alt="SON" className="h-6 w-6 object-contain" />
+                </div>
+                <div className="h-8 w-8 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center overflow-hidden">
+                  <img src={premiumQualityLogo} alt="Quality" className="h-6 w-6 object-contain" />
+                </div>
+                <div className="h-8 w-8 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center overflow-hidden">
+                  <img src={ecoFriendlyLogo} alt="Eco-Friendly" className="h-6 w-6 object-contain" />
+                </div>
               </div>
             </div>
           </div>
@@ -108,13 +129,25 @@ export function Footer() {
             <div className="text-xs sm:text-sm text-muted-foreground text-center sm:text-left">
               © 2024 C‑SUCCESS MULTISERVICE LTD. All rights reserved.
             </div>
-            <div className="flex space-x-4 sm:space-x-6 text-xs sm:text-sm">
-              <Link href="/privacy" className="text-muted-foreground hover:text-primary transition-colors">
-                Privacy Policy
-              </Link>
-              <Link href="/terms" className="text-muted-foreground hover:text-primary transition-colors">
-                Terms of Service
-              </Link>
+            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-xs sm:text-sm">
+              <div className="flex space-x-4 sm:space-x-6">
+                <Link href="/privacy" className="text-muted-foreground hover:text-primary transition-colors">
+                  Privacy Policy
+                </Link>
+                <Link href="/terms" className="text-muted-foreground hover:text-primary transition-colors">
+                  Terms of Service
+                </Link>
+              </div>
+              <div className="text-muted-foreground">
+                Follow us: <a 
+                  href="https://www.facebook.com/csuccesstoprank" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="text-primary hover:underline font-medium"
+                >
+                  Facebook
+                </a>
+              </div>
             </div>
           </div>
         </div>

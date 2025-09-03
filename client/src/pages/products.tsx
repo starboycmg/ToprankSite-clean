@@ -68,6 +68,7 @@ export default function Products() {
               <div className="bg-secondary/50 rounded-lg p-3 sm:p-4 mb-4 sm:mb-6">
                 <h4 className="font-semibold mb-2 text-xs sm:text-sm">Regulatory Information</h4>
                 <div className="text-[10px] sm:text-xs text-muted-foreground space-y-1">
+                  <div><strong>NAFDAC No.:</strong> A5-1051</div>
                   <div><strong>Certificate:</strong> WP20150026</div>
                   <div><strong>Standard:</strong> Q/FJBM 009-2013</div>
                   <div><strong>Item Number:</strong> TR001</div>
@@ -135,6 +136,15 @@ export default function Products() {
                   <div>• Improved active ingredient concentration</div>
                   <div>• Faster knockdown effect</div>
                   <div>• Extended residual protection</div>
+                </div>
+              </div>
+
+              <div className="bg-secondary/50 rounded-lg p-3 sm:p-4 mb-4 sm:mb-6">
+                <h4 className="font-semibold mb-2 text-xs sm:text-sm">Regulatory Information</h4>
+                <div className="text-[10px] sm:text-xs text-muted-foreground space-y-1">
+                  <div><strong>NAFDAC No.:</strong> A10-100846</div>
+                  <div><strong>Status:</strong> Registered</div>
+                  <div><strong>Item Number:</strong> VN001</div>
                 </div>
               </div>
 
