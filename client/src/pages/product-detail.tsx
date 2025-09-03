@@ -200,11 +200,7 @@ export default function ProductDetail() {
                     <h4 className="font-semibold mb-2 text-yellow-800 dark:text-yellow-200">
                       Important Safety Notice
                     </h4>
-                    <p className="text-yellow-700 dark:text-yellow-300 text-sm">
-                      Toprank is eco-friendly and engineered with high quality
-                      raw materials for safe home use. NAFDAC registered for
-                      consumer safety. Always follow label directions.
-                    </p>
+                    <p className="text-yellow-700 dark:text-yellow-300 text-sm">The insecticide is eco-friendly and engineered with high quality raw materials for safe home use. NAFDAC registered for consumer safety. Always follow label directions.</p>
                   </div>
 
                   <div>
