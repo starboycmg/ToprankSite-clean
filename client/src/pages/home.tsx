@@ -142,10 +142,7 @@ export default function Home() {
                     
                     {/* Simple product info */}
                     <div className="text-center mt-4 sm:mt-6">
-                      <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-3 sm:px-4 py-1 rounded-full text-xs sm:text-sm font-medium mb-2 sm:mb-3">
-                        <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-primary rounded-full"></div>
-                        <span className="hidden sm:inline">Certificate: </span>WP20150026
-                      </div>
+                      
                       <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-1 sm:mb-2">Toprank Insecticide</h3>
                       <p className="text-sm sm:text-base text-muted-foreground">Nigeria's Most Trusted Protection</p>
                     </div>
