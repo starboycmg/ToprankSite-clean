@@ -44,16 +44,16 @@ export function Footer() {
               {/* Certification Logos */}
               <div className="flex items-center justify-start gap-2 mt-3">
                 <div className="h-8 w-8 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center overflow-hidden">
-                  <img src={nafdacLogo} alt="NAFDAC" className="h-6 w-6 object-contain" />
+                  <img src={nafdacLogo} alt="NAFDAC" className="h-full w-full object-cover" />
                 </div>
                 <div className="h-8 w-8 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center overflow-hidden">
-                  <img src={sonLogo} alt="SON" className="h-6 w-6 object-contain" />
+                  <img src={sonLogo} alt="SON" className="h-full w-full object-cover" />
                 </div>
                 <div className="h-8 w-8 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center overflow-hidden">
-                  <img src={premiumQualityLogo} alt="Quality" className="h-6 w-6 object-contain" />
+                  <img src={premiumQualityLogo} alt="Quality" className="h-full w-full object-cover" />
                 </div>
                 <div className="h-8 w-8 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center overflow-hidden">
-                  <img src={ecoFriendlyLogo} alt="Eco-Friendly" className="h-6 w-6 object-contain" />
+                  <img src={ecoFriendlyLogo} alt="Eco-Friendly" className="h-full w-full object-cover" />
                 </div>
               </div>
             </div>
