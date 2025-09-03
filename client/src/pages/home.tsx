@@ -57,6 +57,52 @@ export default function Home() {
                 </Badge>
               </div>
 
+              {/* Desktop Action Buttons and Contact Info - hidden on mobile */}
+              <div className="hidden lg:block">
+                {/* Action Buttons */}
+                <div className="flex flex-col gap-3 mb-6 max-w-sm">
+                  <Button 
+                    size="lg" 
+                    className="hover-scale transition-all duration-300 w-full" 
+                    onClick={handleFindRetailer}
+                    data-testid="find-retailer-cta-desktop"
+                  >
+                    <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                    Find a Retailer
+                  </Button>
+                  <Button 
+                    variant="outline" 
+                    size="lg" 
+                    className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full" 
+                    onClick={handleBecomeDistributor}
+                    data-testid="become-distributor-button-desktop"
+                  >
+                    <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                    Become a Distributor
+                  </Button>
+                </div>
+
+                {/* Contact Info */}
+                <div className="flex flex-col gap-3 text-sm sm:text-base text-muted-foreground">
+                  <button 
+                    onClick={handleCallPhone}
+                    className="flex items-center hover:text-primary transition-colors duration-200 cursor-pointer group"
+                    data-testid="contact-phone-desktop"
+                  >
+                    <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
+                    <span className="break-all">+234 08131112348</span>
+                  </button>
+                  <button 
+                    onClick={handleSendEmail}
+                    className="flex items-center hover:text-primary transition-colors duration-200 cursor-pointer group"
+                    data-testid="contact-email-desktop"
+                  >
+                    <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
+                    <span className="break-all">toprankproducts@gmail.com</span>
+                  </button>
+                </div>
+              </div>
+
             </div>
 
             {/* Hero Product Video */}
@@ -107,47 +153,50 @@ export default function Home() {
                       <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-foreground mb-1 sm:mb-2">Toprank Insecticide</h3>
                       <p className="text-base sm:text-lg text-muted-foreground mb-6">Nigeria's Most Trusted Protection</p>
                       
-                      {/* Action Buttons */}
-                      <div className="flex flex-col gap-3 mb-6">
-                        <Button 
-                          size="lg" 
-                          className="hover-scale transition-all duration-300 w-full" 
-                          onClick={handleFindRetailer}
-                          data-testid="find-retailer-cta"
-                        >
-                          <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                          Find a Retailer
-                        </Button>
-                        <Button 
-                          variant="outline" 
-                          size="lg" 
-                          className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full" 
-                          onClick={handleBecomeDistributor}
-                          data-testid="become-distributor-button"
-                        >
-                          <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                          Become a Distributor
-                        </Button>
-                      </div>
+                      {/* Mobile Action Buttons and Contact Info - hidden on desktop */}
+                      <div className="lg:hidden">
+                        {/* Action Buttons */}
+                        <div className="flex flex-col gap-3 mb-6">
+                          <Button 
+                            size="lg" 
+                            className="hover-scale transition-all duration-300 w-full" 
+                            onClick={handleFindRetailer}
+                            data-testid="find-retailer-cta-mobile"
+                          >
+                            <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                            Find a Retailer
+                          </Button>
+                          <Button 
+                            variant="outline" 
+                            size="lg" 
+                            className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full" 
+                            onClick={handleBecomeDistributor}
+                            data-testid="become-distributor-button-mobile"
+                          >
+                            <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                            Become a Distributor
+                          </Button>
+                        </div>
 
-                      {/* Contact Info */}
-                      <div className="flex flex-col gap-3 text-sm sm:text-base text-muted-foreground mobile-contact-breathe">
-                        <button 
-                          onClick={handleCallPhone}
-                          className="flex items-center justify-center hover:text-primary transition-colors duration-200 cursor-pointer group"
-                          data-testid="contact-phone"
-                        >
-                          <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
-                          <span className="break-all">+234 08131112348</span>
-                        </button>
-                        <button 
-                          onClick={handleSendEmail}
-                          className="flex items-center justify-center hover:text-primary transition-colors duration-200 cursor-pointer group"
-                          data-testid="contact-email"
-                        >
-                          <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
-                          <span className="break-all">toprankproducts@gmail.com</span>
-                        </button>
+                        {/* Contact Info */}
+                        <div className="flex flex-col gap-3 text-sm sm:text-base text-muted-foreground mobile-contact-breathe">
+                          <button 
+                            onClick={handleCallPhone}
+                            className="flex items-center justify-center hover:text-primary transition-colors duration-200 cursor-pointer group"
+                            data-testid="contact-phone-mobile"
+                          >
+                            <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
+                            <span className="break-all">+234 08131112348</span>
+                          </button>
+                          <button 
+                            onClick={handleSendEmail}
+                            className="flex items-center justify-center hover:text-primary transition-colors duration-200 cursor-pointer group"
+                            data-testid="contact-email-mobile"
+                          >
+                            <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
+                            <span className="break-all">toprankproducts@gmail.com</span>
+                          </button>
+                        </div>
                       </div>
                     </div>
                   </div>
