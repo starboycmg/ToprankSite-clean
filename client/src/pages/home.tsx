@@ -50,52 +50,13 @@ export default function Home() {
 
               <p className="text-lg sm:text-xl text-muted-foreground mb-4 sm:mb-6 max-w-lg leading-relaxed text-center lg:text-left mx-auto lg:mx-0 mobile-gentle-fade">New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. Trusted protection for Nigerian homes.</p>
 
-              <Badge variant="secondary" className="bg-primary/10 text-primary px-4 py-2 mb-6 sm:mb-8 text-sm sm:text-base w-fit mobile-warm-pulse">
-                <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
-                NAFDAC & SON Approved
-              </Badge>
-
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-8">
-                <Button 
-                  size="lg" 
-                  className="hover-scale transition-all duration-300 w-full sm:w-auto" 
-                  onClick={handleFindRetailer}
-                  data-testid="find-retailer-cta"
-                >
-                  <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                  Find a Retailer
-                </Button>
-                <Button 
-                  variant="outline" 
-                  size="lg" 
-                  className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full sm:w-auto" 
-                  onClick={handleBecomeDistributor}
-                  data-testid="become-distributor-button"
-                >
-                  <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                  Become a Distributor
-                </Button>
+              <div className="flex justify-center lg:justify-start mb-6 sm:mb-8">
+                <Badge variant="secondary" className="bg-primary/10 text-primary px-4 py-2 text-sm sm:text-base mobile-warm-pulse">
+                  <Shield className="mr-1 sm:mr-2 h-3 w-3 sm:h-4 sm:w-4" />
+                  NAFDAC & SON Approved
+                </Badge>
               </div>
 
-              {/* Contact Info */}
-              <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 text-sm sm:text-base text-muted-foreground mobile-contact-breathe">
-                <button 
-                  onClick={handleCallPhone}
-                  className="flex items-center justify-center sm:justify-start hover:text-primary transition-colors duration-200 cursor-pointer group"
-                  data-testid="contact-phone"
-                >
-                  <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
-                  <span className="break-all">+234 08131112348</span>
-                </button>
-                <button 
-                  onClick={handleSendEmail}
-                  className="flex items-center justify-center sm:justify-start hover:text-primary transition-colors duration-200 cursor-pointer group"
-                  data-testid="contact-email"
-                >
-                  <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
-                  <span className="break-all">toprankproducts@gmail.com</span>
-                </button>
-              </div>
             </div>
 
             {/* Hero Product Video */}
@@ -144,7 +105,50 @@ export default function Home() {
                     <div className="text-center mt-4 sm:mt-6">
                       
                       <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-foreground mb-1 sm:mb-2">Toprank Insecticide</h3>
-                      <p className="text-base sm:text-lg text-muted-foreground">Nigeria's Most Trusted Protection</p>
+                      <p className="text-base sm:text-lg text-muted-foreground mb-6">Nigeria's Most Trusted Protection</p>
+                      
+                      {/* Action Buttons */}
+                      <div className="flex flex-col gap-3 mb-6">
+                        <Button 
+                          size="lg" 
+                          className="hover-scale transition-all duration-300 w-full" 
+                          onClick={handleFindRetailer}
+                          data-testid="find-retailer-cta"
+                        >
+                          <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                          Find a Retailer
+                        </Button>
+                        <Button 
+                          variant="outline" 
+                          size="lg" 
+                          className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full" 
+                          onClick={handleBecomeDistributor}
+                          data-testid="become-distributor-button"
+                        >
+                          <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                          Become a Distributor
+                        </Button>
+                      </div>
+
+                      {/* Contact Info */}
+                      <div className="flex flex-col gap-3 text-sm sm:text-base text-muted-foreground mobile-contact-breathe">
+                        <button 
+                          onClick={handleCallPhone}
+                          className="flex items-center justify-center hover:text-primary transition-colors duration-200 cursor-pointer group"
+                          data-testid="contact-phone"
+                        >
+                          <Phone className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
+                          <span className="break-all">+234 08131112348</span>
+                        </button>
+                        <button 
+                          onClick={handleSendEmail}
+                          className="flex items-center justify-center hover:text-primary transition-colors duration-200 cursor-pointer group"
+                          data-testid="contact-email"
+                        >
+                          <Mail className="mr-2 h-3 w-3 sm:h-4 sm:w-4 text-primary flex-shrink-0 group-hover:animate-bounce" />
+                          <span className="break-all">toprankproducts@gmail.com</span>
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </div>
