@@ -349,6 +349,7 @@ export default function ProductDetail() {
                   className="text-primary hover:underline"
                 >
                   AlafiaHub Marketplace
+                </a>
               </div>
             </Card>
           </div>
