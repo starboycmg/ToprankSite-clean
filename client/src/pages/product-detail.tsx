@@ -364,36 +364,60 @@ export default function ProductDetail() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
-            <Card className="text-center p-6">
-              <Phone className="h-8 w-8 text-primary mx-auto mb-4" />
+            <Card className="text-center p-6 hover:shadow-lg transition-shadow duration-200 cursor-pointer group" data-testid="card-phone-contact">
+              <Phone className="h-8 w-8 text-primary mx-auto mb-4 group-hover:scale-110 transition-transform duration-200" />
               <h4 className="font-semibold mb-2">Call Us</h4>
-              <div className="text-sm text-muted-foreground">
-                +234 08131112348
-                <br />
-                +234 09096022577
+              <div className="text-sm space-y-1">
+                <a 
+                  href="tel:+2348131112348" 
+                  className="block text-muted-foreground hover:text-primary hover:underline transition-colors"
+                  data-testid="link-phone-primary"
+                >
+                  +234 08131112348
+                </a>
+                <a 
+                  href="tel:+2349096022577" 
+                  className="block text-muted-foreground hover:text-primary hover:underline transition-colors"
+                  data-testid="link-phone-secondary"
+                >
+                  +234 09096022577
+                </a>
               </div>
             </Card>
 
-            <Card className="text-center p-6">
-              <Mail className="h-8 w-8 text-primary mx-auto mb-4" />
+            <Card 
+              className="text-center p-6 hover:shadow-lg transition-shadow duration-200 cursor-pointer group" 
+              onClick={() => window.location.href = 'mailto:toprankproducts@gmail.com'}
+              data-testid="card-email-contact"
+            >
+              <Mail className="h-8 w-8 text-primary mx-auto mb-4 group-hover:scale-110 transition-transform duration-200" />
               <h4 className="font-semibold mb-2">Email Support</h4>
-              <div className="text-sm text-muted-foreground">
+              <a 
+                href="mailto:toprankproducts@gmail.com" 
+                className="text-sm text-muted-foreground hover:text-primary hover:underline transition-colors"
+                data-testid="link-email-support"
+                onClick={(e) => e.stopPropagation()}
+              >
                 toprankproducts@gmail.com
-              </div>
+              </a>
             </Card>
 
-            <Card className="text-center p-6">
-              <div className="h-8 w-8 text-primary mx-auto mb-4 flex items-center justify-center">
+            <Card 
+              className="text-center p-6 hover:shadow-lg transition-shadow duration-200 cursor-pointer group" 
+              onClick={() => window.open('https://www.google.com/maps/search/4+Georges+Street,+Aba,+Abia,+Nigeria', '_blank')}
+              data-testid="card-address-contact"
+            >
+              <div className="h-8 w-8 text-primary mx-auto mb-4 flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
                 <svg
                   className="h-6 w-6"
                   fill="currentColor"
                   viewBox="0 0 24 24"
                 >
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
                 </svg>
               </div>
               <h4 className="font-semibold mb-2">Visit Us</h4>
-              <div className="text-sm text-muted-foreground">
+              <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
                 4 Georges Street
                 <br />
                 Aba, Abia, Nigeria
