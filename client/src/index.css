@@ -177,7 +177,7 @@
   
   /* Design Brief Layout Utilities */
   .card-modern {
-    @apply rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300;
+    @apply rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:scale-[1.02];
   }
   
   .section-spacing {
@@ -190,6 +190,30 @@
   
   .dark .soft-gradient-bg {
     background: linear-gradient(135deg, rgb(15, 23, 42) 0%, rgb(30, 41, 59) 100%);
+  }
+
+  /* Enhanced Micro-interactions from Design Brief */
+  .btn-modern {
+    @apply transition-all duration-300 ease-out hover:scale-105 hover:shadow-lg active:scale-95;
+  }
+  
+  .card-interactive-modern {
+    @apply transition-all duration-300 ease-out hover:scale-[1.02] hover:shadow-xl cursor-pointer;
+  }
+  
+  .star-interactive {
+    @apply transition-transform duration-200 hover:scale-110 cursor-pointer;
+  }
+  
+  /* Mobile touch-friendly interactions */
+  @media (max-width: 768px) {
+    .card-modern {
+      @apply hover:scale-[1.01];
+    }
+    
+    .btn-modern {
+      @apply hover:scale-102 active:scale-98;
+    }
   }
 
   /* Enhanced responsive image containers */
