@@ -1,0 +1,75 @@
+{
+  "project": {
+    "company_name": "C-Success Multiservice Limited",
+    "goal": "Polish the site visually so it feels modern, trustworthy, and engaging without breaking existing functionality."
+  },
+  "visual_identity": {
+    "colors": {
+      "primary": "#227C34",
+      "accent": "#FFB300",
+      "background_soft": "#E9F7EE",
+      "text_dark": "#0F172A",
+      "muted": "#6B7280",
+      "white": "#FFFFFF"
+    },
+    "typography": {
+      "heading_font": "Poppins, system-ui, sans-serif",
+      "body_font": "Inter, Roboto, system-ui, sans-serif",
+      "headline_scale": "clamp(28px, 4vw, 48px)",
+      "body_size": "16px desktop / 15px mobile"
+    },
+    "layout": {
+      "container": "max-width: 1280px, centered, with generous padding (px-4, md:px-8)",
+      "card_style": "rounded-xl, soft shadow, hover lift effect",
+      "section_spacing": "py-12 mobile, py-20 desktop"
+    }
+  },
+  "engagement_features": {
+    "hero": {
+      "background": "soft gradient from white to #E9F7EE",
+      "headline": "Protect your family from pests — fast, safe, trusted.",
+      "subhead": "Household insecticides for Nigerian homes.",
+      "image": "lifestyle family-at-home photo + product image",
+      "cta_primary": "Message on WhatsApp",
+      "cta_secondary": "Find a Store"
+    },
+    "image_carousel": {
+      "purpose": "Showcase family lifestyle photos and product shots together",
+      "style": "auto-slide with smooth fade or swipe (mobile friendly)",
+      "slides": [
+        "Family relaxing at home",
+        "Mother spraying product safely",
+        "Close-up of product can",
+        "Clean living room after use"
+      ]
+    },
+    "reviews_section": {
+      "headline": "What our customers say",
+      "type": "review + rating cards",
+      "fields": ["Name", "Star Rating (1–5)", "Short Comment"],
+      "layout": "3-column grid on desktop, single column carousel on mobile",
+      "interaction": "visitors can submit reviews via form (optional integration with backend)"
+    },
+    "social_card_section": {
+      "headline": "From our Facebook",
+      "style": "grid of 3–4 cards",
+      "card_content": ["post image", "short text excerpt", "link to full FB post"],
+      "purpose": "show the social/community side of C-Success",
+      "placement": "About page or homepage bottom"
+    }
+  },
+  "micro_interactions": {
+    "buttons": "slight scale-up on hover, soft shadow",
+    "cards": "lift + shadow increase on hover",
+    "carousel": "auto-scroll with swipe gestures on mobile",
+    "reviews": "stars animate on hover",
+    "social_cards": "hover reveals 'View on Facebook' button"
+  },
+  "assets_needed": [
+    "High-res product images (white background)",
+    "Lifestyle family/home photos",
+    "Facebook post screenshots or embed links",
+    "Star rating icons (SVG)"
+  ],
+  "ai_prompt_for_replit": "Improve the existing site for C-Success Multiservice Limited by focusing only on visuals and engagement. Keep all existing content. Apply Poppins for headings and Inter for body. Use #227C34 (green) as primary and #FFB300 (yellow) as accent. Add: (1) a modern hero with family + product imagery, (2) an image carousel mixing lifestyle and product shots, (3) a customer reviews and rating section, and (4) a social card grid that shows recent Facebook posts. Use Tailwind CSS for styling with rounded-xl cards, soft shadows, generous spacing. Make it look trustworthy, clean, and lively without disrupting the existing progress."
+}
