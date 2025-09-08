@@ -7,6 +7,7 @@ import { useNavigateWithScroll } from "@/hooks/use-smooth-navigation";
 import { useImageModal } from "@/hooks/use-image-modal";
 import { ImageModal } from "@/components/ui/image-modal";
 import { ClickableImage } from "@/components/ui/clickable-image";
+import { useState, useEffect } from "react";
 import toprankBottleVideo from "@assets/AQN3NLEGxCcbX452UyYzHlsG8S8IvuVo5gYz3Kyx0ApkduJnvyOAKlMOSChsD6ZlAbIuZkmo8UssMAKz22ked7J6hSGp6kztTMJfrAFH1mLMNw (2)_1756734875351.mp4";
 import toprankProductImage from "@assets/tprnk_2bottles_1756827579394.jpg";
 import vanishProductImage from "@assets/vnsh_flyer_1756837698677.jpg";
@@ -18,6 +19,8 @@ import ecoFriendlyLogo from "@assets/eco-friendly.jpg";
 export default function Home() {
   const navigateAndScroll = useNavigateWithScroll();
   const { isOpen, imageSrc, imageAlt, openModal, closeModal } = useImageModal();
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const totalSlides = 4;
 
   const handleFindRetailer = () => {
     navigateAndScroll('/contact');
@@ -33,6 +36,19 @@ export default function Home() {
 
   const handleSendEmail = () => {
     window.location.href = 'mailto:toprankproducts@gmail.com';
+  };
+
+  // Auto-slide carousel functionality
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % totalSlides);
+    }, 4000); // Change slide every 4 seconds
+
+    return () => clearInterval(interval);
+  }, [totalSlides]);
+
+  const goToSlide = (slideIndex: number) => {
+    setCurrentSlide(slideIndex);
   };
 
   return (
@@ -233,6 +249,98 @@ export default function Home() {
           </Card>
         </div>
       </section>
+
+      {/* Image Carousel Section */}
+      <section className="section-spacing bg-background">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">See Toprank in Action</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Discover how Nigerian families use Toprank to create safe, comfortable homes
+            </p>
+          </div>
+          
+          <div className="max-w-4xl mx-auto">
+            <div className="relative overflow-hidden rounded-xl">
+              <div 
+                className="flex transition-transform duration-500 ease-in-out" 
+                style={{ transform: `translateX(-${currentSlide * 100}%)` }}
+              >
+                {/* Slide 1: Family relaxing at home */}
+                <div className="min-w-full relative">
+                  <div className="aspect-video bg-gradient-to-br from-background-soft to-background rounded-xl p-8 flex items-center justify-center">
+                    <div className="text-center">
+                      <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg className="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                        </svg>
+                      </div>
+                      <h3 className="text-xl font-semibold mb-2">Family Relaxing at Home</h3>
+                      <p className="text-muted-foreground">Safe, comfortable living spaces protected by Toprank</p>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Slide 2: Mother spraying safely */}
+                <div className="min-w-full relative">
+                  <div className="aspect-video bg-gradient-to-br from-accent/10 to-background rounded-xl p-8 flex items-center justify-center">
+                    <div className="text-center">
+                      <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg className="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 7.5V9M15 16C15 16.5 15.2 17 15.5 17.4L14.1 18.8C13.4 18.1 13 17.1 13 16V10H11V16C11 17.1 11.4 18.1 12.1 18.8L10.7 20.2C10.1 19.6 9.7 18.8 9.5 17.9L8.1 18.1C8.4 19.6 9.1 21 10.1 22L11.5 20.6C11.8 20.9 12.2 21.1 12.6 21.2L12.4 22.6C13.6 22.8 14.8 22.6 15.8 22L15.6 20.6C16 20.5 16.4 20.3 16.7 20L18.1 21.4C19.1 20.4 19.9 19.1 20.2 17.6L18.8 17.4C18.7 17.8 18.5 18.2 18.2 18.5L16.8 17.1C17.2 16.7 17.5 16.2 17.7 15.7L19.1 15.9C19.3 14.7 19.1 13.5 18.6 12.5L17.2 12.7C17.1 12.3 16.9 11.9 16.6 11.6L18 10.2C17 9.2 15.7 8.4 14.2 8.1L14.4 9.5C14 9.6 13.6 9.8 13.3 10.1L11.9 8.7C10.9 9.7 10.1 11 9.8 12.5L11.2 12.7C11.1 13.1 11 13.5 11 14V16Z"/>
+                        </svg>
+                      </div>
+                      <h3 className="text-xl font-semibold mb-2">Safe Application</h3>
+                      <p className="text-muted-foreground">Easy-to-use spray that mothers trust for family safety</p>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Slide 3: Product close-up */}
+                <div className="min-w-full relative">
+                  <div className="aspect-video bg-white rounded-xl p-8 flex items-center justify-center border">
+                    <img 
+                      src={toprankProductImage} 
+                      alt="Toprank Insecticide Product Close-up" 
+                      className="max-h-full max-w-full object-contain rounded-lg"
+                    />
+                  </div>
+                </div>
+                
+                {/* Slide 4: Clean living room */}
+                <div className="min-w-full relative">
+                  <div className="aspect-video bg-gradient-to-br from-primary/5 to-background rounded-xl p-8 flex items-center justify-center">
+                    <div className="text-center">
+                      <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg className="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"/>
+                        </svg>
+                      </div>
+                      <h3 className="text-xl font-semibold mb-2">Clean & Protected</h3>
+                      <p className="text-muted-foreground">Pest-free living spaces where families thrive</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Carousel indicators */}
+              <div className="flex justify-center mt-6 space-x-2">
+                {[0, 1, 2, 3].map((index) => (
+                  <button
+                    key={index}
+                    className={`w-3 h-3 rounded-full transition-colors duration-200 hover:scale-110 ${
+                      currentSlide === index ? 'bg-primary' : 'bg-muted hover:bg-muted-foreground'
+                    }`}
+                    onClick={() => goToSlide(index)}
+                    aria-label={`Go to slide ${index + 1}`}
+                  />
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Products Preview */}
       <section className="py-16 sm:py-20 lg:py-24 bg-secondary/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
