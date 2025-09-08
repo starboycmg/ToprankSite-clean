@@ -212,7 +212,7 @@
     }
     
     .btn-modern {
-      @apply hover:scale-102 active:scale-98;
+      @apply hover:scale-[1.02] active:scale-[0.98];
     }
   }
 
