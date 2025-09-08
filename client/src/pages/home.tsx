@@ -38,17 +38,17 @@ export default function Home() {
   return (
     <div className="welcome-entrance">
       {/* Hero Section */}
-      <section className="min-h-screen bg-gradient-to-br from-background to-secondary/30">
+      <section className="min-h-screen soft-gradient-bg">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 lg:pt-20 pb-16 sm:pb-20 lg:pb-24">
           <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 lg:items-start min-h-[calc(100vh-8rem)]">
             {/* Hero Content */}
             <div className="fade-in order-1 lg:order-1 flex flex-col justify-center lg:justify-start lg:pt-8">
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground mb-4 sm:mb-6 leading-tight text-center lg:text-left mobile-warm-glow">
-                Protect your home with
-                <span className="text-primary"> Toprank Insecticide!</span>
+                Protect your family from pests — 
+                <span className="text-primary">fast, safe, trusted.</span>
               </h1>
 
-              <p className="text-lg sm:text-xl text-muted-foreground mb-4 sm:mb-6 max-w-lg leading-relaxed text-center lg:text-left mx-auto lg:mx-0 mobile-gentle-fade">New generation hi-tech insecticide spray engineered with high quality raw materials to kill all types of insects and eco-friendly. Trusted protection for Nigerian homes.</p>
+              <p className="text-lg sm:text-xl text-muted-foreground mb-4 sm:mb-6 max-w-lg leading-relaxed text-center lg:text-left mx-auto lg:mx-0 mobile-gentle-fade">Household insecticides for Nigerian homes.</p>
 
               <div className="flex justify-center lg:justify-start mb-6 sm:mb-8">
                 <Badge variant="secondary" className="bg-primary/10 text-primary px-4 py-2 text-sm sm:text-base mobile-warm-pulse">
@@ -63,22 +63,22 @@ export default function Home() {
                 <div className="flex flex-col gap-3 mb-6 max-w-sm">
                   <Button 
                     size="lg" 
-                    className="hover-scale transition-all duration-300 w-full" 
-                    onClick={handleFindRetailer}
-                    data-testid="find-retailer-cta-desktop"
+                    className="hover-scale transition-all duration-300 w-full bg-primary text-primary-foreground hover:bg-primary/90" 
+                    onClick={() => window.open('https://wa.me/2348131112348', '_blank')}
+                    data-testid="whatsapp-cta-desktop"
                   >
-                    <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                    Find a Retailer
+                    <Phone className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                    Message on WhatsApp
                   </Button>
                   <Button 
                     variant="outline" 
                     size="lg" 
-                    className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full" 
-                    onClick={handleBecomeDistributor}
-                    data-testid="become-distributor-button-desktop"
+                    className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full border-primary text-primary" 
+                    onClick={handleFindRetailer}
+                    data-testid="find-store-button-desktop"
                   >
                     <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                    Become a Distributor
+                    Find a Store
                   </Button>
                 </div>
 
@@ -159,22 +159,22 @@ export default function Home() {
                         <div className="flex flex-col gap-3 mb-6">
                           <Button 
                             size="lg" 
-                            className="hover-scale transition-all duration-300 w-full" 
-                            onClick={handleFindRetailer}
-                            data-testid="find-retailer-cta-mobile"
+                            className="hover-scale transition-all duration-300 w-full bg-primary text-primary-foreground hover:bg-primary/90" 
+                            onClick={() => window.open('https://wa.me/2348131112348', '_blank')}
+                            data-testid="whatsapp-cta-mobile"
                           >
-                            <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                            Find a Retailer
+                            <Phone className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                            Message on WhatsApp
                           </Button>
                           <Button 
                             variant="outline" 
                             size="lg" 
-                            className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full" 
-                            onClick={handleBecomeDistributor}
-                            data-testid="become-distributor-button-mobile"
+                            className="hover-scale hover:bg-primary hover:text-primary-foreground transition-all duration-300 w-full border-primary text-primary" 
+                            onClick={handleFindRetailer}
+                            data-testid="find-store-button-mobile"
                           >
                             <Store className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                            Become a Distributor
+                            Find a Store
                           </Button>
                         </div>
 
